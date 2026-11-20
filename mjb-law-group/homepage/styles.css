@@ -8859,3 +8859,38 @@ body:not(.ng-scope) .oxel_logo_slider__image_carrier--delay {
 @media (min-width: 601px) and (max-width: 900px) {
   #employment-rights-guide .mjb-guide-person-heading { margin-top: 0; }
 }
+
+/* v011: client-record review excerpts replacing the two-image practice section. */
+#employment-client-reviews { background: #f7f5f0; color: #202020; border-bottom: 1px solid #e4dacc; }
+#employment-client-reviews .mjb-reviews-wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 72px 42px 56px; }
+#employment-client-reviews .mjb-reviews-heading { max-width: 790px; margin: 0 auto 36px; text-align: center; }
+#employment-client-reviews .mjb-reviews-eyebrow { margin: 0 0 12px; color: #71552b; font: 600 1rem/1.5 "Source Sans 3", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+#employment-client-reviews h2 { margin: 0 0 18px; font: 400 2.5rem/1.2 "Merriweather", Georgia, serif; }
+#employment-client-reviews .mjb-reviews-heading > p:last-child { margin: 0; font: 400 1.18rem/1.65 "Source Sans 3", Arial, sans-serif; }
+#employment-client-reviews .mjb-reviews-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+#employment-client-reviews .mjb-review-card { min-width: 0; display: flex; flex-direction: column; margin: 0; padding: 30px; border: 1px solid #e0d6c5; border-top: 3px solid #a6854a; background: #fff; }
+#employment-client-reviews .mjb-review-card-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+#employment-client-reviews .mjb-review-topic { color: #71552b; font: 600 1rem/1.4 "Source Sans 3", Arial, sans-serif; }
+#employment-client-reviews .mjb-review-stars { display: inline-flex; flex-shrink: 0; gap: 2px; color: #a6854a; }
+#employment-client-reviews .mjb-review-stars svg { display: block; width: 17px; height: 17px; fill: currentColor; }
+#employment-client-reviews blockquote { margin: 22px 0 26px; padding: 0; border: 0; font: 400 1.25rem/1.6 "Merriweather", Georgia, serif; }
+#employment-client-reviews blockquote p { margin: 0; font: inherit; }
+#employment-client-reviews figcaption { display: flex; flex-direction: column; align-items: flex-start; margin-top: auto; padding-top: 20px; border-top: 1px solid #e6dfd3; font: 400 1rem/1.5 "Source Sans 3", Arial, sans-serif; }
+#employment-client-reviews figcaption strong { font-weight: 600; color: #202020; }
+#employment-client-reviews .mjb-review-source { color: #5f5c57; font-size: .95rem; }
+#employment-client-reviews figcaption a { display: inline-block; margin-top: 10px; padding: 3px 0; color: #71552b; font: 600 1rem/1.5 "Source Sans 3", Arial, sans-serif; text-underline-offset: 4px; }
+#employment-client-reviews a:hover { color: #171717; }
+#employment-client-reviews a:focus-visible { outline: 2px solid #71552b; outline-offset: 5px; }
+#employment-client-reviews .mjb-reviews-note { margin: 26px 0 0; text-align: center; color: #5f5c57; font: 400 .95rem/1.6 "Source Sans 3", Arial, sans-serif; }
+@media (max-width: 991px) {
+  #employment-client-reviews .mjb-reviews-wrap { padding: 56px 28px 44px; }
+  #employment-client-reviews .mjb-review-card { padding: 26px; }
+  #employment-client-reviews .mjb-review-card-top { align-items: flex-start; flex-direction: column; gap: 10px; }
+}
+@media (max-width: 650px) {
+  #employment-client-reviews .mjb-reviews-wrap { padding: 48px 20px 36px; }
+  #employment-client-reviews h2 { font-size: 2rem; }
+  #employment-client-reviews .mjb-reviews-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #employment-client-reviews .mjb-review-card { padding: 24px; }
+  #employment-client-reviews blockquote { font-size: 1.15rem; }
+}
