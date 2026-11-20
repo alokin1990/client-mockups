@@ -1,6 +1,6 @@
 # MJB Law Group homepage review mockup
 
-Source: local v011-review, prepared 2026-11-20 for the user's requested GitHub upload.
+Source: local v012-review, prepared 2026-11-20 for the user's requested GitHub upload.
 
 - Orange County employee-side employment and wrongful-termination focus, based in Tustin.
 - Nine expandable employment-topic explanations and original lawyer headshots.
@@ -12,4 +12,4 @@ Source: local v011-review, prepared 2026-11-20 for the user's requested GitHub u
 
 Preview: https://alokin1990.github.io/client-mockups/mjb-law-group/homepage/
 
-Revision v011 replaces the two-image practice section with four exact, attributed employment-related Google review excerpts from Client Records. Each includes its original individual rating, review date and direct source link. The imported reviews were last pulled on August 22, 2026; no current aggregate rating is claimed.
+Revision v012 presents the four exact employment-related Google review excerpts in a slider: three cards initially on desktop, two on tablet and one on phone. Previous/next buttons, keyboard navigation, native touch scrolling and reduced-motion behavior are included; there is no autoplay. Each includes its original individual rating, review date and direct source link. The imported reviews were last pulled on August 22, 2026; no current aggregate rating is claimed.
