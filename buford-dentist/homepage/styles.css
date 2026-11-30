@@ -111,6 +111,35 @@ img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offs
 @keyframes city-reveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.nearby-directions .directions-rail a{animation:none!important}}
 
+/* v015: live-inspired full-width practice hero. */
+#family-hero{position:relative;isolation:isolate;background:#081a32;color:#fff}
+#family-hero .hero-grid{position:static;z-index:auto;display:flex;align-items:flex-end;justify-content:center;width:min(calc(100% - 48px),1200px);padding:36px 0 clamp(38px,7vh,78px)}
+#family-hero .hero-copy-block{position:relative;z-index:2;max-width:900px;text-align:center}
+#family-hero .hero-copy-block h1{max-width:22ch;margin:0 auto 16px;color:#fff;font-size:clamp(2.55rem,4.15vw,4.3rem);line-height:1.08;text-shadow:0 2px 18px rgba(0,0,0,.3)}
+#family-hero .eyebrow{color:#ffe0b4;margin-bottom:12px}
+#family-hero .hero-lede,#family-hero .hero-support{color:#fff;max-width:74ch;margin-inline:auto;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+#family-hero .hero-lede{font-size:clamp(1.05rem,1.38vw,1.25rem);line-height:1.45}
+#family-hero .hero-support{font-size:clamp(.96rem,1.17vw,1.08rem);line-height:1.45;margin-bottom:23px}
+#family-hero .hero-actions{justify-content:center;gap:14px}
+#family-hero .hero-actions .button{min-width:220px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+#family-hero .hero-actions .text-action{display:inline-flex;justify-content:center;min-width:196px;min-height:50px;padding:12px 22px;border:1px solid rgba(255,255,255,.9);border-radius:3px;color:#fff;text-decoration:none;background:rgba(4,18,38,.34);transition:background .2s ease,transform .2s ease}
+#family-hero .hero-actions .text-action:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+#family-hero .hero-media{position:absolute;z-index:0;inset:0;display:block;min-height:0;max-height:none;margin:0;border:0;border-radius:0;box-shadow:none;overflow:hidden}
+#family-hero .hero-media>img{width:100%;height:100%;object-fit:cover;object-position:center 43%}
+#family-hero .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,14,29,.06) 0%,rgba(3,14,29,.24) 27%,rgba(3,14,29,.7) 57%,rgba(3,14,29,.94) 100%)}
+#family-hero .hero-media-label{display:none}
+@media(max-width:900px){#family-hero .hero-grid{padding-bottom:clamp(30px,5vh,52px)}#family-hero .hero-copy-block h1{font-size:clamp(2.15rem,5vw,3.3rem)}}
+@media(max-width:700px){
+  #family-hero{background:linear-gradient(145deg,#0d284b 0%,#071932 80%);background-color:#071932}
+  #family-hero .hero-grid,#family-hero[data-hero-density="compact"] .hero-grid,#family-hero[data-hero-density="tight"] .hero-grid{display:block;width:min(calc(100% - 36px),1200px);height:auto;padding:38px 0 42px}
+  #family-hero .hero-copy-block{text-align:left}
+  #family-hero .hero-copy-block h1,#family-hero[data-hero-density="compact"] h1,#family-hero[data-hero-density="tight"] h1{max-width:17ch;margin:0 0 16px;font-size:clamp(2.1rem,8vw,3.1rem)}
+  #family-hero .hero-lede,#family-hero .hero-support{margin-inline:0}
+  #family-hero .hero-actions{justify-content:flex-start}
+  #family-hero .hero-media{display:none}
+}
+@media(max-width:430px){#family-hero .hero-grid{padding-top:32px;padding-bottom:38px}#family-hero .hero-actions{align-items:stretch;flex-direction:column}#family-hero .hero-actions .button,#family-hero .hero-actions .text-action{width:100%;min-width:0}}
+
 /* v011: six consistent service icons replace the family-care photos. */
 .family-more-care{margin:22px 0 0;text-align:center;color:#4c5968;font-size:.98rem}
 .family-more-care a{color:var(--maroon);font-weight:700}
@@ -123,3 +152,40 @@ img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offs
 .family-icon{display:grid;place-items:center;flex:none;width:84px;height:84px;margin-bottom:22px;border:1px solid rgba(244,200,135,.62);border-radius:18px;background:rgba(244,200,135,.09);color:#f4c887}
 .family-icon svg{display:block;width:58px;height:58px}
 @media(max-width:700px){.family-grid .service-card-icon{min-height:275px;padding:25px}.family-icon{width:74px;height:74px;margin-bottom:17px}.family-icon svg{width:53px;height:53px}}
+
+/* v020: merge the dentist introduction into the cosmetic focus above case proof. */
+.cosmetic-focus{background:#f5f0ec;border-top:1px solid #e7dcd5;border-bottom:1px solid #e7dcd5}
+.cosmetic-focus-layout{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(28px,4.5vw,62px);align-items:stretch}
+.cosmetic-focus-photo{min-width:0;margin:0;overflow:hidden;background:#e4ddd7;box-shadow:14px 14px 0 #e6d9d1}
+.cosmetic-focus-photo img{display:block;width:100%;height:100%;min-height:430px;object-fit:cover;object-position:54% center}
+.cosmetic-focus-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:clamp(8px,2vw,26px) 0}
+.cosmetic-focus-copy h2{max-width:17ch;margin:0 0 24px;color:var(--navy)}
+.cosmetic-focus-copy p:not(.eyebrow){max-width:68ch;line-height:1.62}
+.cosmetic-focus-copy .text-action{display:inline-flex;align-items:center;min-height:44px;margin-top:7px}
+@media(max-width:800px){.cosmetic-focus-layout{grid-template-columns:1fr;gap:23px}.cosmetic-focus-photo img{height:auto;min-height:0;aspect-ratio:4/3;object-position:50% 42%}.cosmetic-focus-copy{padding:0}.cosmetic-focus-copy h2{max-width:none;margin-bottom:16px}}
+@media(max-width:700px){.cosmetic-focus-photo{box-shadow:9px 9px 0 #e6d9d1}.cosmetic-focus-photo img{aspect-ratio:4/3}.cosmetic-focus-copy p:not(.eyebrow){line-height:1.55}}
+
+/* v022: the two service categories sit together as one clear care guide. */
+.family-care{padding-bottom:clamp(48px,6vw,82px)}
+.family-care + .secondary-care{padding-top:clamp(48px,6vw,82px)}
+.family-care .section-heading{max-width:850px}
+.secondary-care .section-heading h2{max-width:650px}
+
+/* v023: concise patient perspectives immediately follow the dentist. */
+#cosmetic-focus + #patient-voices{padding-block:clamp(50px,5vw,74px)}
+#cosmetic-focus + #patient-voices .section-heading{margin-bottom:28px}
+#cosmetic-focus + #patient-voices .review-card{min-height:245px}
+
+/* v024 first-party practice gallery inside Plan your visit. */
+.office-gallery{margin-top:42px;padding:clamp(24px,3vw,42px);background:#fff;border-top:4px solid var(--maroon);box-shadow:0 12px 30px rgba(0,24,69,.07)}
+.office-gallery-layout{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:center;gap:clamp(36px,6vw,90px)}
+.office-gallery-copy{max-width:480px}.office-gallery-copy h3{font-size:clamp(2rem,3vw,3.15rem);margin-bottom:19px}.office-gallery-copy>p:not(.eyebrow){color:#4c5968;font-size:1.08rem}.office-gallery-copy .text-action{margin-top:7px}
+.office-gallery-preview{display:block;position:relative;min-width:0;aspect-ratio:600/335;overflow:hidden;border-radius:4px;background:var(--navy);box-shadow:15px 15px 0 var(--pale);color:#fff;text-decoration:none}
+.office-gallery-preview img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}.office-gallery-preview:hover img,.office-gallery-preview:focus-visible img{transform:scale(1.025)}
+.office-gallery-count{position:absolute;top:16px;right:16px;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:2px;background:rgba(0,24,69,.9);font-weight:700;font-size:.8rem}.office-gallery-count svg{width:19px;height:19px}
+.office-gallery-overlay{position:absolute;inset:auto 0 0;display:flex;flex-direction:column;gap:2px;padding:47px 23px 19px;background:linear-gradient(transparent,rgba(0,24,69,.95));color:#fff}.office-gallery-overlay strong{font-family:Roboto,Arial,sans-serif;font-size:1.5rem}.office-gallery-overlay>span{font-size:.88rem}.office-gallery-preview:hover{color:#fff}
+.office-gallery-dialog{width:min(94vw,900px);max-height:94vh;padding:20px 20px 16px;border:0;border-radius:5px;background:#fff;color:var(--ink);box-shadow:0 24px 70px rgba(0,24,69,.3)}.office-gallery-dialog::backdrop{background:rgba(0,16,41,.83)}
+.office-gallery-dialog figure{margin:0}.office-gallery-dialog figure img{width:100%;height:auto;max-height:72vh;object-fit:contain;background:var(--navy)}.office-gallery-dialog figcaption{padding:9px 0 0;font-size:.93rem}.office-gallery-close{position:absolute;z-index:1;top:24px;right:24px;width:40px;height:40px;border:0;border-radius:3px;background:rgba(0,24,69,.9);color:#fff;font-size:1.8rem;line-height:1;cursor:pointer}
+.office-gallery-controls{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:15px}.office-gallery-controls button{min-height:44px;padding:8px 13px;border:1px solid var(--maroon);border-radius:3px;background:#fff;color:var(--maroon);font-weight:700;cursor:pointer}.office-gallery-controls button:hover{background:var(--maroon);color:#fff}.office-gallery-controls span{font-size:.9rem;font-weight:700;white-space:nowrap}
+@media(max-width:800px){.office-gallery-layout{grid-template-columns:1fr}.office-gallery-copy{max-width:680px}}
+@media(max-width:430px){.office-gallery-preview{aspect-ratio:4/3;box-shadow:8px 8px 0 var(--pale)}.office-gallery-overlay{padding:44px 16px 14px}.office-gallery-overlay strong{font-size:1.25rem}.office-gallery-dialog{width:96vw;padding:12px}.office-gallery-close{top:15px;right:15px}.office-gallery-controls{gap:5px}.office-gallery-controls button{padding:7px 9px;font-size:.82rem}}

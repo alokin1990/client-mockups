@@ -98,3 +98,38 @@ directionsRail?.addEventListener('focusin', event => {
     }
   });
 });
+
+// One visible preview opens the nine first-party practice photos; the link remains useful without JavaScript.
+const galleryTrigger = document.querySelector('[data-gallery-open]');
+const galleryDialog = document.querySelector('#office-gallery-dialog');
+const galleryPhoto = galleryDialog?.querySelector('[data-gallery-image]');
+const galleryCaption = galleryDialog?.querySelector('[data-gallery-caption]');
+const galleryPosition = galleryDialog?.querySelector('[data-gallery-position]');
+const galleryPhotos = [{"src": "assets/office-gallery-01.webp", "alt": "Dr. Curington discussing dental care with a patient"}, {"src": "assets/office-gallery-02.webp", "alt": "Dr. Curington at the reception desk"}, {"src": "assets/office-gallery-03.webp", "alt": "A conversation at the reception desk"}, {"src": "assets/office-gallery-04.webp", "alt": "The reception and waiting area"}, {"src": "assets/office-gallery-05.webp", "alt": "Dr. Curington speaking with a patient"}, {"src": "assets/office-gallery-06.webp", "alt": "The reception counter"}, {"src": "assets/office-gallery-07.webp", "alt": "The reception area and hallway"}, {"src": "assets/office-gallery-08.webp", "alt": "A dental treatment room"}, {"src": "assets/office-gallery-09.webp", "alt": "Dental care in a treatment room"}];
+let galleryIndex = 3;
+function showGalleryPhoto(index) {
+  if (!galleryPhoto || !galleryCaption || !galleryPosition) return;
+  galleryIndex = (index + galleryPhotos.length) % galleryPhotos.length;
+  const photo = galleryPhotos[galleryIndex];
+  galleryPhoto.src = photo.src;
+  galleryPhoto.alt = photo.alt;
+  galleryCaption.textContent = photo.alt;
+  galleryPosition.textContent = `${galleryIndex + 1} of ${galleryPhotos.length}`;
+}
+galleryTrigger?.addEventListener('click', event => {
+  if (!galleryDialog || typeof galleryDialog.showModal !== 'function') return;
+  event.preventDefault();
+  showGalleryPhoto(3);
+  galleryDialog.showModal();
+});
+galleryDialog?.querySelector('[data-gallery-close]')?.addEventListener('click', () => galleryDialog.close());
+galleryDialog?.querySelector('[data-gallery-prev]')?.addEventListener('click', () => showGalleryPhoto(galleryIndex - 1));
+galleryDialog?.querySelector('[data-gallery-next]')?.addEventListener('click', () => showGalleryPhoto(galleryIndex + 1));
+galleryDialog?.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') { event.preventDefault(); showGalleryPhoto(galleryIndex - 1); }
+  if (event.key === 'ArrowRight') { event.preventDefault(); showGalleryPhoto(galleryIndex + 1); }
+});
+galleryDialog?.addEventListener('click', event => {
+  if (event.target === galleryDialog) galleryDialog.close();
+});
+galleryDialog?.addEventListener('close', () => galleryTrigger?.focus());
