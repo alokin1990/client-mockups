@@ -9,6 +9,8 @@
 .afd-text-link { display: inline-flex; width: fit-content; color: #a57b37; font-size: 14px; font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
 .afd-text-link:hover, .afd-outline-link:hover { color: #d1ab64; }
 .afd-addition a:focus-visible { outline: 3px solid #d1ab64; outline-offset: 4px; }
+#section-86-14 .box-border { border: 0; background: #fff; box-shadow: 0 8px 28px rgba(28, 51, 68, .08); transition: box-shadow .4s cubic-bezier(.22, 1, .36, 1); }
+#section-86-14 .box-border:hover { box-shadow: 0 14px 34px rgba(28, 51, 68, .13); }
 .afd-team { padding: 88px 0 96px; background: #f6f4ef; color: #24394a; }
 .afd-team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .afd-team-card { min-width: 0; background: #fff; box-shadow: 0 8px 30px rgba(21, 40, 54, .08); transition: box-shadow .45s cubic-bezier(.22, 1, .36, 1); }
@@ -62,4 +64,4 @@
 @media (max-width: 800px) { .afd-finance-section .afd-finance-overview, .afd-finance-section .afd-finance-grid { grid-template-columns: 1fr; } .afd-finance-section .afd-logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .afd-wrap { width: min(100% - 36px, 460px); } .afd-team, .afd-reviews { padding: 65px 0 72px; } .afd-intro { font-size: 16px; margin: 17px 0 30px; } .afd-team-grid, .afd-review-grid { grid-template-columns: 1fr; gap: 18px; } .afd-team-card__body { min-height: auto; } .afd-review-card { padding: 26px 24px; } .afd-review-card blockquote { font-size: 17px; } .afd-team-foot { align-items: flex-start; } }
 @media (max-width: 480px) { .afd-finance-section .afd-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .afd-finance-section .afd-logo-item { min-height: 76px; } }
-@media (prefers-reduced-motion: reduce) { .afd-motion-ready .afd-reveal { opacity: 1; transform: none; transition: none; } .afd-team-card, .afd-team-card img, #inner_content-14-103 [data-aos] { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .afd-motion-ready .afd-reveal { opacity: 1; transform: none; transition: none; } .afd-team-card, .afd-team-card img, #section-86-14 .box-border, #inner_content-14-103 [data-aos] { transition: none !important; } }
