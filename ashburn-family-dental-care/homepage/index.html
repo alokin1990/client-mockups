@@ -1,0 +1,1700 @@
+<!DOCTYPE html>
+<html lang="en-US" >
+<head>
+<meta charset="UTF-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- WP_HEAD() START -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Montserrat:700,regular,|Playfair+Display:500,700,regular," >
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:700,regular,|Playfair+Display:500,700,regular,">
+<title>Dentist Ashburn, VA | Ashburn Family Dental Care</title>
+<meta name="dc.title" content="Dentist Ashburn, VA | Ashburn Family Dental Care">
+<meta name="dc.description" content="Dentist in Ashburn, VA providing quality family dental care with gentle, personalized service. Schedule your appointment today.">
+<meta name="dc.relation" content="https://www.ashburnfamilydentalcare.com/">
+<meta name="dc.source" content="https://www.ashburnfamilydentalcare.com/">
+<meta name="dc.language" content="en_US">
+<meta name="description" content="Dentist in Ashburn, VA providing quality family dental care with gentle, personalized service. Schedule your appointment today.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.ashburnfamilydentalcare.com/">
+<script id="website-schema" type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.ashburnfamilydentalcare.com/#website","name":"Ashburn Family Dental Care","alternateName":"Ashburn Family Dental Care","description":"","url":"https://www.ashburnfamilydentalcare.com","publisher":{"@id":"https://www.ashburnfamilydentalcare.com/#organization"}}</script>
+<meta property="og:url" content="https://www.ashburnfamilydentalcare.com/">
+<meta property="og:site_name" content="Ashburn Family Dental Care">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dentist Ashburn, VA | Ashburn Family Dental Care">
+<meta property="og:description" content="Dentist in Ashburn, VA providing quality family dental care with gentle, personalized service. Schedule your appointment today.">
+<meta property="og:image" content="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp">
+<meta property="og:image:secure_url" content="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp">
+<meta property="og:image:width" content="1100">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Ashburn Family Dental Care logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dentist Ashburn, VA | Ashburn Family Dental Care">
+<meta name="twitter:description" content="Dentist in Ashburn, VA providing quality family dental care with gentle, personalized service. Schedule your appointment today.">
+<meta name="twitter:image" content="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp">
+<link rel="alternate" type="application/rss+xml" title="Ashburn Family Dental Care &raquo; Feed" href="https://www.ashburnfamilydentalcare.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Ashburn Family Dental Care &raquo; Comments Feed" href="https://www.ashburnfamilydentalcare.com/comments/feed/" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ashburn Family Dental Care","url":"https://www.ashburnfamilydentalcare.com","alternateName":"Ashburn Family Dental Care","description":"Ashburn Family Dental Care","logo":"https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp","sameAs":["https://www.facebook.com/ronaldraydds/","https://www.yelp.com/biz/ronald-ray-dds-and-associates-ashburn"],"contactPoint":[{"@type":"ContactPoint","telephone":"+17038580045","email":"frontoffice@ashburnfamilydentalcenter.com","contactType":"customer support"}],"telephone":"+17038580045","@id":"https://www.ashburnfamilydentalcare.com/#organization"}</script>
+		<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","image":"https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp","@id":"https://www.ashburnfamilydentalcare.com/#organization","name":"Ashburn Family Dental Care","telephone":"+17038580045","address":{"@type":"PostalAddress","streetAddress":"43930 Farmwell Hunt Plaza #136","addressLocality":"Ashburn","addressRegion":"VA","postalCode":"20147","addressCountry":"United States"},"geo":{"@type":"GeoCoordinates","latitude":"39.02412976730653","longitude":"-77.48045320313722"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","opens":"08:00","closes":"17:00","dayOfWeek":"https://schema.org/Monday"},{"@type":"OpeningHoursSpecification","opens":"08:00","closes":"17:00","dayOfWeek":"https://schema.org/Tuesday"},{"@type":"OpeningHoursSpecification","opens":"08:00","closes":"17:00","dayOfWeek":"https://schema.org/Wednesday"},{"@type":"OpeningHoursSpecification","opens":"08:00","closes":"17:00","dayOfWeek":"https://schema.org/Thursday"},{"@type":"OpeningHoursSpecification","opens":"08:00","closes":"17:00","dayOfWeek":"https://schema.org/Friday"}]}</script>
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--base: #ffffff;--wp--preset--color--contrast: #000000;--wp--preset--color--primary: #9DFF20;--wp--preset--color--secondary: #345C00;--wp--preset--color--tertiary: #F6F6F6;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem);--wp--preset--font-size--medium: clamp(1rem, 1rem + ((1vw - 0.2rem) * 0.227), 1.125rem);--wp--preset--font-size--large: clamp(1.75rem, 1.75rem + ((1vw - 0.2rem) * 0.227), 1.875rem);--wp--preset--font-size--x-large: 2.25rem;--wp--preset--font-size--xx-large: clamp(6.1rem, 6.1rem + ((1vw - 0.2rem) * 7.091), 10rem);--wp--preset--font-family--dm-sans: "DM Sans", sans-serif;--wp--preset--font-family--ibm-plex-mono: 'IBM Plex Mono', monospace;--wp--preset--font-family--inter: "Inter", sans-serif;--wp--preset--font-family--system-font: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;--wp--preset--font-family--source-serif-pro: "Source Serif Pro", serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: clamp(1.5rem, 5vw, 2rem);--wp--preset--spacing--40: clamp(1.8rem, 1.8rem + ((1vw - 0.48rem) * 2.885), 3rem);--wp--preset--spacing--50: clamp(2.5rem, 8vw, 4.5rem);--wp--preset--spacing--60: clamp(3.75rem, 10vw, 7rem);--wp--preset--spacing--70: clamp(5rem, 5.25rem + ((1vw - 0.48rem) * 9.096), 8rem);--wp--preset--spacing--80: clamp(7rem, 14vw, 11rem);--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 650px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks { padding-top: var(--wp--style--root--padding-top); padding-bottom: var(--wp--style--root--padding-bottom); }.has-global-padding { padding-right: var(--wp--style--root--padding-right); padding-left: var(--wp--style--root--padding-left); }.has-global-padding > .alignfull { margin-right: calc(var(--wp--style--root--padding-right) * -1); margin-left: calc(var(--wp--style--root--padding-left) * -1); }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) { padding-right: 0; padding-left: 0; }.has-global-padding :where(:not(.alignfull.is-layout-flow) > .has-global-padding:not(.wp-block-block, .alignfull)) > .alignfull { margin-left: 0; margin-right: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 1.5rem; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 1.5rem; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 1.5rem;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 1.5rem;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 1.5rem;}:root :where(.is-layout-grid){gap: 1.5rem;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{background-color: var(--wp--preset--color--base);color: var(--wp--preset--color--contrast);font-family: var(--wp--preset--font-family--system-font);font-size: var(--wp--preset--font-size--medium);line-height: 1.6;--wp--style--root--padding-top: var(--wp--preset--spacing--40);--wp--style--root--padding-right: var(--wp--preset--spacing--30);--wp--style--root--padding-bottom: var(--wp--preset--spacing--40);--wp--style--root--padding-left: var(--wp--preset--spacing--30);}a:where(:not(.wp-element-button)){color: var(--wp--preset--color--contrast);text-decoration: underline;}:root :where(a:where(:not(.wp-element-button)):hover){text-decoration: none;}:root :where(a:where(:not(.wp-element-button)):focus){text-decoration: underline dashed;}:root :where(a:where(:not(.wp-element-button)):active){color: var(--wp--preset--color--secondary);text-decoration: none;}h1, h2, h3, h4, h5, h6{font-weight: 400;line-height: 1.4;}h1{font-size: clamp(2.032rem, 2.032rem + ((1vw - 0.2rem) * 2.896), 3.625rem);line-height: 1.2;}h2{font-size: clamp(2.625rem, calc(2.625rem + ((1vw - 0.48rem) * 8.4135)), 3.25rem);line-height: 1.2;}h3{font-size: var(--wp--preset--font-size--x-large);}h4{font-size: var(--wp--preset--font-size--large);}h5{font-size: var(--wp--preset--font-size--medium);font-weight: 700;text-transform: uppercase;}h6{font-size: var(--wp--preset--font-size--medium);text-transform: uppercase;}:root :where(.wp-element-button, .wp-block-button__link){background-color: var(--wp--preset--color--primary);border-radius: 0;border-width: 0;color: var(--wp--preset--color--contrast);font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}:root :where(.wp-element-button:visited, .wp-block-button__link:visited){color: var(--wp--preset--color--contrast);}:root :where(.wp-element-button:hover, .wp-block-button__link:hover){background-color: var(--wp--preset--color--contrast);color: var(--wp--preset--color--base);}:root :where(.wp-element-button:focus, .wp-block-button__link:focus){background-color: var(--wp--preset--color--contrast);color: var(--wp--preset--color--base);}:root :where(.wp-element-button:active, .wp-block-button__link:active){background-color: var(--wp--preset--color--secondary);color: var(--wp--preset--color--base);}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-base-color{color: var(--wp--preset--color--base) !important;}.has-contrast-color{color: var(--wp--preset--color--contrast) !important;}.has-primary-color{color: var(--wp--preset--color--primary) !important;}.has-secondary-color{color: var(--wp--preset--color--secondary) !important;}.has-tertiary-color{color: var(--wp--preset--color--tertiary) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-base-background-color{background-color: var(--wp--preset--color--base) !important;}.has-contrast-background-color{background-color: var(--wp--preset--color--contrast) !important;}.has-primary-background-color{background-color: var(--wp--preset--color--primary) !important;}.has-secondary-background-color{background-color: var(--wp--preset--color--secondary) !important;}.has-tertiary-background-color{background-color: var(--wp--preset--color--tertiary) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-base-border-color{border-color: var(--wp--preset--color--base) !important;}.has-contrast-border-color{border-color: var(--wp--preset--color--contrast) !important;}.has-primary-border-color{border-color: var(--wp--preset--color--primary) !important;}.has-secondary-border-color{border-color: var(--wp--preset--color--secondary) !important;}.has-tertiary-border-color{border-color: var(--wp--preset--color--tertiary) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-xx-large-font-size{font-size: var(--wp--preset--font-size--xx-large) !important;}.has-dm-sans-font-family{font-family: var(--wp--preset--font-family--dm-sans) !important;}.has-ibm-plex-mono-font-family{font-family: var(--wp--preset--font-family--ibm-plex-mono) !important;}.has-inter-font-family{font-family: var(--wp--preset--font-family--inter) !important;}.has-system-font-font-family{font-family: var(--wp--preset--font-family--system-font) !important;}.has-source-serif-pro-font-family{font-family: var(--wp--preset--font-family--source-serif-pro) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='oxygen-css' href='https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/oxygen.css?ver=4.9.8' media='all' />
+<script id="jquery-core-js" src="https://www.ashburnfamilydentalcare.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<link rel="https://api.w.org/" href="https://www.ashburnfamilydentalcare.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.ashburnfamilydentalcare.com/wp-json/wp/v2/pages/14" /><meta name="ti-site-data" content="eyJyIjoiMTowITc6MCEzMDowIiwibyI6Imh0dHBzOlwvXC93d3cuYXNoYnVybmZhbWlseWRlbnRhbGNhcmUuY29tP3RpLW9ubGluZS11c2Vycy1nb29nbGU9MSZhbXA7cD0lMkYmYW1wO193cG5vbmNlPWJlNTgwYWUyMTAifQ==" /><link href="https://fonts.cdnfonts.com/css/playlist" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" />
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" media="print" onload="this.media='all'" />
+<noscript>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" /> </noscript>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<style class="wp-fonts-local">
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/dm-sans/DMSans-Regular.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"DM Sans";font-style:italic;font-weight:400;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/dm-sans/DMSans-Regular-Italic.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:700;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/dm-sans/DMSans-Bold.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"DM Sans";font-style:italic;font-weight:700;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/dm-sans/DMSans-Bold-Italic.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:300;font-display:block;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/ibm-plex-mono/IBMPlexMono-Light.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:block;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/ibm-plex-mono/IBMPlexMono-Regular.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"IBM Plex Mono";font-style:italic;font-weight:400;font-display:block;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/ibm-plex-mono/IBMPlexMono-Italic.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:700;font-display:block;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/ibm-plex-mono/IBMPlexMono-Bold.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:Inter;font-style:normal;font-weight:200 900;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/inter/Inter-VariableFont_slnt,wght.ttf') format('truetype');font-stretch:normal;}
+@font-face{font-family:"Source Serif Pro";font-style:normal;font-weight:200 900;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/source-serif-pro/SourceSerif4Variable-Roman.ttf.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:"Source Serif Pro";font-style:italic;font-weight:200 900;font-display:fallback;src:url('https://www.ashburnfamilydentalcare.com/wp-content/themes/oxygen-is-not-a-theme/assets/fonts/source-serif-pro/SourceSerif4Variable-Italic.ttf.woff2') format('woff2');font-stretch:normal;}
+</style>
+<link rel="icon" href="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-1.webp" sizes="32x32" />
+<link rel="icon" href="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-1.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-1.webp" />
+<meta name="msapplication-TileImage" content="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-1.webp" />
+<style id="afdc-mobile-controls-style">/* Approved Ashburn v2; existing desktop controls and destinations are preserved. */
+@media (max-width:1120px) {
+ body:has(#div_block-228-103) { padding-bottom:calc(74px + env(safe-area-inset-bottom,0px)) !important; }
+ #div_block-228-103 {
+  position:fixed !important; inset:auto 0 0 0 !important;
+  display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:0 !important; width:100% !important; max-width:none !important;
+  height:auto !important; min-height:58px !important; box-sizing:border-box !important;
+  margin:0 !important; padding:0 0 env(safe-area-inset-bottom,0px) !important;
+  background:#243746 !important; border:0 !important; border-top:2px solid #c5a059 !important;
+  border-radius:0 !important; box-shadow:0 -2px 12px rgba(20,33,44,.12) !important;
+  z-index:10001 !important; overflow:visible !important;
+  opacity:1; visibility:visible; transform:none;
+  transition:opacity .12s ease,visibility 0s !important;
+ }
+ #div_block-228-103 > a {
+  display:flex !important; flex-direction:row !important; align-items:center !important; justify-content:center !important;
+  gap:10px !important; position:relative !important; min-width:0 !important;
+  width:100% !important; min-height:56px !important; height:56px !important; box-sizing:border-box !important;
+  margin:0 !important; padding:10px 12px !important; border:0 !important; border-radius:0 !important;
+  color:#fff !important; background:#243746 !important; text-decoration:none !important;
+  font-family:Montserrat,sans-serif !important; font-size:16px !important; line-height:1.25 !important;
+  font-weight:600 !important; text-transform:none !important; letter-spacing:0 !important;
+  white-space:nowrap !important; box-shadow:none !important;
+ }
+ #div_block-228-103 > #div_block-234-103 { border-right:1px solid #c5a059 !important; }
+ #div_block-228-103 .ct-text-block { color:inherit !important; font:inherit !important; text-transform:none !important; letter-spacing:0 !important; }
+ #div_block-228-103 #text_block-232-103 { display:none !important; }
+ #div_block-228-103 #text_block-236-103,#div_block-228-103 #text_block-238-103 { display:block !important; }
+ #div_block-228-103 .ct-fancy-icon { display:flex !important; flex:0 0 20px !important; width:20px !important; height:20px !important; margin:0 !important; padding:0 !important; background:none !important; color:#fff !important; }
+ #div_block-228-103 .ct-fancy-icon svg { display:block !important; width:20px !important; height:20px !important; fill:currentColor !important; }
+ #div_block-228-103 > a:hover,#div_block-228-103 > a:active { background:#304d62 !important; }
+ #div_block-228-103 > a:focus-visible { outline:2px solid #fff !important; outline-offset:-5px !important; background:#304d62 !important; }
+ #div_block-228-103.afdc-controls-hidden { opacity:0 !important; visibility:hidden !important; pointer-events:none !important; transition:opacity .12s ease,visibility 0s .12s !important; }
+ #_header-2-103.afdc-scroll-nav {
+  position:fixed !important; top:var(--afdc-nav-top,0px) !important; left:0 !important; right:0 !important;
+  width:100% !important; z-index:10000 !important; overflow:visible !important;
+  transition:top .18s ease,background-color .18s ease !important;
+ }
+ #_header-2-103.afdc-scroll-nav > #_header_row-3-103 { display:block !important; }
+ #_header-2-103.afdc-scroll-nav > #_header_row-50-103,
+ #_header-2-103.afdc-scroll-nav > #_header_row-57-103 { display:none !important; }
+ #_header-2-103.afdc-scroll-nav.afdc-nav-raised { background-color:#2c3e50 !important; box-shadow:0 2px 10px rgba(20,33,44,.12) !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+ #div_block-228-103,#div_block-228-103.afdc-controls-hidden,#_header-2-103.afdc-scroll-nav { transition:none !important; }
+}
+</style>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5LKP6BSD');</script>
+<!-- End Google Tag Manager -->
+	
+	<script>var $wc_load=function(a){return JSON.parse(JSON.stringify(a))},$wc_leads=$wc_leads||{doc:{url:$wc_load(document.URL),ref:$wc_load(document.referrer),search:$wc_load(location.search),hash:$wc_load(location.hash)}};</script>
+<script src="https://s.ksrndkehqnwntyxlhgto.com/166071.js"></script><link rel='stylesheet' id='oxygen-cache-103-css' href='https://www.ashburnfamilydentalcare.com/wp-content/uploads/oxygen/css/103.css?cache=1794511714&#038;ver=7.1.4' media='all' />
+<link rel='stylesheet' id='oxygen-cache-14-css' href='https://www.ashburnfamilydentalcare.com/wp-content/uploads/oxygen/css/14.css?cache=1794511958&#038;ver=7.1.4' media='all' />
+<link rel='stylesheet' id='oxygen-universal-styles-css' href='https://www.ashburnfamilydentalcare.com/wp-content/uploads/oxygen/css/universal.css?cache=1794854348&#038;ver=7.1.4' media='all' />
+<!-- END OF WP_HEAD() -->
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+<link rel="stylesheet" href="live-additions.css">
+<script defer src="live-motion.js"></script>
+</head>
+<body class="home wp-singular page-template-default page page-id-14 wp-embed-responsive wp-theme-oxygen-is-not-a-theme  oxygen-body" >
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5LKP6BSD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+	  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    function normalizeToInternational(num) {
+      // Strip all non-digits
+      var digits = num.replace(/\D+/g, "");
+      // If starts with "1" and is 11 digits → +1XXXXXXXXXX
+      if (digits.length === 11 && digits.startsWith("1")) {
+        return "+" + digits;
+      }
+      // If 10 digits → assume US → +1XXXXXXXXXX
+      if (digits.length === 10) {
+        return "+1" + digits;
+      }
+      // Otherwise just return as-is with +
+      return digits ? "+" + digits : null;
+    }
+
+    function syncTelLinks() {
+      var swapped = null;
+
+      // Find any visible swapped number
+      document.querySelectorAll("a[href^='tel:']").forEach(function (a) {
+        var visible = a.textContent.trim();
+        var intl = normalizeToInternational(visible);
+        if (intl) swapped = intl;
+      });
+
+      // Apply to all tel: links
+      if (swapped) {
+        document.querySelectorAll("a[href^='tel:']").forEach(function (a) {
+          a.setAttribute("href", "tel:" + swapped);
+        });
+      }
+    }
+
+    syncTelLinks();
+
+    // Keep watching for WC replacements
+    if (typeof MutationObserver !== "undefined") {
+      new MutationObserver(syncTelLinks)
+        .observe(document.body, { childList: true, subtree: true });
+    }
+
+    // Safety retries
+    setTimeout(syncTelLinks, 2000);
+    setTimeout(syncTelLinks, 5000);
+  });
+  </script>
+					<header id="_header-2-103" class="oxy-header-wrapper oxy-sticky-header oxy-overlay-header oxy-header" ><div id="_header_row-3-103" class="oxygen-hide-in-sticky oxy-header-row" ><div class="oxy-header-container"><div id="_header_left-4-103" class="oxy-header-left" ><a id="link-195-103" class="ct-link" href="https://www.ashburnfamilydentalcare.com/"   ><img loading="lazy" id="image-196-103" alt="ashburn logo white (1)" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/08/ashburn-logo-white-1.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/08/ashburn-logo-white-1.webp 960w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/08/ashburn-logo-white-1-300x169.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/08/ashburn-logo-white-1-768x432.webp 768w" sizes="(max-width: 960px) 100vw, 960px" /></a></div><div id="_header_center-5-103" class="oxy-header-center" ></div><div id="_header_right-6-103" class="oxy-header-right" ><div id="div_block-198-103" class="ct-div-block" ><a id="text_block-7-103" class="ct-link-text secondary-btn book-online" href="https://instant-scheduling.com/sch.php?kn=2652392"   >Book Online</a><div id="div_block-228-103" class="ct-div-block" ><a id="div_block-234-103" class="ct-link btn-main" href="tel:+17038580045"   ><div id="fancy_icon-235-103" class="ct-fancy-icon" ><svg id="svg-fancy_icon-235-103"><use xlink:href="#FontAwesomeicon-phone"></use></svg></div><div id="text_block-236-103" class="ct-text-block" >Call</div></a><a id="div_block-230-103" class="ct-link btn-main header-booking-button" href="https://instant-scheduling.com/sch.php?kn=3918942"   ><div id="fancy_icon-231-103" class="ct-fancy-icon" ><svg id="svg-fancy_icon-231-103"><use xlink:href="#FontAwesomeicon-calendar"></use></svg></div><div id="text_block-232-103" class="ct-text-block" >Make an Appointment</div><div id="text_block-238-103" class="ct-text-block" >Book Now</div></a></div></div><nav id="div_block-219-103" class="ct-div-block" >
+		<div id="-pro-menu-10-103" class="oxy-pro-menu " ><div class="oxy-pro-menu-mobile-open-icon  oxy-pro-menu-off-canvas-trigger oxy-pro-menu-off-canvas-right" data-off-canvas-alignment="right"><svg id="-pro-menu-10-103-open-icon"><use xlink:href="#FontAwesomeicon-align-justify"></use></svg></div>
+
+                
+        <div class="oxy-pro-menu-container  oxy-pro-menu-dropdown-links-visible-on-mobile oxy-pro-menu-dropdown-links-toggle oxy-pro-menu-show-dropdown" data-aos-duration="400" 
+
+             data-oxy-pro-menu-dropdown-animation="fade-up"
+             data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             data-entire-parent-toggles-dropdown="true"
+
+                          data-oxy-pro-menu-off-canvas-animation="slide-left"
+             
+                          data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             
+                          data-oxy-pro-menu-dropdown-links-on-mobile="toggle">
+             
+            <div class="menu-main-menu-container"><ul id="menu-main-menu" class="oxy-pro-menu-list"><li id="menu-item-113" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-113"><a href="https://www.ashburnfamilydentalcare.com/" aria-current="page">Home</a></li>
+<li id="menu-item-186" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://www.ashburnfamilydentalcare.com/about-us/">About Us</a>
+<ul class="sub-menu">
+	<li id="menu-item-187" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-187"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet The Team</a>
+	<ul class="sub-menu">
+		<li id="menu-item-322" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-322"><a href="#">Orthodontist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-323" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-323"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-scott-berman-dds/">Dr. Scott Berman, DDS</a></li>
+		</ul>
+</li>
+		<li id="menu-item-325" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-325"><a href="#">Endodontist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-324"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-sanam-kheirieh-dds/">Dr. Sanam Kheirieh, DDS</a></li>
+		</ul>
+</li>
+		<li id="menu-item-348" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-348"><a href="#">Dental Implant Specialist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-327" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-327"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-reza-tahernia-dmd/">Dr. Reza Tahernia, DMD</a></li>
+		</ul>
+</li>
+		<li id="menu-item-349" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-349"><a href="#">General Dentist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-331" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-331"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-gianandrea-wotfe/">Dr. Gianandrea Wotfe</a></li>
+			<li id="menu-item-332" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-332"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-peajmun-razmjou-dds/">Dr. Peajmun Razmjou, DDS</a></li>
+		</ul>
+</li>
+		<li id="menu-item-351" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-351"><a href="#">Anesthesiologist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-345" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-345"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-melody-akhavan-md/">Dr. Melody Akhavan, MD</a></li>
+		</ul>
+</li>
+		<li id="menu-item-326" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-326"><a href="#">Periodontist</a>
+		<ul class="sub-menu">
+			<li id="menu-item-746" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-746"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-amirreza-ghassemi-d-d-s-m-s-periodontist-in-ashburn-va/">Dr. Amirreza Ghassemi, D.D.S.</a></li>
+			<li id="menu-item-346" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-346"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-mahsa-abdolhosseini-dmd/">Dr. Mahsa Abdolhosseini, DMD</a></li>
+		</ul>
+</li>
+		<li id="menu-item-353" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-353"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">See All Team Members</a></li>
+	</ul>
+</li>
+	<li id="menu-item-189" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-189"><a href="https://www.ashburnfamilydentalcare.com/financing-insurance-options/">Financing and Insurance Options</a></li>
+	<li id="menu-item-190" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-190"><a href="https://www.ashburnfamilydentalcare.com/patient-forms/">Patient Forms</a></li>
+	<li id="menu-item-191" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191"><a href="https://www.ashburnfamilydentalcare.com/patient-information/">Patient Information</a></li>
+	<li id="menu-item-294" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-294"><a href="https://www.ashburnfamilydentalcare.com/frequently-asked-questions/">FAQs</a></li>
+</ul>
+</li>
+<li id="menu-item-200" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-200"><a href="https://www.ashburnfamilydentalcare.com/services/">Services</a>
+<ul class="sub-menu">
+	<li id="menu-item-222" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-222"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/">General Dentistry</a>
+	<ul class="sub-menu">
+		<li id="menu-item-675" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-675"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/fluoride-treatment/">Fluoride Treatment</a></li>
+		<li id="menu-item-676" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-676"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-x-rays/">Dental X-Rays</a></li>
+		<li id="menu-item-677" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-677"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/teeth-cleaning/">Teeth Cleaning</a></li>
+		<li id="menu-item-684" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-684"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-sealants/">Dental Sealants</a></li>
+	</ul>
+</li>
+	<li id="menu-item-269" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-269"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/">Cosmetic Dentist</a>
+	<ul class="sub-menu">
+		<li id="menu-item-270" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/teeth-whitening/">Teeth Whitening</a></li>
+		<li id="menu-item-271" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/veneers/">Porcelain Veneers</a></li>
+	</ul>
+</li>
+	<li id="menu-item-272" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-272"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/">Orthodontics</a>
+	<ul class="sub-menu">
+		<li id="menu-item-273" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-273"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/invisalign/">Invisalign®</a></li>
+		<li id="menu-item-681" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-681"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/braces/">Braces</a></li>
+	</ul>
+</li>
+	<li id="menu-item-275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275"><a href="https://www.ashburnfamilydentalcare.com/emergency-dental-care/">Emergency Dentistry</a></li>
+	<li id="menu-item-281" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-281"><a href="https://www.ashburnfamilydentalcare.com/dental-sedation/">Dental Sedation</a></li>
+	<li id="menu-item-685" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-685"><a href="https://www.ashburnfamilydentalcare.com/specialty/">Specialty</a>
+	<ul class="sub-menu">
+		<li id="menu-item-305" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-305"><a href="https://www.ashburnfamilydentalcare.com/specialty/sleep-apnea-treatment/">Sleep Apnea Treatment</a></li>
+	</ul>
+</li>
+	<li id="menu-item-274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-274"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/">Dental Implants</a>
+	<ul class="sub-menu">
+		<li id="menu-item-682" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-682"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/implant-dentures/">Implant Dentures</a></li>
+		<li id="menu-item-683" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-683"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/single-tooth-implant/">Single Tooth Implant</a></li>
+	</ul>
+</li>
+	<li id="menu-item-217" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-217"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/">Restorative Dentistry</a>
+	<ul class="sub-menu">
+		<li id="menu-item-304" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-304"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/root-canal/">In-House Endodontic Care</a></li>
+		<li id="menu-item-112" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-112"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/same-day-cerec-crowns/">CEREC 3D</a></li>
+		<li id="menu-item-678" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-678"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dentures/">Dentures</a></li>
+		<li id="menu-item-679" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-679"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-bridges/">Dental Bridges</a></li>
+		<li id="menu-item-680" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-680"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-crowns/">Dental Crowns</a></li>
+	</ul>
+</li>
+	<li id="menu-item-674" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-674"><a href="https://www.ashburnfamilydentalcare.com/periodontics/">Periodontics</a></li>
+</ul>
+</li>
+<li id="menu-item-158" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-158"><a href="https://www.ashburnfamilydentalcare.com/contact/">Contact Us</a></li>
+</ul></div>
+            <div class="oxy-pro-menu-mobile-close-icon"><svg id="svg--pro-menu-10-103"><use xlink:href="#Lineariconsicon-cross"></use></svg></div>
+
+        </div>
+
+        </div>
+
+		<script type="text/javascript">
+			jQuery('#-pro-menu-10-103 .oxy-pro-menu-show-dropdown .menu-item-has-children > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"><svg class="oxy-pro-menu-dropdown-icon"><use xlink:href="#FontAwesomeicon-chevron-down"></use></svg></div>');
+            });
+            jQuery('#-pro-menu-10-103 .oxy-pro-menu-show-dropdown .menu-item:not(.menu-item-has-children) > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"></div>');
+            });			</script></nav></div></div></div><div id="_header_row-50-103" class="oxygen-hide-in-sticky oxygen-only-show-in-overlay oxy-header-row" ><div class="oxy-header-container"><div id="_header_left-51-103" class="oxy-header-left" ><div id="shortcode-52-103" class="ct-shortcode" ><img src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp" alt="Ashburn Family Dental Care logo" style="max-width:200px;"></div></div><div id="_header_center-53-103" class="oxy-header-center" ></div><div id="_header_right-54-103" class="oxy-header-right" ><div id="text_block-55-103" class="ct-text-block btn" >Make an Appointment</div><nav id="div_block-223-103" class="ct-div-block" >
+		<div id="-pro-menu-68-103" class="oxy-pro-menu " ><div class="oxy-pro-menu-mobile-open-icon  oxy-pro-menu-off-canvas-trigger oxy-pro-menu-off-canvas-right" data-off-canvas-alignment="right"><svg id="-pro-menu-68-103-open-icon"><use xlink:href="#FontAwesomeicon-align-justify"></use></svg></div>
+
+                
+        <div class="oxy-pro-menu-container  oxy-pro-menu-dropdown-links-visible-on-mobile oxy-pro-menu-dropdown-links-toggle oxy-pro-menu-show-dropdown" data-aos-duration="400" 
+
+             data-oxy-pro-menu-dropdown-animation="fade-up"
+             data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             data-entire-parent-toggles-dropdown="true"
+
+                          data-oxy-pro-menu-off-canvas-animation="slide-left"
+             
+                          data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             
+                          data-oxy-pro-menu-dropdown-links-on-mobile="toggle">
+             
+            <div class="menu-main-menu-container"><ul id="menu-main-menu-1" class="oxy-pro-menu-list"><li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-113"><a href="https://www.ashburnfamilydentalcare.com/" aria-current="page">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://www.ashburnfamilydentalcare.com/about-us/">About Us</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-187"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet The Team</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-322"><a href="#">Orthodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-323"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-scott-berman-dds/">Dr. Scott Berman, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-325"><a href="#">Endodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-324"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-sanam-kheirieh-dds/">Dr. Sanam Kheirieh, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-348"><a href="#">Dental Implant Specialist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-327"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-reza-tahernia-dmd/">Dr. Reza Tahernia, DMD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-349"><a href="#">General Dentist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-331"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-gianandrea-wotfe/">Dr. Gianandrea Wotfe</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-332"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-peajmun-razmjou-dds/">Dr. Peajmun Razmjou, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-351"><a href="#">Anesthesiologist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-345"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-melody-akhavan-md/">Dr. Melody Akhavan, MD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-326"><a href="#">Periodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-746"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-amirreza-ghassemi-d-d-s-m-s-periodontist-in-ashburn-va/">Dr. Amirreza Ghassemi, D.D.S.</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-346"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-mahsa-abdolhosseini-dmd/">Dr. Mahsa Abdolhosseini, DMD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-353"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">See All Team Members</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-189"><a href="https://www.ashburnfamilydentalcare.com/financing-insurance-options/">Financing and Insurance Options</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-190"><a href="https://www.ashburnfamilydentalcare.com/patient-forms/">Patient Forms</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191"><a href="https://www.ashburnfamilydentalcare.com/patient-information/">Patient Information</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-294"><a href="https://www.ashburnfamilydentalcare.com/frequently-asked-questions/">FAQs</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-200"><a href="https://www.ashburnfamilydentalcare.com/services/">Services</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-222"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/">General Dentistry</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-675"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/fluoride-treatment/">Fluoride Treatment</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-676"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-x-rays/">Dental X-Rays</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-677"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/teeth-cleaning/">Teeth Cleaning</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-684"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-sealants/">Dental Sealants</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-269"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/">Cosmetic Dentist</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/teeth-whitening/">Teeth Whitening</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/veneers/">Porcelain Veneers</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-272"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/">Orthodontics</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-273"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/invisalign/">Invisalign®</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-681"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/braces/">Braces</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275"><a href="https://www.ashburnfamilydentalcare.com/emergency-dental-care/">Emergency Dentistry</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-281"><a href="https://www.ashburnfamilydentalcare.com/dental-sedation/">Dental Sedation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-685"><a href="https://www.ashburnfamilydentalcare.com/specialty/">Specialty</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-305"><a href="https://www.ashburnfamilydentalcare.com/specialty/sleep-apnea-treatment/">Sleep Apnea Treatment</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-274"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/">Dental Implants</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-682"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/implant-dentures/">Implant Dentures</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-683"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/single-tooth-implant/">Single Tooth Implant</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-217"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/">Restorative Dentistry</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-304"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/root-canal/">In-House Endodontic Care</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-112"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/same-day-cerec-crowns/">CEREC 3D</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-678"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dentures/">Dentures</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-679"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-bridges/">Dental Bridges</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-680"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-crowns/">Dental Crowns</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-674"><a href="https://www.ashburnfamilydentalcare.com/periodontics/">Periodontics</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-158"><a href="https://www.ashburnfamilydentalcare.com/contact/">Contact Us</a></li>
+</ul></div>
+            <div class="oxy-pro-menu-mobile-close-icon"><svg id="svg--pro-menu-68-103"><use xlink:href="#Lineariconsicon-cross"></use></svg></div>
+
+        </div>
+
+        </div>
+
+		<script type="text/javascript">
+			jQuery('#-pro-menu-68-103 .oxy-pro-menu-show-dropdown .menu-item-has-children > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"><svg class="oxy-pro-menu-dropdown-icon"><use xlink:href="#FontAwesomeicon-chevron-down"></use></svg></div>');
+            });
+            jQuery('#-pro-menu-68-103 .oxy-pro-menu-show-dropdown .menu-item:not(.menu-item-has-children) > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"></div>');
+            });			</script></nav></div></div></div><div id="_header_row-57-103" class="oxygen-show-in-sticky-only oxy-header-row" ><div class="oxy-header-container"><div id="_header_left-58-103" class="oxy-header-left" ><a id="link-161-103" class="ct-link" href="https://www.ashburnfamilydentalcare.com/"   ><img  id="image-160-103" alt="Ashburn Family Dental Care logo" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp 1100w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-300x164.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-1024x559.webp 1024w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon-768x419.webp 768w" sizes="(max-width: 1100px) 100vw, 1100px" /></a></div><div id="_header_center-60-103" class="oxy-header-center" ></div><div id="_header_right-61-103" class="oxy-header-right" ><div id="div_block-211-103" class="ct-div-block" ><a id="link_text-209-103" class="ct-link-text secondary-btn book-online" href="https://instant-scheduling.com/sch.php?kn=2652392"   >Book Online</a><a id="text_block-62-103" class="ct-link-text btn-main book-online header-booking-button" href="https://www.ashburnfamilydentalcare.com/contact/"   >Make an Appointment</a></div><nav id="div_block-221-103" class="ct-div-block" >
+		<div id="-pro-menu-70-103" class="oxy-pro-menu " ><div class="oxy-pro-menu-mobile-open-icon  oxy-pro-menu-off-canvas-trigger oxy-pro-menu-off-canvas-right" data-off-canvas-alignment="right"><svg id="-pro-menu-70-103-open-icon"><use xlink:href="#FontAwesomeicon-align-justify"></use></svg></div>
+
+                
+        <div class="oxy-pro-menu-container  oxy-pro-menu-dropdown-links-visible-on-mobile oxy-pro-menu-dropdown-links-toggle oxy-pro-menu-show-dropdown" data-aos-duration="400" 
+
+             data-oxy-pro-menu-dropdown-animation="fade-up"
+             data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             data-entire-parent-toggles-dropdown="true"
+
+                          data-oxy-pro-menu-off-canvas-animation="slide-left"
+             
+                          data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             
+                          data-oxy-pro-menu-dropdown-links-on-mobile="toggle">
+             
+            <div class="menu-main-menu-container"><ul id="menu-main-menu-2" class="oxy-pro-menu-list"><li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-113"><a href="https://www.ashburnfamilydentalcare.com/" aria-current="page">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-186"><a href="https://www.ashburnfamilydentalcare.com/about-us/">About Us</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-187"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet The Team</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-322"><a href="#">Orthodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-323"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-scott-berman-dds/">Dr. Scott Berman, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-325"><a href="#">Endodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-324"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-sanam-kheirieh-dds/">Dr. Sanam Kheirieh, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-348"><a href="#">Dental Implant Specialist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-327"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-reza-tahernia-dmd/">Dr. Reza Tahernia, DMD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-349"><a href="#">General Dentist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-331"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-gianandrea-wotfe/">Dr. Gianandrea Wotfe</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-332"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-peajmun-razmjou-dds/">Dr. Peajmun Razmjou, DDS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-351"><a href="#">Anesthesiologist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-345"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-melody-akhavan-md/">Dr. Melody Akhavan, MD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-326"><a href="#">Periodontist</a>
+		<ul class="sub-menu">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-746"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-amirreza-ghassemi-d-d-s-m-s-periodontist-in-ashburn-va/">Dr. Amirreza Ghassemi, D.D.S.</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-346"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-mahsa-abdolhosseini-dmd/">Dr. Mahsa Abdolhosseini, DMD</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-353"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">See All Team Members</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-189"><a href="https://www.ashburnfamilydentalcare.com/financing-insurance-options/">Financing and Insurance Options</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-190"><a href="https://www.ashburnfamilydentalcare.com/patient-forms/">Patient Forms</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191"><a href="https://www.ashburnfamilydentalcare.com/patient-information/">Patient Information</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-294"><a href="https://www.ashburnfamilydentalcare.com/frequently-asked-questions/">FAQs</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-200"><a href="https://www.ashburnfamilydentalcare.com/services/">Services</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-222"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/">General Dentistry</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-675"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/fluoride-treatment/">Fluoride Treatment</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-676"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-x-rays/">Dental X-Rays</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-677"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/teeth-cleaning/">Teeth Cleaning</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-684"><a href="https://www.ashburnfamilydentalcare.com/general-dentistry/dental-sealants/">Dental Sealants</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-269"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/">Cosmetic Dentist</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-270"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/teeth-whitening/">Teeth Whitening</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271"><a href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/veneers/">Porcelain Veneers</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-272"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/">Orthodontics</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-273"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/invisalign/">Invisalign®</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-681"><a href="https://www.ashburnfamilydentalcare.com/orthodontics/braces/">Braces</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275"><a href="https://www.ashburnfamilydentalcare.com/emergency-dental-care/">Emergency Dentistry</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-281"><a href="https://www.ashburnfamilydentalcare.com/dental-sedation/">Dental Sedation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-685"><a href="https://www.ashburnfamilydentalcare.com/specialty/">Specialty</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-305"><a href="https://www.ashburnfamilydentalcare.com/specialty/sleep-apnea-treatment/">Sleep Apnea Treatment</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-274"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/">Dental Implants</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-682"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/implant-dentures/">Implant Dentures</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-683"><a href="https://www.ashburnfamilydentalcare.com/dental-implants/single-tooth-implant/">Single Tooth Implant</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-217"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/">Restorative Dentistry</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-304"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/root-canal/">In-House Endodontic Care</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-112"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/same-day-cerec-crowns/">CEREC 3D</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-678"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dentures/">Dentures</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-679"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-bridges/">Dental Bridges</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-680"><a href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/dental-crowns/">Dental Crowns</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-674"><a href="https://www.ashburnfamilydentalcare.com/periodontics/">Periodontics</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-158"><a href="https://www.ashburnfamilydentalcare.com/contact/">Contact Us</a></li>
+</ul></div>
+            <div class="oxy-pro-menu-mobile-close-icon"><svg id="svg--pro-menu-70-103"><use xlink:href="#Lineariconsicon-cross"></use></svg></div>
+
+        </div>
+
+        </div>
+
+		<script type="text/javascript">
+			jQuery('#-pro-menu-70-103 .oxy-pro-menu-show-dropdown .menu-item-has-children > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"><svg class="oxy-pro-menu-dropdown-icon"><use xlink:href="#FontAwesomeicon-chevron-down"></use></svg></div>');
+            });
+            jQuery('#-pro-menu-70-103 .oxy-pro-menu-show-dropdown .menu-item:not(.menu-item-has-children) > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"></div>');
+            });			</script></nav></div></div></div></header>
+				<script type="text/javascript">
+			jQuery(document).ready(function() {
+				var selector = "#_header-2-103",
+					scrollval = parseInt("300");
+				if (!scrollval || scrollval < 1) {
+										if (jQuery(window).width() >= 1121){
+											jQuery("body").css("margin-top", jQuery(selector).outerHeight());
+						jQuery(selector).addClass("oxy-sticky-header-active");
+										}
+									}
+				else {
+					var scrollTopOld = 0;
+					jQuery(window).scroll(function() {
+						if (!jQuery('body').hasClass('oxy-nav-menu-prevent-overflow')) {
+							if (jQuery(this).scrollTop() > scrollval 
+																) {
+								if (
+																		jQuery(window).width() >= 1121 && 
+																		!jQuery(selector).hasClass("oxy-sticky-header-active")) {
+									if (jQuery(selector).css('position')!='absolute') {
+										jQuery("body").css("margin-top", jQuery(selector).outerHeight());
+									}
+									jQuery(selector)
+										.addClass("oxy-sticky-header-active")
+																	}
+							}
+							else {
+								jQuery(selector)
+									.removeClass("oxy-sticky-header-fade-in")
+									.removeClass("oxy-sticky-header-active");
+								if (jQuery(selector).css('position')!='absolute') {
+									jQuery("body").css("margin-top", "");
+								}
+							}
+							scrollTopOld = jQuery(this).scrollTop();
+						}
+					})
+				}
+			});
+		</script><div id='inner_content-14-103' class='ct-inner-content'><section id="section-64-14" class=" ct-section homepage-hero" ><div class="ct-section-inner-wrap"><div id="div_block-649-14" class="ct-div-block" ><img  id="image-630-14" alt="general dentistry ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px"  fetchpriority="high" loading="eager"/><div id="div_block-68-14" class="ct-div-block" ><h1 id="headline-66-14" class="ct-headline fs-6" data-aos="fade-up" data-aos-duration="800" data-aos-easing="ease-in-out" data-aos-once="true">Family Dentist in Ashburn, VA</h1><h2 id="headline-640-14" class="ct-headline fs-1" data-aos="fade-up" data-aos-duration="800" data-aos-easing="ease-in-out" data-aos-once="true">Where Expert Skills Meet Personal Care.</h2><p id="text_block-111-14" class="ct-text-block"  data-aos="fade" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-once="true">General dentists and in-house specialists for root canals, gum care and orthodontics—all in one Ashburn office. We offer preventive, cosmetic, restorative, implant, orthodontic, and emergency dental care.<br></p><div id="div_block-528-14" class="ct-div-block" ><a id="text_block-65-14" class="ct-link-text book-online secondary-btn" href="https://www.ashburnfamilydentalcare.com/contact/"   >Contact Us</a><a id="link_text-529-14" class="ct-link-text btn-main" href="tel:+17038580045"   >Call (703) 858-0045 </a></div></div></div><div id="code_block-679-14" class="ct-code-block" ><script>
+  document.addEventListener("DOMContentLoaded", function () {
+  const mediaQuery = window.matchMedia("(min-width: 768px)");
+  const heroSection = document.getElementById("section-64-14");
+
+  function handleVideoDisplay(e) {
+    if (e.matches) {
+      // Desktop View (>= 768px): Append video & overlay if missing
+      if (heroSection && !heroSection.querySelector(".dynamic-bg-video")) {
+        const video = document.createElement("video");
+        video.className = "dynamic-bg-video";
+        video.autoplay = true;
+        video.loop = true;
+        video.muted = true;
+        video.playsInline = true;
+
+        const source = document.createElement("source");
+        source.src = "https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/05/ashburn-hero-video.mp4";
+        source.type = "video/mp4";
+
+        video.appendChild(source);
+
+        // Create overlay element
+        const overlay = document.createElement("div");
+        overlay.className = "video-overlay";
+
+        // Insert overlay first, then place video behind it
+        heroSection.insertBefore(overlay, heroSection.firstChild);
+        heroSection.insertBefore(video, overlay);
+      }
+    } else {
+      // Mobile View (< 768px): Remove video and overlay
+      const existingVideo = heroSection ? heroSection.querySelector(".dynamic-bg-video") : null;
+      const existingOverlay = heroSection ? heroSection.querySelector(".video-overlay") : null;
+
+      if (existingVideo) {
+        existingVideo.pause();
+        existingVideo.removeAttribute("src");
+        existingVideo.load();
+        existingVideo.remove();
+      }
+
+      if (existingOverlay) {
+        existingOverlay.remove();
+      }
+    }
+  }
+
+  // Initial check on page load
+  handleVideoDisplay(mediaQuery);
+
+  // Listen for real-time window resizes and orientation changes
+  mediaQuery.addEventListener("change", handleVideoDisplay);
+});
+</script></div></div></section><section id="section-70-14" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-72-14" class="ct-div-block sticky"  data-aos="fade" data-aos-duration="800" data-aos-easing="ease-in-out" data-aos-delay="80"><h2 id="headline-73-14" class="ct-headline">What Differentiates Our Ashburn Dental Office:</h2><p id="text_block-74-14" class="ct-text-block" >We take pride in bringing advanced, patient-focused dentistry to Ashburn. Aside from comprehensive <a id="span-650-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/general-dentistry/" target="_self"  >general dentistry</a>, our team features an on-site <a id="span-655-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/root-canal/" target="_self"  >Endodontist</a>, Periodontist, and <a id="span-660-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/orthodontics/" target="_self"  >Orthodontist</a> to provide specialized care under one roof. We stay current with modern dental techniques, continuing education, and practical technology that helps make treatment more accurate, efficient, and convenient for patients. Our treatment rooms are fully equipped with advanced dental technology, including 3D CT Scan three-dimensional imaging for complex cases.<br></p></div><div id="div_block-75-14" class="ct-div-block " ><div id="div_block-519-14" class="ct-div-block"  data-aos="fade" data-aos-duration="800" data-aos-delay="100"><h2 id="headline-520-14" class="ct-headline fs-4">3D Printers &amp; Mills</h2><p id="text_block-521-14" class="ct-text-block" >Our in-house 3D printers and mills allow us to create a variety of restorations, including <a id="span-665-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/same-day-cerec-crowns/" target="_self"  >crowns, dental fillings, bridges</a>, <a id="span-670-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/veneers/" target="_self"  >veneers</a>, and more. Each restoration is made with precision for a better fit compared to practices that rely only on off-site dental labs.</p></div><div id="div_block-522-14" class="ct-div-block"  data-aos="fade" data-aos-duration="800" data-aos-delay="120"><h2 id="headline-523-14" class="ct-headline fs-4">CEREC® System</h2><p id="text_block-524-14" class="ct-text-block" >In the past, restorations could take up to three weeks to complete from design to creation. With <a id="span-677-14" class="ct-link-text" href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/same-day-cerec-crowns/" target="_self"  >CEREC® technology</a>, we can design, fabricate, and place beautiful restorations in a single office visit.</p></div><div id="div_block-525-14" class="ct-div-block"  data-aos="fade" data-aos-duration="800" data-aos-easing="ease-in-out" data-aos-delay="140"><h2 id="headline-526-14" class="ct-headline fs-4">iTero® Oral Scanner</h2><p id="text_block-527-14" class="ct-text-block" >Our iTero scanner quickly captures thousands of images inside a patient’s mouth and turns them into detailed 3D models within minutes, helping us plan care with greater accuracy.</p></div></div></div></section><section class="afd-addition afd-team" id="meet-ashburn-team" aria-labelledby="afd-team-title"><div class="afd-wrap"><p class="afd-kicker">The people behind your care</p><h2 id="afd-team-title">Meet our Ashburn dental team.</h2><p class="afd-intro">Your care may start with a cleaning or a conversation about a more complex concern. Our dentists and specialists bring general, root canal, gum, implant and orthodontic care together at the Farmwell Hunt Plaza office.</p><div class="afd-team-grid"><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-gianandrea-wotfe/" aria-label="Read about Dr. Gianandrea Wotfe"><img src="assets/team/dr-wotfe-general-dentist.webp" alt="Dr. Gianandrea Wotfe" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Dentist</p><h3>Dr. Gianandrea Wotfe</h3><p>Experienced in general and advanced dental care.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-gianandrea-wotfe/">Meet Dr. Gianandrea Wotfe</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-peajmun-razmjou-dds/" aria-label="Read about Dr. Peajmun Razmjou"><img src="assets/team/dr.-peajmun-razmjou-ashburn.webp" alt="Dr. Peajmun Razmjou" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">General dentist</p><h3>Dr. Peajmun Razmjou</h3><p>Takes time to explain recommendations and help patients feel comfortable.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-peajmun-razmjou-dds/">Meet Dr. Peajmun Razmjou</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-sanam-kheirieh-dds/" aria-label="Read about Dr. Sanam Kheirieh"><img src="assets/team/kheirieh-ashburn.webp" alt="Dr. Sanam Kheirieh" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Endodontist</p><h3>Dr. Sanam Kheirieh</h3><p>Specialty care for root canals and other endodontic needs.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-sanam-kheirieh-dds/">Meet Dr. Sanam Kheirieh</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-scott-berman-dds/" aria-label="Read about Dr. Scott Berman"><img src="assets/team/dr-berman-ashburn.webp" alt="Dr. Scott Berman" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Orthodontist</p><h3>Dr. Scott Berman</h3><p>Plans orthodontic treatment around each patient’s smile and bite.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-scott-berman-dds/">Meet Dr. Scott Berman</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-reza-tahernia-dmd/" aria-label="Read about Dr. Reza Tahernia"><img src="assets/team/dr-reza-ashburn.webp" alt="Dr. Reza Tahernia" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Implant dentist</p><h3>Dr. Reza Tahernia</h3><p>Focuses on implants, oral surgery and root canal treatment.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-reza-tahernia-dmd/">Meet Dr. Reza Tahernia</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-mahsa-abdolhosseini-dmd/" aria-label="Read about Dr. Mahsa Abdolhosseini"><img src="assets/team/dr-abdolhosseini-ashburn.webp" alt="Dr. Mahsa Abdolhosseini" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Periodontist</p><h3>Dr. Mahsa Abdolhosseini</h3><p>Provides specialty care for gums and supporting tissues.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-mahsa-abdolhosseini-dmd/">Meet Dr. Mahsa Abdolhosseini</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/dr-melody-akhavan-md/" aria-label="See Dr. Melody Akhavan on the practice team page"><img src="assets/team/melody_akhavan-ashburn.webp" alt="Dr. Melody Akhavan" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Dental anesthesiologist</p><h3>Dr. Melody Akhavan</h3><p>Provides anesthesia care for dental procedures.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/dr-melody-akhavan-md/">Meet Dr. Melody Akhavan</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/" aria-label="See Dr. Nino Tsintsadze on the practice team page"><img src="assets/team/drninot-ashburn.webp" alt="Dr. Nino Tsintsadze" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">Cosmetic dentist</p><h3>Dr. Nino Tsintsadze</h3><p>Works with patients on cosmetic and functional dental needs.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet Dr. Nino Tsintsadze</a></div></article><article class="afd-team-card afd-reveal"><a href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/" aria-label="See Dr. Temburni on the practice team page"><img src="assets/team/dr-temburni-general-dentist.webp" alt="Dr. Temburni" width="800" height="1000" loading="lazy"></a><div class="afd-team-card__body"><p class="afd-role">General dentist</p><h3>Dr. Temburni</h3><p>Provides general dental care at the Ashburn office.</p><a class="afd-text-link" href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet Dr. Temburni</a></div></article></div><div class="afd-team-foot"><p>Hygienists, assistants and the front desk team are part of every visit, too.</p><a class="afd-outline-link" href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/">Meet the full team</a></div></div></section><section id="section-77-14" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-84-14" class="ct-div-block" ><div id="div_block-82-14" class="ct-div-block" ></div><div id="div_block-78-14" class="ct-div-block" ><h2 id="headline-80-14" class="ct-headline fs-5">Our Ashburn Beginnings</h2><div id="text_block-81-14" class="ct-text-block fs-1"  data-aos="fade-up" data-aos-duration="600" data-aos-easing="ease-in-out">Dr. RONALD RAY, DDS · PRACTICE FOUNDER<br></div><div id="text_block-79-14" class="ct-text-block"  data-aos="fade" data-aos-duration="800" data-aos-easing="ease-in-out">Dr. Ron Ray is a native of Northern Virginia. He received his B.S. in Biology from George Mason University in 1987 and graduated from the Medical College of Virginia School of Dentistry in 1991. After graduation, he spent 3 years in the U.S. Army, the first year in an Advanced Education in General Dentistry training program. After returning home, he worked for 2 years in Countryside before opening his Ashburn office in early 1997. Due to the support of the current patient base, he was able to expand into the Leesburg area in the Fall of 2001.<br></div><a id="text_block-104-14" class="ct-link-text btn-main" href="https://www.ashburnfamilydentalcare.com/about-us/meet-the-team/"   >Meet Our Team</a></div></div></div></section><section id="section-107-14" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-297-14" class="ct-div-block box-border" ><div id="div_block-299-14" class="ct-div-block" ><div id="_rich_text-109-14" class="oxy-rich-text" ><p>We are so thrilled to announce Dr. Ray &amp; Associates was nominated for a 2022 Best Dentistry Award!</p><p>Our team works hard every day to deliver our wonderful patients with honest, fair, and kind dentistry. The favorite part of our job is when we establish a relationship with our patients and are able to see them through the different stages of their lives! It brings us such joy to know we have impacted our #Ashburn community in wonderful ways since 1997!</p><p><span class="">We feel truly blessed and excited for what is to come! Follow us on </span><a href="https://www.facebook.com/ronaldraydds/" target="_blank" rel="noopener" type="url">facebook</a><span class=""> to stay tuned!</span></p></div></div><div id="div_block-300-14" class="ct-div-block" ><img  id="image-117-14" alt="logo 2022" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/logo-2022.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/logo-2022.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/logo-2022-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/logo-2022-768x615.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /></div></div></div></section><section id="section-490-14" class=" ct-section afd-finance-section" ><div class="ct-section-inner-wrap"><h2 id="headline-618-14" class="ct-headline fs-5">Insurance &amp; Payment Options</h2><div class="afd-finance-overview afd-reveal"><div class="afd-finance-overview-copy"><p id="text_block-622-14" class="ct-text-block" >Questions about insurance or cost? Bring your plan details, and we’ll help you understand expected benefits and out-of-pocket costs. For more involved treatment, ask us about financial arrangements before care begins.</p></div><img src="assets/patient-information.webp" alt="A dental professional discussing care with a patient" width="750" height="440" loading="lazy"></div><div class="afd-finance-grid" aria-label="Ways we help with the cost of care"><article class="afd-finance-card afd-reveal"><h3>Insurance help</h3><p>We welcome patients with or without dental insurance. Our team can submit claims to your primary carrier. Deductibles and copayments are due at the time of service.</p></article><article class="afd-finance-card afd-reveal"><h3>Ways to pay</h3><p>Pay with cash, a personal check, Visa, or Mastercard.</p></article><article class="afd-finance-card afd-reveal"><h3>Larger treatment plans</h3><p>We’ll review the recommended care and discuss financial arrangements with you before treatment.</p></article></div><div class="afd-insurance-logos afd-reveal" aria-labelledby="afd-insurance-title"><h3 id="afd-insurance-title">Insurance plans</h3><p>Contact the office to confirm your coverage and benefits.</p><div class="afd-logo-grid"><div class="afd-logo-item"><img src="assets/insurance/united-concordia-logo.webp" alt="United Concordia logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/ameritas_bison_logo.webp" alt="Ameritas logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/aetna.webp" alt="Aetna logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/deltadental.webp" alt="Delta Dental logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/unitedhealthcare.webp" alt="UnitedHealthcare logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/geha.webp" alt="GEHA logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/guardian.webp" alt="Guardian logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/metlife-3.webp" alt="MetLife logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/principal_.webp" alt="Principal logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/sun_life_financial_logo.webp" alt="Sun Life logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/anthem.webp" alt="Anthem logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/dmx-logo-home.webp" alt="DMX logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/dental-quest.webp" alt="DentaQuest logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/carefirst-bcbs.webp" alt="CareFirst BlueCross BlueShield logo" loading="lazy"></div><div class="afd-logo-item"><img src="assets/insurance/dominion-logo-registered.webp" alt="Dominion National logo" loading="lazy"></div></div></div><div class="afd-finance-foot"><p>Insurance benefits and network participation can vary. Contact our team to confirm current details for your plan.</p><a href="https://www.ashburnfamilydentalcare.com/financing-insurance-options/">See insurance and financing details</a><a href="https://www.ashburnfamilydentalcare.com/patient-information/">Patient information</a></div></div></section><section id="section-86-14" class=" ct-section" ><div class="ct-section-inner-wrap"><h2 id="headline-87-14" class="ct-headline fs-5">Services</h2><div id="text_block-88-14" class="ct-text-block fs-1"  data-aos="fade-up" data-aos-duration="600" data-aos-easing="ease-in-out">Comprehensive Dental Services</div><p id="text_block-89-14" class="ct-text-block"  data-aos="fade" data-aos-duration="800">We offer a complete range of services to support your oral health at every stage of life.<br></p><div id="div_block-90-14" class="ct-div-block" ><div id="div_block-91-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="600" data-aos-easing="ease-in-out"><img  id="image-94-14" alt="implants ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/implants-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/implants-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/implants-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/implants-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-92-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/dental-implants/"   >Dental <span id="span-542-14" class="ct-span fs-6" >Implants</span></a><p id="text_block-545-14" class="ct-text-block" >Permanent tooth replacement restoring function, appearance, and oral health.</p><a id="text_block-93-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/dental-implants/"   >Learn More</a></div><div id="div_block-530-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="600" data-aos-easing="ease-in-out"><img  id="image-531-14" alt="restorative dentistry ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/restorative-dentistry-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/restorative-dentistry-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/restorative-dentistry-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/restorative-dentistry-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-532-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/"   >Restorative <span id="span-533-14" class="ct-span fs-6" >Dentistry</span></a><p id="text_block-546-14" class="ct-text-block" >Repair damaged teeth with crowns, bridges, fillings, and restorations.</p><a id="link_text-534-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/restorative-dentistry/"   >Learn More</a></div><div id="div_block-97-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="800" data-aos-easing="ease-in-out"><img  id="image-98-14" alt="cosmetic dentistry ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/cosmetic-dentistry-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/cosmetic-dentistry-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/cosmetic-dentistry-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/cosmetic-dentistry-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-99-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/"   >Cosmetic <span id="span-478-14" class="ct-span fs-6" >Dentistry</span></a><p id="text_block-550-14" class="ct-text-block" >Enhance your smile with whitening, veneers, and aesthetic treatments.<br></p><a id="text_block-100-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/cosmetic-dentistry/"   >Learn More</a></div><div id="div_block-101-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out"><img  id="image-102-14" alt="periodontics ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/periodontics-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/periodontics-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/periodontics-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/periodontics-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><div id="text_block-639-14" class="ct-text-block fs-4" >Periodontics </div><p id="text_block-563-14" class="ct-text-block" >Treat gum disease, improving gum health and overall wellness.<br></p><a id="link_text-678-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/periodontics/"   >Learn More</a></div><div id="div_block-552-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out"><img  id="image-553-14" alt="orthodontics ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/orthodontics-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/orthodontics-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/orthodontics-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/orthodontics-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-554-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/orthodontics/"   >Orthodontics </a><p id="text_block-566-14" class="ct-text-block" >Straighten teeth and correct bite issues using aligners.<br></p><a id="link_text-556-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/orthodontics/"   >Learn More</a></div><div id="div_block-557-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out"><img  id="image-558-14" alt="specialty ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/specialty-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/specialty-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/specialty-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/specialty-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><div id="text_block-559-14" class="ct-text-block fs-4" >Specialty </div><p id="text_block-568-14" class="ct-text-block" >Advanced procedures for complex cases requiring specialized dental care.<br></p><a id="link_text-561-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/specialty/"   >Learn More</a></div><div id="div_block-571-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out"><img  id="image-572-14" alt="emergency dental care ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/emergency-dental-care-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/emergency-dental-care-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/emergency-dental-care-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/emergency-dental-care-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-573-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/emergency-dental-care/"   >Emergency <span id="span-581-14" class="ct-span fs-6" >Dental Care</span> </a><p id="text_block-574-14" class="ct-text-block" >Prompt care for dental emergencies, relieving pain quickly.<br></p><a id="link_text-575-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/emergency-dental-care/"   >Learn More</a></div><div id="div_block-584-14" class="ct-div-block box-border"  data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-in-out"><img  id="image-585-14" alt="general dentistry ashburn" src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn.webp" class="ct-image" srcset="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn.webp 1000w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn-300x240.webp 300w, https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/general-dentistry-ashburn-768x614.webp 768w" sizes="(max-width: 1000px) 100vw, 1000px" /><a id="text_block-608-14" class="ct-link-text fs-4" href="https://www.ashburnfamilydentalcare.com/general-dentistry/"   >General&nbsp;<span id="span-609-14" class="ct-span fs-6" >Dentistry</span> </a><p id="text_block-588-14" class="ct-text-block" >Routine exams, cleanings, and preventive care for long-term oral health.<br></p><a id="link_text-589-14" class="ct-link-text btn-line" href="https://www.ashburnfamilydentalcare.com/general-dentistry/"   >Learn More</a></div></div><a id="text_block-113-14" class="ct-link-text btn-main" href="https://www.ashburnfamilydentalcare.com/services/"   >View all Services</a></div></section><section id="section-417-14" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-611-14" class="ct-div-block" ><h2 id="headline-613-14" class="ct-headline">Designed for Your Comfort</h2><p id="text_block-612-14" class="ct-text-block" >Your comfort is just as important as your care.<br>Our office is thoughtfully designed to create a relaxing, stress-free experience for every patient. From our friendly team to our modern treatment rooms, we focus on making your visit as easy and pleasant as possible.<br>We welcome patients of all ages and strive to create a positive dental experience for the entire family.<br></p></div></div></section><div id="code_block-683-14" class="ct-code-block" ><!--></div></div><section class="afd-addition afd-reviews" id="more-google-reviews" aria-labelledby="afd-reviews-title"><div class="afd-wrap"><p class="afd-kicker">Patient experiences</p><h2 id="afd-reviews-title">What Ashburn patients say.</h2><p class="afd-intro">Read what patients say about their visits, the team, and getting clear answers about care. Each review links to the original on Google.</p><div class="afd-review-grid"><figure class="afd-review-card afd-reveal"><div class="afd-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>Five stars are not enough to rate this place. From the very first moment, I felt welcomed. Ari and Erica make you feel right at home, and everyone here is incredibly kind and attentive.</p><p>There are not enough words to describe the outstanding care I received from Josi, my dental hygienist, and Dr. Morelli, along with Naz, who did an excellent job and paid attention to every detail. They truly made me feel like part of a family.</p><p>A special thank you as well to Dr. Wotfe for her guidance and advice. I will definitely be coming back. I am extremely happy with the results.</p></blockquote><figcaption><strong>Ricardo Orellana</strong><span>Google review · June 2026</span></figcaption><a class="afd-text-link" href="https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205S1RuZzRYMFEyYWtoR1NXVmtUR3R3U1VKNWNXYxAB!2m1!1s0x0:0xf204d1d8d59c8254!3m1!1s2@1:CAIQACodChtycF9oOm9KTng4X0Q2akhGSWVkTGtwSUJ5cWc%7C%7C?hl=en" target="_blank" rel="noopener noreferrer">Read on Google</a></figure><figure class="afd-review-card afd-reveal"><div class="afd-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>Laurie is by far the best hygienist my family has ever had. She is kind, honest, professional, puts us at ease, listens and obviously cares. She knows my family members well and recently she went the extra mile to make sure my daughter received the best care knowing her past traumatic experience with another dentist. We can’t thank Laurie enough!</p></blockquote><figcaption><strong>Melinda</strong><span>Google review · March 2026</span></figcaption><a class="afd-text-link" href="https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSMGFIUTVZMkZuZVZoUVFVUXpkREE1Vm1OTloyYxAB!2m1!1s0x0:0xf204d1d8d59c8254!3m1!1s2@1:CAIQACodChtycF9oOkR0aHQ5Y2FneVhQQUQzdDA5VmNNZ2c%7C%7C?hl=en" target="_blank" rel="noopener noreferrer">Read on Google</a></figure><figure class="afd-review-card afd-reveal"><div class="afd-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>Laurie is consistently incredible — her skills, taking great care at all times, and bringing such brightness to every cleaning and dental appointment. She is the reason that, after a lifetime of 60+ years, I no longer dread the dentist chair. Thank you!!</p></blockquote><figcaption><strong>Steve Huskins</strong><span>Google review · August 2026</span></figcaption><a class="afd-text-link" href="https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GVlltYzJMVGRDTUhsT1ZGTXdkR05qVkRaUldWRRAB!2m1!1s0x0:0xf204d1d8d59c8254!3m1!1s2@1:CAIQACodChtycF9oOnFVYmc2LTdCMHlOVFMwdGNjVDZRWVE%7C%7C?hl=en-US" target="_blank" rel="noopener noreferrer">Read on Google</a></figure><figure class="afd-review-card afd-reveal"><div class="afd-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>I’ve had a good experience with this office. Prompt and clear communication about appointments, treatments, and costs, as well as a very skilled and gentle hygienist. I’d recommend to others!</p></blockquote><figcaption><strong>Natalie</strong><span>Google review · January 2026</span></figcaption><a class="afd-text-link" href="https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvM1ZGbG5VMncxVkhGNVFtcHdjR1ZwZUhodmFVRRAB!2m1!1s0x0:0xf204d1d8d59c8254!3m1!1s2@1:CAIQACodChtycF9oOlo3VFlnU2w1VHF5QmpwcGVpeHhvaUE%7C%7C?hl=en" target="_blank" rel="noopener noreferrer">Read on Google</a></figure></div><a class="afd-outline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ashburn%20Family%20Dental%20Care%20Ashburn%2C%20VA" target="_blank" rel="noopener noreferrer">See more Google reviews</a></div></section><footer id="section-212-103" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-213-103" class="ct-div-block" ><h2 id="headline-214-103" class="ct-headline">Your Smile Starts Here</h2><p id="text_block-215-103" class="ct-text-block" >Your smile is more than just teeth it’s your confidence, your health, and how you show up in the world. At Ashburn Family Dental Care, we’re here to support you every step of the way with personalized, modern care you can trust.<br>Take the first step toward a healthier, brighter smile today because exceptional dental care should feel as good as it looks.<br>Schedule your appointment now and experience dentistry designed around you.<br></p></div></div></footer><footer id="section-15-103" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="div_block-24-103" class="ct-div-block" ><footer id="div_block-18-103" class="ct-div-block" ><div id="shortcode-16-103" class="ct-shortcode" ><img src="https://www.ashburnfamilydentalcare.com/wp-content/uploads/2026/04/ashburn-favicon.webp" alt="Ashburn Family Dental Care logo" style="max-width:200px;"></div><div id="text_block-42-103" class="ct-text-block fs-4" >Contact Us</div><div id="div_block-128-103" class="ct-div-block" ><a id="div_block-33-103" class="ct-link" href="https://maps.app.goo.gl/dVguxHz36feGPiHK9"   ><div id="fancy_icon-34-103" class="ct-fancy-icon" ><svg id="svg-fancy_icon-34-103"><use xlink:href="#FontAwesomeicon-map"></use></svg></div><div id="text_block-22-103" class="ct-text-block" >43930 Farmwell Hunt Plaza #136, Ashburn, VA 20147</div></a><a id="div_block-36-103" class="ct-link" href="tel:7038580045"   ><div id="fancy_icon-37-103" class="ct-fancy-icon" ><svg id="svg-fancy_icon-37-103"><use xlink:href="#FontAwesomeicon-phone"></use></svg></div><div id="text_block-23-103" class="ct-text-block" >(703) 858-0045</div></a></div><div id="div_block-25-103" class="ct-div-block" ><div id="text_block-28-103" class="ct-text-block fs-4" >Office Hours</div><div id="shortcode-27-103" class="ct-shortcode" ><table class="seopress-hours-table" style="border-collapse: collapse; width: 100%;"><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Monday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">8:00 AM – 5:00 PM</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Tuesday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">8:00 AM – 5:00 PM</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Wednesday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">8:00 AM – 5:00 PM</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Thursday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">8:00 AM – 5:00 PM</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Friday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">8:00 AM – 5:00 PM</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Saturday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">Closed</td></tr><tr><td style="padding: 6px 12px; border-bottom: 1px solid #eee; font-weight: 500;">Sunday</td><td style="padding: 6px 12px; border-bottom: 1px solid #eee;">Closed</td></tr></table></div></div></footer><div id="div_block-30-103" class="ct-div-block" ><div id="text_block-31-103" class="ct-text-block fs-4" >Request An Appointment</div><div id="text_block-40-103" class="ct-text-block" >Complete the form to request an appointment or call to schedule directly at <a id="span-165-103" class="ct-link-text" href="tel:7038580045" target="_self"  >(703) 858-0045</a></div><a id="link-227-103" class="ct-link" href="https://www.facebook.com/ronaldraydds/"   ><div id="fancy_icon-225-103" class="ct-fancy-icon" ><svg id="svg-fancy_icon-225-103"><use xlink:href="#FontAwesomeicon-facebook-square"></use></svg></div></a><div id="shortcode-32-103" class="ct-shortcode" >
+                <div class='gf_browser_unknown gform_wrapper gravity-theme gform-theme--no-framework' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_1' >
+                        <div class='gform_heading'>
+                            <p class='gform_description'></p>
+                        </div><form method='post' enctype='multipart/form-data'  id='gform_1'  action='/' data-formid='1' novalidate>
+                        <div class='gform-body gform_body'><div id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below' data-column-layout='fill'><fieldset id="field_1_1" class="gfield gfield--type-name gfield_contains_required field_sublabel_hidden_label gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="2e208c00" data-field-span="12"><legend id='gfield_label_1_1' class='gfield_label gform-field-label gfield_label_before_complex' ><span class='gform-field-label__text'>Name</span><span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></legend><div class='ginput_complex ginput_container ginput_container--name no_prefix has_first_name no_middle_name has_last_name no_suffix gf_name_has_2 ginput_container_name gform-grid-row' id='input_1_1'>
+                            
+                            <span id='input_1_1_3_container' class='name_first gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.3' id='input_1_1_3' value=''   aria-required='true'   placeholder='First Name *'  aria-labelledby="input_1_1_3_label gfield_label_1_1"/>
+                                                    <label for='input_1_1_3' id='input_1_1_3_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>First</label>
+                                                </span>
+                            
+                            <span id='input_1_1_6_container' class='name_last gform-grid-col gform-grid-col--size-auto' >
+                                                    <input type='text' name='input_1.6' id='input_1_1_6' value=''   aria-required='true'   placeholder='Last Name *'  />
+                                                    <label for='input_1_1_6' id='input_1_1_6_label' class='gform-field-label gform-field-label--type-sub hidden_sub_label screen-reader-text'>Last</label>
+                                                </span>
+                            
+                        </div></fieldset><div id="field_1_3" class="gfield gfield--type-phone gfield--phone-format-standard gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="f453be75" data-field-span="6"><label id='gfield_label_1_3' class='gfield_label gform-field-label' for='input_1_3'><span class='gform-field-label__text'>Phone</span><span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_phone'><input name='input_3' id='input_1_3' type='tel' value='' class='large'  placeholder='Phone Number *' aria-required="true" aria-invalid="false"   data-mask="(999) 999-9999" /></div></div><div id="field_1_2" class="gfield gfield--type-email gfield--width-half gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="f453be75" data-field-span="6"><label id='gfield_label_1_2' class='gfield_label gform-field-label' for='input_1_2'><span class='gform-field-label__text'>Email</span><span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_2' id='input_1_2' type='email' value='' class='large'   placeholder='Email address *' aria-required="true" aria-invalid="false"  />
+                        </div></div><div id="field_1_4" class="gfield gfield--type-textarea gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible" data-group-id="7d3f81c9" data-field-span="12"><label id='gfield_label_1_4' class='gfield_label gform-field-label' for='input_1_4'><span class='gform-field-label__text'>How we can help?*</span><span class="gfield_required"><span class="gfield_required gfield_required_text">(Required)</span></span></label><div class='ginput_container ginput_container_textarea'><textarea name='input_4' id='input_1_4' class='textarea small'    placeholder='How we can help? *' aria-required="true" aria-invalid="false"   rows='10' cols='50'></textarea></div></div></div></div>
+        <div class='gform-footer gform_footer top_label'> <button type='submit' id='gform_submit_button_1' class='gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' >Submit</button> 
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='postback' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='gravity-theme' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_currency' data-currency='USD' value='oUpJWWXX//ufpAa8eWHUoASGtK/K+sBpN6FPIXKEd6XWGBBDJtdTA0QPUqklf0E5RNcUu4Pq1J06sLjNdGun6nP/cbdXsuEIoWwIRxmNJFRa4bo=' />
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJ7XCJnZm9ybV9zdWJtaXNzaW9uX21ldGhvZFwiOltcIjc1NzkzZGJhMmFjZWZkZDQ5OTM2NWY0YmJmMDc4NWQ2XCIsXCI5NDRlYjZmOGRjOGJjYjZkM2QzODIzMDY5MjA3YWNmNFwiXSxcImdmb3JtX3RoZW1lXCI6XCI3YTJkNzMwMjlmZWViYzMyZTRkYjI0NjgxYjI5MzMwMlwiLFwiZ2Zvcm1fc3R5bGVfc2V0dGluZ3NcIjpcImMwM2ExYmI1MjUwZjRlMWQzZmI2OGE1YmRjNWM1YWVhXCIsXCJmb3JtX2lkXCI6XCI1NjI4OWNlMzI0NDI1ZTliMjM1YmQ2ZmFkYTBiZmViN1wiLFwidXJsXCI6XCIyMzQ5ZTRmZjI0MTg0YWI3NzhjMjljNzYxYzdkNzczNFwiLFwic3RhdGVfdGltZXN0YW1wXCI6XCI3ZTRhNjc5YTA2OGU3NjYzZGU1MDVmNTZkNWJhNmMyMVwifSIsIjI5NmQyOWQ0MGM0MDAwODAxOTE3M2YxZWUyNmFhODdhIiwxNzk0OTQ0MTU2XQ==' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div></div></div></div></div></footer><footer id="section-49-103" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="code_block-48-103" class="ct-code-block" ><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3099.619510435282!2d-77.48302812359891!3d39.023992239223915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b63ed0be402691%3A0xf204d1d8d59c8254!2sAshburn%20Family%20Dental%20Care!5e0!3m2!1sen!2sph!4v1776443581295!5m2!1sen!2sph" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></footer><footer id="section-20-103" class=" ct-section" ><div class="ct-section-inner-wrap"><div id="code_block-19-103" class="ct-code-block" ><div class="footer-copyright">
+Copyright © <span id="copyright"><script>document.getElementById('copyright').appendChild(document.createTextNode(new Date().getFullYear()))</script></span> Ashburn Family Dental Care. All rights reserved <a href="https://www.ashburnfamilydentalcare.com/privacy-policy/">Privacy Policy</a> | Website by <a href="https://serpdental.com/">SERP Dental</a>, a division of <a href="https://ascendpoint.agency/">AscendPoint Agency</a>.</div></div></div></footer>	<!-- WP_FOOTER -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/twentytwentythree/*","/wp-content/themes/oxygen-is-not-a-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<style>.ct-FontAwesomeicon-star{width:0.92857142857143em}</style>
+<style>.ct-FontAwesomeicon-calendar{width:0.92857142857143em}</style>
+<style>.ct-FontAwesomeicon-facebook-square{width:0.85714285714286em}</style>
+<style>.ct-FontAwesomeicon-phone{width:0.78571428571429em}</style>
+<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1"><defs><symbol id="FontAwesomeicon-star" viewBox="0 0 26 28"><title>star</title><path d="M26 10.109c0 0.281-0.203 0.547-0.406 0.75l-5.672 5.531 1.344 7.812c0.016 0.109 0.016 0.203 0.016 0.313 0 0.406-0.187 0.781-0.641 0.781-0.219 0-0.438-0.078-0.625-0.187l-7.016-3.687-7.016 3.687c-0.203 0.109-0.406 0.187-0.625 0.187-0.453 0-0.656-0.375-0.656-0.781 0-0.109 0.016-0.203 0.031-0.313l1.344-7.812-5.688-5.531c-0.187-0.203-0.391-0.469-0.391-0.75 0-0.469 0.484-0.656 0.875-0.719l7.844-1.141 3.516-7.109c0.141-0.297 0.406-0.641 0.766-0.641s0.625 0.344 0.766 0.641l3.516 7.109 7.844 1.141c0.375 0.063 0.875 0.25 0.875 0.719z"/></symbol><symbol id="FontAwesomeicon-align-justify" viewBox="0 0 28 28"><title>align-justify</title><path d="M28 21v2c0 0.547-0.453 1-1 1h-26c-0.547 0-1-0.453-1-1v-2c0-0.547 0.453-1 1-1h26c0.547 0 1 0.453 1 1zM28 15v2c0 0.547-0.453 1-1 1h-26c-0.547 0-1-0.453-1-1v-2c0-0.547 0.453-1 1-1h26c0.547 0 1 0.453 1 1zM28 9v2c0 0.547-0.453 1-1 1h-26c-0.547 0-1-0.453-1-1v-2c0-0.547 0.453-1 1-1h26c0.547 0 1 0.453 1 1zM28 3v2c0 0.547-0.453 1-1 1h-26c-0.547 0-1-0.453-1-1v-2c0-0.547 0.453-1 1-1h26c0.547 0 1 0.453 1 1z"/></symbol><symbol id="FontAwesomeicon-calendar" viewBox="0 0 26 28"><title>calendar</title><path d="M2 26h4.5v-4.5h-4.5v4.5zM7.5 26h5v-4.5h-5v4.5zM2 20.5h4.5v-5h-4.5v5zM7.5 20.5h5v-5h-5v5zM2 14.5h4.5v-4.5h-4.5v4.5zM13.5 26h5v-4.5h-5v4.5zM7.5 14.5h5v-4.5h-5v4.5zM19.5 26h4.5v-4.5h-4.5v4.5zM13.5 20.5h5v-5h-5v5zM8 7v-4.5c0-0.266-0.234-0.5-0.5-0.5h-1c-0.266 0-0.5 0.234-0.5 0.5v4.5c0 0.266 0.234 0.5 0.5 0.5h1c0.266 0 0.5-0.234 0.5-0.5zM19.5 20.5h4.5v-5h-4.5v5zM13.5 14.5h5v-4.5h-5v4.5zM19.5 14.5h4.5v-4.5h-4.5v4.5zM20 7v-4.5c0-0.266-0.234-0.5-0.5-0.5h-1c-0.266 0-0.5 0.234-0.5 0.5v4.5c0 0.266 0.234 0.5 0.5 0.5h1c0.266 0 0.5-0.234 0.5-0.5zM26 6v20c0 1.094-0.906 2-2 2h-22c-1.094 0-2-0.906-2-2v-20c0-1.094 0.906-2 2-2h2v-1.5c0-1.375 1.125-2.5 2.5-2.5h1c1.375 0 2.5 1.125 2.5 2.5v1.5h6v-1.5c0-1.375 1.125-2.5 2.5-2.5h1c1.375 0 2.5 1.125 2.5 2.5v1.5h2c1.094 0 2 0.906 2 2z"/></symbol><symbol id="FontAwesomeicon-chevron-down" viewBox="0 0 28 28"><title>chevron-down</title><path d="M26.297 12.625l-11.594 11.578c-0.391 0.391-1.016 0.391-1.406 0l-11.594-11.578c-0.391-0.391-0.391-1.031 0-1.422l2.594-2.578c0.391-0.391 1.016-0.391 1.406 0l8.297 8.297 8.297-8.297c0.391-0.391 1.016-0.391 1.406 0l2.594 2.578c0.391 0.391 0.391 1.031 0 1.422z"/></symbol><symbol id="FontAwesomeicon-facebook-square" viewBox="0 0 24 28"><title>facebook-square</title><path d="M19.5 2c2.484 0 4.5 2.016 4.5 4.5v15c0 2.484-2.016 4.5-4.5 4.5h-2.938v-9.297h3.109l0.469-3.625h-3.578v-2.312c0-1.047 0.281-1.75 1.797-1.75l1.906-0.016v-3.234c-0.328-0.047-1.469-0.141-2.781-0.141-2.766 0-4.672 1.687-4.672 4.781v2.672h-3.125v3.625h3.125v9.297h-8.313c-2.484 0-4.5-2.016-4.5-4.5v-15c0-2.484 2.016-4.5 4.5-4.5h15z"/></symbol><symbol id="FontAwesomeicon-phone" viewBox="0 0 22 28"><title>phone</title><path d="M22 19.375c0 0.562-0.25 1.656-0.484 2.172-0.328 0.766-1.203 1.266-1.906 1.656-0.922 0.5-1.859 0.797-2.906 0.797-1.453 0-2.766-0.594-4.094-1.078-0.953-0.344-1.875-0.766-2.734-1.297-2.656-1.641-5.859-4.844-7.5-7.5-0.531-0.859-0.953-1.781-1.297-2.734-0.484-1.328-1.078-2.641-1.078-4.094 0-1.047 0.297-1.984 0.797-2.906 0.391-0.703 0.891-1.578 1.656-1.906 0.516-0.234 1.609-0.484 2.172-0.484 0.109 0 0.219 0 0.328 0.047 0.328 0.109 0.672 0.875 0.828 1.188 0.5 0.891 0.984 1.797 1.5 2.672 0.25 0.406 0.719 0.906 0.719 1.391 0 0.953-2.828 2.344-2.828 3.187 0 0.422 0.391 0.969 0.609 1.344 1.578 2.844 3.547 4.813 6.391 6.391 0.375 0.219 0.922 0.609 1.344 0.609 0.844 0 2.234-2.828 3.187-2.828 0.484 0 0.984 0.469 1.391 0.719 0.875 0.516 1.781 1 2.672 1.5 0.313 0.156 1.078 0.5 1.188 0.828 0.047 0.109 0.047 0.219 0.047 0.328z"/></symbol><symbol id="FontAwesomeicon-map" viewBox="0 0 28 28"><title>map</title><path d="M8 0c0.266 0 0.5 0.234 0.5 0.5v23c0 0.187-0.109 0.359-0.266 0.438l-7.5 4c-0.078 0.047-0.156 0.063-0.234 0.063-0.266 0-0.5-0.234-0.5-0.5v-23c0-0.187 0.109-0.359 0.266-0.438l7.5-4c0.078-0.047 0.156-0.063 0.234-0.063zM27.5 0c0.266 0 0.5 0.234 0.5 0.5v23c0 0.187-0.109 0.359-0.266 0.438l-7.5 4c-0.078 0.047-0.156 0.063-0.234 0.063-0.266 0-0.5-0.234-0.5-0.5v-23c0-0.187 0.109-0.359 0.266-0.438l7.5-4c0.078-0.047 0.156-0.063 0.234-0.063zM10 0c0.078 0 0.156 0.016 0.219 0.047l8 4c0.172 0.094 0.281 0.266 0.281 0.453v23c0 0.266-0.234 0.5-0.5 0.5-0.078 0-0.156-0.016-0.219-0.047l-8-4c-0.172-0.094-0.281-0.266-0.281-0.453v-23c0-0.266 0.234-0.5 0.5-0.5z"/></symbol></defs></svg><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1"><defs><symbol id="Lineariconsicon-cross" viewBox="0 0 20 20"><title>cross</title><path class="path1" d="M10.707 10.5l5.646-5.646c0.195-0.195 0.195-0.512 0-0.707s-0.512-0.195-0.707 0l-5.646 5.646-5.646-5.646c-0.195-0.195-0.512-0.195-0.707 0s-0.195 0.512 0 0.707l5.646 5.646-5.646 5.646c-0.195 0.195-0.195 0.512 0 0.707 0.098 0.098 0.226 0.146 0.354 0.146s0.256-0.049 0.354-0.146l5.646-5.646 5.646 5.646c0.098 0.098 0.226 0.146 0.354 0.146s0.256-0.049 0.354-0.146c0.195-0.195 0.195-0.512 0-0.707l-5.646-5.646z"/></symbol></defs></svg>    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const timeZone = "America/New_York"; // Update Office Location 
+
+        const weeklyHours = {
+            0: [],
+            1: [[8, 17]],
+            2: [[8, 17]],
+            3: [[8, 17]],
+            4: [[8, 17]],
+            5: [[8, 17]],
+            6: []
+        };
+
+        const dayNames = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+        function getTimeInTimeZone() {
+            const now = new Date();
+            const tzNow = new Date(now.toLocaleString("en-US", { timeZone }));
+            return tzNow;
+        }
+
+        function getTimeDecimal(date) {
+            return date.getHours() + date.getMinutes() / 60;
+        }
+
+        function formatTime(date) {
+            return date.toLocaleTimeString("en-US", {
+                timeZone,
+                hour: "numeric",
+                minute: "2-digit",
+                hour12: true
+            });
+        }
+
+        function getTimeDiffText(from, to) {
+            const diffMs = to - from;
+            const diffMins = Math.round(diffMs / 60000);
+            if (diffMins <= 0) return "0m";
+            const hours = Math.floor(diffMins / 60);
+            const mins = diffMins % 60;
+            return `${hours > 0 ? `${hours}h ` : ''}${mins}m`;
+        }
+
+        function getNextEventTime(now) {
+            const currentDay = now.getDay();
+            const currentTimeDecimal = getTimeDecimal(now);
+
+            for (let i = 0; i < 7; i++) {
+                const dayIndex = (currentDay + i) % 7;
+                const ranges = weeklyHours[dayIndex];
+
+                if (!ranges || ranges.length === 0) continue;
+
+                for (const [start, end] of ranges) {
+                    const targetDate = new Date(now);
+                    targetDate.setDate(now.getDate() + i);
+                    targetDate.setSeconds(0);
+
+                    if (i === 0 && currentTimeDecimal < start) {
+                        targetDate.setHours(Math.floor(start), Math.round((start % 1) * 60));
+                        return { type: "open", date: targetDate, dayName: dayNames[dayIndex] };
+                    }
+
+                    if (i === 0 && currentTimeDecimal >= start && currentTimeDecimal < end) {
+                        targetDate.setHours(Math.floor(end), Math.round((end % 1) * 60));
+                        return { type: "close", date: targetDate, dayName: dayNames[dayIndex] };
+                    }
+
+                    if (i !== 0) {
+                        targetDate.setHours(Math.floor(start), Math.round((start % 1) * 60));
+                        return { type: "open", date: targetDate, dayName: dayNames[dayIndex] };
+                    }
+                }
+            }
+
+            return null;
+        }
+
+        function isOpen(now) {
+            const ranges = weeklyHours[now.getDay()] || [];
+            const timeDecimal = getTimeDecimal(now);
+            return ranges.some(([start, end]) => timeDecimal >= start && timeDecimal < end);
+        }
+
+        function updateStatus(id) {
+            const now = getTimeInTimeZone();
+            const statusEl = document.getElementById(id);
+            if (!statusEl) return;
+
+            const openStatus = isOpen(now);
+            const nextEvent = getNextEventTime(now);
+            if (!nextEvent) {
+                statusEl.innerHTML = `<span style="color: red;">🔴 Closed</span> — <span style="color: #333;">No upcoming hours</span>`;
+                return;
+            }
+
+            const timeText = getTimeDiffText(now, nextEvent.date);
+            const formattedTime = formatTime(nextEvent.date);
+            const dayName = nextEvent.dayName;
+
+            if (openStatus && nextEvent.type === "close") {
+                statusEl.innerHTML = `<span style="color: green;">🟢 Open</span> — <span style="color: #333;">Closes in ${timeText} at ${formattedTime} (${dayName})</span>`;
+            } else {
+                statusEl.innerHTML = `<span style="color: red;">?🔴 Closed</span> — <span style="color: #333;">Opens in ${timeText} at ${formattedTime} (${dayName})</span>`;
+            }
+        }
+
+        // Update every second for accuracy
+        function startAutoUpdate() {
+            updateStatus("header-status"); // Add or Update IDs
+            updateStatus("sticky-header-status");
+            updateStatus("hero-header-status");
+        }
+
+        startAutoUpdate();
+        setInterval(startAutoUpdate, 1000); // Re-check every second
+    });
+    </script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script type="text/javascript">
+
+            function oxygen_init_pro_menu() {
+                jQuery('.oxy-pro-menu-container').each(function(){
+                    
+                    // dropdowns
+                    var menu = jQuery(this),
+                        animation = menu.data('oxy-pro-menu-dropdown-animation'),
+                        animationDuration = menu.data('oxy-pro-menu-dropdown-animation-duration');
+                    
+                    jQuery('.sub-menu', menu).attr('data-aos',animation);
+                    jQuery('.sub-menu', menu).attr('data-aos-duration',animationDuration*1000);
+
+                    oxygen_offcanvas_menu_init(menu);
+                    jQuery(window).resize(function(){
+                        oxygen_offcanvas_menu_init(menu);
+                    });
+
+                    // let certain CSS rules know menu being initialized
+                    // "10" timeout is extra just in case, "0" would be enough
+                    setTimeout(function() {menu.addClass('oxy-pro-menu-init');}, 10);
+                });
+            }
+
+            jQuery(document).ready(oxygen_init_pro_menu);
+            document.addEventListener('oxygen-ajax-element-loaded', oxygen_init_pro_menu, false);
+            
+            let proMenuMouseDown = false;
+
+            jQuery(".oxygen-body")
+            .on("mousedown", '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                proMenuMouseDown = true;
+            })
+
+            .on("mouseup", '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                proMenuMouseDown = false;
+            })
+
+            .on('mouseenter focusin', '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                if( proMenuMouseDown ) return;
+                
+                var subMenu = jQuery(this).children('.sub-menu');
+                subMenu.addClass('aos-animate oxy-pro-menu-dropdown-animating').removeClass('sub-menu-left');
+
+                var duration = jQuery(this).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+
+                setTimeout(function() {subMenu.removeClass('oxy-pro-menu-dropdown-animating')}, duration*1000);
+
+                var offset = subMenu.offset(),
+                    width = subMenu.width(),
+                    docWidth = jQuery(window).width();
+
+                    if (offset.left+width > docWidth) {
+                        subMenu.addClass('sub-menu-left');
+                    }
+            })
+            
+            .on('mouseleave focusout', '.oxy-pro-menu-show-dropdown .menu-item-has-children', function( e ) {
+                if( jQuery(this).is(':hover') ) return;
+
+                jQuery(this).children('.sub-menu').removeClass('aos-animate');
+
+                var subMenu = jQuery(this).children('.sub-menu');
+                //subMenu.addClass('oxy-pro-menu-dropdown-animating-out');
+
+                var duration = jQuery(this).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+                setTimeout(function() {subMenu.removeClass('oxy-pro-menu-dropdown-animating-out')}, duration*1000);
+            })
+
+            // open icon click
+            .on('click', '.oxy-pro-menu-mobile-open-icon', function() {    
+                var menu = jQuery(this).parents('.oxy-pro-menu');
+                // off canvas
+                if (jQuery(this).hasClass('oxy-pro-menu-off-canvas-trigger')) {
+                    oxygen_offcanvas_menu_run(menu);
+                }
+                // regular
+                else {
+                    menu.addClass('oxy-pro-menu-open');
+                    jQuery(this).siblings('.oxy-pro-menu-container').addClass('oxy-pro-menu-open-container');
+                    jQuery('body').addClass('oxy-nav-menu-prevent-overflow');
+                    jQuery('html').addClass('oxy-nav-menu-prevent-overflow');
+                    
+                    oxygen_pro_menu_set_static_width(menu);
+                }
+                // remove animation and collapse
+                jQuery('.sub-menu', menu).attr('data-aos','');
+                jQuery('.oxy-pro-menu-dropdown-toggle .sub-menu', menu).slideUp(0);
+            });
+
+            function oxygen_pro_menu_set_static_width(menu) {
+                var menuItemWidth = jQuery(".oxy-pro-menu-list > .menu-item", menu).width();
+                jQuery(".oxy-pro-menu-open-container > div:first-child, .oxy-pro-menu-off-canvas-container > div:first-child", menu).width(menuItemWidth);
+            }
+
+            function oxygen_pro_menu_unset_static_width(menu) {
+                jQuery(".oxy-pro-menu-container > div:first-child", menu).width("");
+            }
+
+            // close icon click
+            jQuery('body').on('click', '.oxy-pro-menu-mobile-close-icon', function(e) {
+                
+                var menu = jQuery(this).parents('.oxy-pro-menu');
+
+                menu.removeClass('oxy-pro-menu-open');
+                jQuery(this).parents('.oxy-pro-menu-container').removeClass('oxy-pro-menu-open-container');
+                jQuery('.oxy-nav-menu-prevent-overflow').removeClass('oxy-nav-menu-prevent-overflow');
+
+                if (jQuery(this).parent('.oxy-pro-menu-container').hasClass('oxy-pro-menu-off-canvas-container')) {
+                    oxygen_offcanvas_menu_run(menu);
+                }
+
+                oxygen_pro_menu_unset_static_width(menu);
+            });
+
+            // dropdown toggle icon click
+            jQuery('body').on(
+                'touchstart click', 
+                '.oxy-pro-menu-dropdown-links-toggle.oxy-pro-menu-off-canvas-container .menu-item-has-children > a > .oxy-pro-menu-dropdown-icon-click-area,'+
+                '.oxy-pro-menu-dropdown-links-toggle.oxy-pro-menu-open-container .menu-item-has-children > a > .oxy-pro-menu-dropdown-icon-click-area', 
+                function(e) {
+                    e.preventDefault();
+
+                    // fix for iOS false triggering submenu clicks
+                    jQuery('.sub-menu').css('pointer-events', 'none');
+                    setTimeout( function() {
+                        jQuery('.sub-menu').css('pointer-events', 'initial');
+                    }, 500);
+
+                    // workaround to stop click event from triggering after touchstart
+                    if (window.oxygenProMenuIconTouched === true) {
+                        window.oxygenProMenuIconTouched = false;
+                        return;
+                    }
+                    if (e.type==='touchstart') {
+                        window.oxygenProMenuIconTouched = true;
+                    }
+                    oxygen_pro_menu_toggle_dropdown(this);
+                }
+            );
+
+            function oxygen_pro_menu_toggle_dropdown(trigger) {
+
+                var duration = jQuery(trigger).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+
+                jQuery(trigger).closest('.menu-item-has-children').children('.sub-menu').slideToggle({
+                    start: function () {
+                        jQuery(this).css({
+                            display: "flex"
+                        })
+                    },
+                    duration: duration*1000
+                });
+            }
+                    
+            // fullscreen menu link click
+            var selector = '.oxy-pro-menu-open .menu-item a';
+            jQuery('body').on('click', selector, function(event){
+                
+                if (jQuery(event.target).closest('.oxy-pro-menu-dropdown-icon-click-area').length > 0) {
+                    // toggle icon clicked, no need to hide the menu
+                    return;
+                }
+                else if ((jQuery(this).attr("href") === "#" || jQuery(this).closest(".oxy-pro-menu-container").data("entire-parent-toggles-dropdown")) && 
+                         jQuery(this).parent().hasClass('menu-item-has-children')) {
+                    // empty href don't lead anywhere, treat it as toggle trigger
+                    oxygen_pro_menu_toggle_dropdown(event.target);
+                    // keep anchor links behavior as is, and prevent regular links from page reload
+                    if (jQuery(this).attr("href").indexOf("#")!==0) {
+                        return false;
+                    }
+                }
+
+                // hide the menu and follow the anchor
+                if (jQuery(this).attr("href").indexOf("#")===0) {
+                    jQuery('.oxy-pro-menu-open').removeClass('oxy-pro-menu-open');
+                    jQuery('.oxy-pro-menu-open-container').removeClass('oxy-pro-menu-open-container');
+                    jQuery('.oxy-nav-menu-prevent-overflow').removeClass('oxy-nav-menu-prevent-overflow');
+                }
+
+            });
+
+            // off-canvas menu link click
+            var selector = '.oxy-pro-menu-off-canvas .menu-item a';
+            jQuery('body').on('click', selector, function(event){
+                if (jQuery(event.target).closest('.oxy-pro-menu-dropdown-icon-click-area').length > 0) {
+                    // toggle icon clicked, no need to trigger it 
+                    return;
+                }
+                else if ((jQuery(this).attr("href") === "#" || jQuery(this).closest(".oxy-pro-menu-container").data("entire-parent-toggles-dropdown")) && 
+                    jQuery(this).parent().hasClass('menu-item-has-children')) {
+                    // empty href don't lead anywhere, treat it as toggle trigger
+                    oxygen_pro_menu_toggle_dropdown(event.target);
+                    // keep anchor links behavior as is, and prevent regular links from page reload
+                    if (jQuery(this).attr("href").indexOf("#")!==0) {
+                        return false;
+                    }
+                }
+            });
+
+            // off canvas
+            function oxygen_offcanvas_menu_init(menu) {
+
+                // only init off-canvas animation if trigger icon is visible i.e. mobile menu in action
+                var offCanvasActive = jQuery(menu).siblings('.oxy-pro-menu-off-canvas-trigger').css('display');
+                if (offCanvasActive!=='none') {
+                    var animation = menu.data('oxy-pro-menu-off-canvas-animation');
+                    setTimeout(function() {menu.attr('data-aos', animation);}, 10);
+                }
+                else {
+                    // remove AOS
+                    menu.attr('data-aos', '');
+                };
+            }
+            
+            function oxygen_offcanvas_menu_run(menu) {
+
+                var container = menu.find(".oxy-pro-menu-container");
+                
+                if (!container.attr('data-aos')) {
+                    // initialize animation
+                    setTimeout(function() {oxygen_offcanvas_menu_toggle(menu, container)}, 0);
+                }
+                else {
+                    oxygen_offcanvas_menu_toggle(menu, container);
+                }
+            }
+
+            var oxygen_offcanvas_menu_toggle_in_progress = false;
+
+            function oxygen_offcanvas_menu_toggle(menu, container) {
+
+                if (oxygen_offcanvas_menu_toggle_in_progress) {
+                    return;
+                }
+
+                container.toggleClass('aos-animate');
+
+                if (container.hasClass('oxy-pro-menu-off-canvas-container')) {
+                    
+                    oxygen_offcanvas_menu_toggle_in_progress = true;
+                    
+                    var animation = container.data('oxy-pro-menu-off-canvas-animation'),
+                        timeout = container.data('aos-duration');
+
+                    if (!animation){
+                        timeout = 0;
+                    }
+
+                    setTimeout(function() {
+                        container.removeClass('oxy-pro-menu-off-canvas-container')
+                        menu.removeClass('oxy-pro-menu-off-canvas');
+                        oxygen_offcanvas_menu_toggle_in_progress = false;
+                    }, timeout);
+                }
+                else {
+                    container.addClass('oxy-pro-menu-off-canvas-container');
+                    menu.addClass('oxy-pro-menu-off-canvas');
+                    oxygen_pro_menu_set_static_width(menu);
+                }
+            }
+        </script>
+
+    <link rel='stylesheet' id='oxygen-aos-css' href='https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/vendor/aos/aos.css?ver=7.1.4' media='all' />
+<link rel='stylesheet' id='gform_basic-css' href='https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/css/dist/basic.min.css?ver=3.2.2' media='all' />
+<link rel='stylesheet' id='gform_theme_components-css' href='https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/css/dist/theme-components.min.css?ver=3.2.2' media='all' />
+<link rel='stylesheet' id='gform_theme-css' href='https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/css/dist/theme.min.css?ver=3.2.2' media='all' />
+<script id="oxygen-aos-js" src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/vendor/aos/aos.js?ver=1"></script>
+<script id="wp-dom-ready-js" src="https://www.ashburnfamilydentalcare.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23"></script>
+<script id="wp-hooks-js" src="https://www.ashburnfamilydentalcare.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.ashburnfamilydentalcare.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js" src="https://www.ashburnfamilydentalcare.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d"></script>
+<script id="gform_json-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=3.2.2"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"wdOffset":1,"helpTextShort":"Press F1 for help","helpText":"Press the arrow keys to navigate by day, PageUp and PageDown to navigate by month, Alt+PageUp and Alt+PageDown to navigate by year, or Escape to cancel.","openOnFocusHelpText":"Press Down arrow to browse the calendar, or Escape to close.","tooltipTxt":"Press Escape to cancel","disabledTxt":"Disabled","markedTxt":"Selected","prevTxt":"Previous","nextTxt":"Next","monthTxt":"Month","yearTxt":"Year","months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":[{"s":"S","l":"Sunday"},{"s":"M","l":"Monday"},{"s":"T","l":"Tuesday"},{"s":"W","l":"Wednesday"},{"s":"T","l":"Thursday"},{"s":"F","l":"Friday"},{"s":"S","l":"Saturday"}]}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","file_uploaded":"File uploaded","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled","error":"Error","message":"Message"},"vars":{"images_url":"https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/images"}};
+var gf_global = {"gf_currency_config":{"name":"U.S. Dollar","symbol_left":"$","symbol_right":"","symbol_padding":"","thousand_separator":",","decimal_separator":".","decimals":2,"code":"USD"},"base_url":"https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms","number_formats":[],"version_hash":"73f5f78756f8ee3a9b63d6ccfb727b4a","countries":{"AF":"Afghanistan","AX":"\u00c5land Islands","AL":"Albania","DZ":"Algeria","AS":"American Samoa","AD":"Andorra","AO":"Angola","AI":"Anguilla","AQ":"Antarctica","AG":"Antigua and Barbuda","AR":"Argentina","AM":"Armenia","AW":"Aruba","AU":"Australia","AT":"Austria","AZ":"Azerbaijan","BS":"Bahamas","BH":"Bahrain","BD":"Bangladesh","BB":"Barbados","BY":"Belarus","BE":"Belgium","BZ":"Belize","BJ":"Benin","BM":"Bermuda","BT":"Bhutan","BO":"Bolivia","BQ":"Bonaire, Sint Eustatius and Saba","BA":"Bosnia and Herzegovina","BW":"Botswana","BV":"Bouvet Island","BR":"Brazil","IO":"British Indian Ocean Territory","BN":"Brunei Darussalam","BG":"Bulgaria","BF":"Burkina Faso","BI":"Burundi","CV":"Cabo Verde","KH":"Cambodia","CM":"Cameroon","CA":"Canada","KY":"Cayman Islands","CF":"Central African Republic","TD":"Chad","CL":"Chile","CN":"China","CX":"Christmas Island","CC":"Cocos Islands","CO":"Colombia","KM":"Comoros","CD":"Congo, Democratic Republic of the","CG":"Congo","CK":"Cook Islands","CR":"Costa Rica","CI":"C\u00f4te d'Ivoire","HR":"Croatia","CU":"Cuba","CW":"Cura\u00e7ao","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","DJ":"Djibouti","DM":"Dominica","DO":"Dominican Republic","EC":"Ecuador","EG":"Egypt","SV":"El Salvador","GQ":"Equatorial Guinea","ER":"Eritrea","EE":"Estonia","SZ":"Eswatini","ET":"Ethiopia","FK":"Falkland Islands","FO":"Faroe Islands","FJ":"Fiji","FI":"Finland","FR":"France","GF":"French Guiana","PF":"French Polynesia","TF":"French Southern Territories","GA":"Gabon","GM":"Gambia","GE":"Georgia","DE":"Germany","GH":"Ghana","GI":"Gibraltar","GR":"Greece","GL":"Greenland","GD":"Grenada","GP":"Guadeloupe","GU":"Guam","GT":"Guatemala","GG":"Guernsey","GN":"Guinea","GW":"Guinea-Bissau","GY":"Guyana","HT":"Haiti","HM":"Heard Island and McDonald Islands","VA":"Holy See","HN":"Honduras","HK":"Hong Kong","HU":"Hungary","IS":"Iceland","IN":"India","ID":"Indonesia","IR":"Iran","IQ":"Iraq","IE":"Ireland","IM":"Isle of Man","IL":"Israel","IT":"Italy","JM":"Jamaica","JP":"Japan","JE":"Jersey","JO":"Jordan","KZ":"Kazakhstan","KE":"Kenya","KI":"Kiribati","KP":"Korea, Democratic People's Republic of","KR":"Korea, Republic of","KW":"Kuwait","KG":"Kyrgyzstan","LA":"Lao People's Democratic Republic","LV":"Latvia","LB":"Lebanon","LS":"Lesotho","LR":"Liberia","LY":"Libya","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MO":"Macao","MG":"Madagascar","MW":"Malawi","MY":"Malaysia","MV":"Maldives","ML":"Mali","MT":"Malta","MH":"Marshall Islands","MQ":"Martinique","MR":"Mauritania","MU":"Mauritius","YT":"Mayotte","MX":"Mexico","FM":"Micronesia","MD":"Moldova","MC":"Monaco","MN":"Mongolia","ME":"Montenegro","MS":"Montserrat","MA":"Morocco","MZ":"Mozambique","MM":"Myanmar","NA":"Namibia","NR":"Nauru","NP":"Nepal","NL":"Netherlands","NC":"New Caledonia","NZ":"New Zealand","NI":"Nicaragua","NE":"Niger","NG":"Nigeria","NU":"Niue","NF":"Norfolk Island","MK":"North Macedonia","MP":"Northern Mariana Islands","NO":"Norway","OM":"Oman","PK":"Pakistan","PW":"Palau","PS":"Palestine, State of","PA":"Panama","PG":"Papua New Guinea","PY":"Paraguay","PE":"Peru","PH":"Philippines","PN":"Pitcairn","PL":"Poland","PT":"Portugal","PR":"Puerto Rico","QA":"Qatar","RE":"R\u00e9union","RO":"Romania","RU":"Russian Federation","RW":"Rwanda","BL":"Saint Barth\u00e9lemy","SH":"Saint Helena, Ascension and Tristan da Cunha","KN":"Saint Kitts and Nevis","LC":"Saint Lucia","MF":"Saint Martin","PM":"Saint Pierre and Miquelon","VC":"Saint Vincent and the Grenadines","WS":"Samoa","SM":"San Marino","ST":"Sao Tome and Principe","SA":"Saudi Arabia","SN":"Senegal","RS":"Serbia","SC":"Seychelles","SL":"Sierra Leone","SG":"Singapore","SX":"Sint Maarten","SK":"Slovakia","SI":"Slovenia","SB":"Solomon Islands","SO":"Somalia","ZA":"South Africa","GS":"South Georgia and the South Sandwich Islands","SS":"South Sudan","ES":"Spain","LK":"Sri Lanka","SD":"Sudan","SR":"Suriname","SJ":"Svalbard and Jan Mayen","SE":"Sweden","CH":"Switzerland","SY":"Syria Arab Republic","TW":"Taiwan","TJ":"Tajikistan","TZ":"Tanzania, the United Republic of","TH":"Thailand","TL":"Timor-Leste","TG":"Togo","TK":"Tokelau","TO":"Tonga","TT":"Trinidad and Tobago","TN":"Tunisia","TR":"T\u00fcrkiye","TM":"Turkmenistan","TC":"Turks and Caicos Islands","TV":"Tuvalu","UG":"Uganda","UA":"Ukraine","AE":"United Arab Emirates","GB":"United Kingdom","US":"United States","UY":"Uruguay","UM":"US Minor Outlying Islands","UZ":"Uzbekistan","VU":"Vanuatu","VE":"Venezuela","VN":"Viet Nam","VG":"Virgin Islands, British","VI":"Virgin Islands, U.S.","WF":"Wallis and Futuna","EH":"Western Sahara","YE":"Yemen","ZM":"Zambia","ZW":"Zimbabwe"},"strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+//# sourceURL=gform_gravityforms-js-extra
+</script>
+<script id="gform_gravityforms-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=3.2.2"></script>
+<script id="gform_placeholder-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/js/placeholders.jquery.min.js?ver=3.2.2"></script>
+<script id="gform_gravityforms_utils-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=d7e103405223e60d2719f4c330fd11cf"></script>
+<script id="gform_gravityforms_theme_vendors-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=ddae8d403393f0e5eaeedeb511ce46e0"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"73f5f78756f8ee3a9b63d6ccfb727b4a"},"ajax":{"ajaxurl":"https://www.ashburnfamilydentalcare.com/wp-admin/admin-ajax.php","ajax_submission_nonce":"f945879e70","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again.","error_403":"The request was blocked (403 error) for unknown security reasons. Remove any code-like text (scripts or DB queries) and try again."}}}},"fields":{"repeater":{"strings":{"item_added":"added.","item_removed":"removed.","renumbered":"and above renumbered.","max_items":"You have reached the maximum number of repeated items.","confirm_delete":"Are you sure you want to remove {label} {number}?"}}},"hmr_dev":"","public_path":"https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/js/dist/","config_nonce":"b51e2b6aa1"};
+//# sourceURL=gform_gravityforms_theme-js-extra
+</script>
+<script id="gform_gravityforms_theme-js" defer='defer' src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=9e77e85b47a9bf24ab947de47c47c923"></script>
+<script id="oxygen-unslider-js" src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/vendor/unslider/unslider-min.js?ver=7.1.4"></script>
+<script id="oxygen-event-move-js" src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/vendor/unslider/jquery.event.move.js?ver=7.1.4"></script>
+<script id="oxygen-event-swipe-js" src="https://www.ashburnfamilydentalcare.com/wp-content/plugins/oxygen/component-framework/vendor/unslider/jquery.event.swipe.js?ver=7.1.4"></script>
+<script type="text/javascript" id="ct-footer-js">
+	  	AOS.init({
+	  		  		  		  		  		  		  				  			})
+		
+				jQuery('body').addClass('oxygen-aos-enabled');
+		
+		
+	</script><style type="text/css" id="ct_code_block_css_679">#section-64-14 {
+  position: relative;
+  overflow: hidden;
+}
+
+.dynamic-bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: 0;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Dark color overlay layer */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 6, 30, 0.45); /* Change overlay color and opacity here */
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Keeps all text, buttons, and content above both the video and the overlay */
+#section-64-14 > *:not(.dynamic-bg-video):not(.video-overlay) {
+  position: relative;
+  z-index: 2;
+}</style>
+<style type="text/css" id="ct_code_block_css_492">body:not(.ng-scope) :is(.oxel_logo_slider, #incspec) {
+	flex-direction: row;
+	align-items: center;
+	overflow: hidden;
+	position: relative;
+	height: 100px;
+	
+	--animationspeed: 30s;
+	--animationdelay: calc( var(--animationspeed) / 2 );
+}
+
+body:not(.ng-scope) .oxel_logo_slider__image_carrier {
+	flex-shrink: 0;
+	position: absolute;
+	animation-name: slidelogo;
+	animation-duration: var(--animationspeed);
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+}
+
+body:not(.ng-scope) .oxel_logo_slider__image_carrier--delay {
+	transform: translateX(100%);
+	animation-name: slidelogo;
+	animation-delay: calc(var(--animationdelay) * -1);
+}
+
+.oxel_logo_slider:hover .oxel_logo_slider__image_carrier {
+	animation-play-state: paused;
+}
+
+@keyframes slidelogo {
+	from {
+		transform: translateX(100%);
+	}
+	to {
+		transform: translateX(-100%);
+	}
+}
+</style>
+<script type="text/javascript" id="ct_code_block_js_683">(function () {
+  function init() {
+    const hero = document.querySelector('.homepage-hero');
+    if (!hero) return;
+
+    function updateBookingButton() {
+      document.body.classList.toggle(
+        'hero-passed',
+        hero.getBoundingClientRect().bottom <= 0
+      );
+    }
+
+    updateBookingButton();
+
+    window.addEventListener('scroll', updateBookingButton, {
+      passive: true
+    });
+    window.addEventListener('resize', updateBookingButton);
+    window.addEventListener('load', updateBookingButton);
+    window.addEventListener('pageshow', updateBookingButton);
+
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(updateBookingButton).observe(hero);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  } else {
+    init();
+  }
+})();</script>
+<style type="text/css" id="ct_code_block_css_683">.header-booking-button {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+body.hero-passed .header-booking-button {
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+@media (max-width: 767px) {
+  body .header-booking-button {
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+}</style>
+<style type="text/css" id="ct_code_block_css_19">.footer-copyright a{
+  color: #dee1e3;
+}</style>
+	<script id="serp-gravity-forms-success-adapter">
+	(function () {
+		'use strict';
+
+		var redirectPayload = null;
+		var shouldCleanUrl = false;
+		var queryArg = "serp_gf_success";
+		var sentKeyPrefix = 'serp_gf_success_sent:';
+		var methodKeyPrefix = 'serp_gf_submission_method:';
+		var pathKeyPrefix = 'serp_gf_form_page_path:';
+		var methodFilterInstalled = false;
+
+		function safeSessionGet(key) {
+			try {
+				return window.sessionStorage.getItem(key);
+			} catch (error) {
+				return null;
+			}
+		}
+
+		function safeSessionSet(key, value) {
+			try {
+				window.sessionStorage.setItem(key, value);
+			} catch (error) {
+				// Tracking still works when sessionStorage is unavailable.
+			}
+		}
+
+		function safeSessionRemove(key) {
+			try {
+				window.sessionStorage.removeItem(key);
+			} catch (error) {
+				// Nothing to remove when sessionStorage is unavailable.
+			}
+		}
+
+		function emitSuccessOnce(payload) {
+			if (!payload || payload.event !== 'form_submit_success' || !payload.event_id) {
+				return;
+			}
+
+			var sentKey = sentKeyPrefix + payload.event_id;
+
+			if (safeSessionGet(sentKey)) {
+				return;
+			}
+
+			var methodKey = methodKeyPrefix + payload.form_id;
+			var pathKey = pathKeyPrefix + payload.form_id;
+			var detectedMethod = safeSessionGet(methodKey);
+			var detectedPath = safeSessionGet(pathKey);
+
+			if (detectedMethod && /^(postback|iframe|ajax)$/.test(detectedMethod)) {
+				payload.submission_method = detectedMethod;
+			}
+
+			if (detectedPath && detectedPath.charAt(0) === '/') {
+				payload.form_page_path = detectedPath;
+			}
+
+			// Set before pushing so another callback cannot emit the same event.
+			safeSessionSet(sentKey, '1');
+			safeSessionRemove(methodKey);
+			safeSessionRemove(pathKey);
+
+			window.dataLayer = window.dataLayer || [];
+			window.dataLayer.push(payload);
+		}
+
+		function readMarker(marker) {
+			try {
+				return JSON.parse(marker.getAttribute('data-serp-gf-success') || '');
+			} catch (error) {
+				return null;
+			}
+		}
+
+		function scanForSuccessMarkers(root) {
+			var markers = [];
+
+			if (root && root.matches && root.matches('.serp-gf-success-marker')) {
+				markers.push(root);
+			}
+
+			if (root && root.querySelectorAll) {
+				markers = markers.concat(
+					Array.prototype.slice.call(
+						root.querySelectorAll('.serp-gf-success-marker')
+					)
+				);
+			}
+
+			markers.forEach(function (marker) {
+				emitSuccessOnce(readMarker(marker));
+				marker.remove();
+			});
+		}
+
+		function rememberSubmissionMethod(data) {
+			if (!data || !data.form || !data.submissionMethod) {
+				return data;
+			}
+
+			var formId = String(data.form.id || '').replace(/^gform_/, '');
+
+			if (formId && /^(postback|iframe|ajax)$/.test(data.submissionMethod)) {
+				safeSessionSet(methodKeyPrefix + formId, data.submissionMethod);
+				safeSessionSet(pathKeyPrefix + formId, window.location.pathname);
+			}
+
+			return data;
+		}
+
+		function installMethodFilter() {
+			if (
+				methodFilterInstalled ||
+				!window.gform ||
+				!window.gform.utils ||
+				typeof window.gform.utils.addAsyncFilter !== 'function'
+			) {
+				return;
+			}
+
+			methodFilterInstalled = true;
+			window.gform.utils.addAsyncFilter(
+				'gform/submission/pre_submission',
+				async function (data) {
+					return rememberSubmissionMethod(data);
+				}
+			);
+		}
+
+		function cleanSuccessTokenFromUrl() {
+			if (!shouldCleanUrl || !window.history || !window.history.replaceState) {
+				return;
+			}
+
+			var url = new URL(window.location.href);
+			url.searchParams.delete(queryArg);
+
+			window.history.replaceState(
+				window.history.state,
+				document.title,
+				url.pathname + url.search + url.hash
+			);
+		}
+
+		function emitInitialSuccessWhenReady() {
+			function emitInitialSuccess() {
+				var attempts = 0;
+
+				function gtmHasLoaded() {
+					return (window.dataLayer || []).some(function (entry) {
+						return entry && entry.event === 'gtm.load';
+					});
+				}
+
+				function ga4HasLoaded() {
+					return Object.keys(window.google_tag_manager || {}).some(function (key) {
+						return /^G-[A-Z0-9]+$/.test(key);
+					});
+				}
+
+				function ga4HasSentRequest() {
+					if (!window.performance || !window.performance.getEntriesByType) {
+						return false;
+					}
+
+					return window.performance.getEntriesByType('resource').some(function (entry) {
+						return (
+							/google-analytics\.com\/g\/collect/.test(entry.name) &&
+							/[?&]tid=G-/.test(entry.name)
+						);
+					});
+				}
+
+				function emitAfterGtmLoad() {
+					if (
+						(gtmHasLoaded() && ga4HasLoaded() && ga4HasSentRequest()) ||
+						attempts >= 200
+					) {
+						window.setTimeout(function () {
+							scanForSuccessMarkers(document);
+							emitSuccessOnce(redirectPayload);
+						}, 100);
+						return;
+					}
+
+					attempts += 1;
+					window.setTimeout(emitAfterGtmLoad, 50);
+				}
+
+				emitAfterGtmLoad();
+			}
+
+			if (document.readyState === 'complete') {
+				emitInitialSuccess();
+			} else {
+				window.addEventListener('load', emitInitialSuccess, { once: true });
+			}
+		}
+
+		function initialize() {
+			installMethodFilter();
+			emitInitialSuccessWhenReady();
+			cleanSuccessTokenFromUrl();
+		}
+
+		document.addEventListener('gform/theme/scripts_loaded', installMethodFilter);
+
+		if (window.jQuery) {
+			window.jQuery(document).on(
+				'gform_confirmation_loaded.serpGfSuccess',
+				function () {
+					window.setTimeout(function () {
+						scanForSuccessMarkers(document);
+					}, 0);
+				}
+			);
+		}
+
+		if (document.readyState === 'loading') {
+			document.addEventListener('DOMContentLoaded', initialize);
+		} else {
+			initialize();
+		}
+	})();
+	</script>
+	<script id="afdc-mobile-controls-script">(() => {
+ 'use strict';
+ const init = () => {
+  const bar=document.getElementById('div_block-228-103'),header=document.getElementById('_header-2-103');
+  if (!bar || !header || bar.dataset.afdcReady) return;
+  bar.dataset.afdcReady='true';
+  const mobile=matchMedia('(max-width:1120px)');
+  let candidates=[],dirty=true,frame=0,timer=0,wantHidden=false,ctaWasVisible=false;
+  let lastY=Math.max(0,scrollY),direction=0,travel=0,headerHeight=header.offsetHeight;
+  const styledVisible=el => {
+   if (!el.isConnected || el.closest('[hidden],[inert],[aria-hidden="true"]')) return false;
+   for (let node=el;node && node.nodeType===1;node=node.parentElement) {
+    const s=getComputedStyle(node);
+    if (s.display==='none' || s.visibility==='hidden' || s.visibility==='collapse' || Number(s.opacity)<.05 || s.pointerEvents==='none') return false;
+   }
+   return true;
+  };
+  const clipRect=(el,bottom=innerHeight) => {
+   const b=el.getBoundingClientRect();
+   let r={left:Math.max(0,b.left),right:Math.min(innerWidth,b.right),top:Math.max(0,b.top),bottom:Math.min(bottom,b.bottom)};
+   for (let node=el.parentElement;node && node!==document.body;node=node.parentElement) {
+    const s=getComputedStyle(node),a=node.getBoundingClientRect();
+    if (/(hidden|clip|auto|scroll)/.test(s.overflowX)) {r.left=Math.max(r.left,a.left);r.right=Math.min(r.right,a.right);}
+    if (/(hidden|clip|auto|scroll)/.test(s.overflowY)) {r.top=Math.max(r.top,a.top);r.bottom=Math.min(r.bottom,a.bottom);}
+   }
+   r.width=r.right-r.left;r.height=r.bottom-r.top;return r;
+  };
+  const overlayOpen=() => [...document.querySelectorAll('.oxy-pro-menu-off-canvas-container,.oxy-pro-menu-open-container,dialog[open],[aria-modal="true"],[role="dialog"]')].some(el => {
+   if (!styledVisible(el)) return false;
+   const r=clipRect(el);return r.width>40 && r.height>40;
+  });
+  const isAction=el => {
+   if (bar.contains(el) || el.disabled || el.getAttribute('aria-disabled')==='true') return false;
+   const href=el.getAttribute('href')||'',text=(el.textContent||'').trim();
+   if (/^tel:\+?[\d(]/i.test(href)) return true;
+   if (el.matches('a[href]')) {
+    if (!href || /^(#|javascript:|mailto:)/i.test(href)) return false;
+    return /instant-scheduling\.com\/sch\.php/i.test(href) || /\b(book|appointment|schedule)\b/i.test(text);
+   }
+   return /\b(call|book|appointment|schedule)\b/i.test(text) && (el.matches('button,[role="button"]') || el.type==='button');
+  };
+  const actionableVisible=el => {
+   if (el.disabled || el.getAttribute('aria-disabled')==='true' || !styledVisible(el)) return false;
+   // Keep a stable viewing area regardless of the ribbon's hidden state.
+   const r=clipRect(el,innerHeight-bar.offsetHeight-4);
+   const minHeight=ctaWasVisible?14:24;
+   if (r.width<32 || r.height<minHeight) return false;
+   const points=[[.5,.5],[.2,.5],[.8,.5],[.5,.2],[.5,.8]];
+   return points.some(([x,y])=>{
+    const top=document.elementsFromPoint(r.left+r.width*x,r.top+r.height*y).find(hit=>!bar.contains(hit));
+    return top && (top===el || el.contains(top));
+   });
+  };
+  const setBarHidden=hidden => {
+   if (bar.contains(document.activeElement)) hidden=false;
+   if (bar.classList.contains('afdc-controls-hidden')!==hidden) bar.classList.toggle('afdc-controls-hidden',hidden);
+   bar.inert=hidden;
+   if (hidden) {if(bar.getAttribute('aria-hidden')!=='true')bar.setAttribute('aria-hidden','true');}
+   else bar.removeAttribute('aria-hidden');
+  };
+  const updateBar=hidden => {
+   if (hidden===wantHidden && (timer || bar.classList.contains('afdc-controls-hidden')===hidden)) return;
+   wantHidden=hidden;clearTimeout(timer);
+   timer=setTimeout(()=>{timer=0;setBarHidden(wantHidden);},hidden?70:180);
+  };
+  const navShow=show => {
+   const next=show?'0px':`${-Math.ceil(headerHeight)-2}px`;
+   if(header.style.getPropertyValue('--afdc-nav-top')!==next)header.style.setProperty('--afdc-nav-top',next);
+   if(header.classList.contains('afdc-nav-hidden')===show)header.classList.toggle('afdc-nav-hidden',!show);
+  };
+  const schedule=() => {if(!frame)frame=requestAnimationFrame(update);};
+  const io='IntersectionObserver' in window?new IntersectionObserver(schedule,{threshold:[0,.1,.5,1]}):null;
+  const scan=() => {
+   candidates=[...document.querySelectorAll('a[href],button,[role="button"],input[type="button"]')].filter(isAction);
+   if(io){io.disconnect();candidates.forEach(el=>io.observe(el));}
+   dirty=false;
+  };
+  function update() {
+   frame=0;
+   if(!mobile.matches) {
+    clearTimeout(timer);timer=0;wantHidden=false;setBarHidden(false);header.classList.remove('afdc-scroll-nav','afdc-nav-hidden','afdc-nav-raised');header.style.removeProperty('--afdc-nav-top');return;
+   }
+   if(!header.classList.contains('afdc-scroll-nav'))header.classList.add('afdc-scroll-nav');
+   if(dirty)scan();
+   const y=Math.max(0,Math.min(scrollY,document.documentElement.scrollHeight-innerHeight));
+   const delta=y-lastY,overlay=overlayOpen(),focus=document.activeElement;
+   const guarded=overlay || (focus && focus!==document.body && header.contains(focus) && !bar.contains(focus));
+   if(y<=60 || guarded) {navShow(true);travel=0;direction=0;}
+   else if(Math.abs(delta)>=1) {
+    const next=delta>0?1:-1;if(next!==direction){direction=next;travel=0;}travel+=Math.abs(delta);
+    if(next<0 && travel>=10)navShow(true);
+    if(next>0 && travel>=18 && y>Math.max(160,headerHeight+50))navShow(false);
+   }
+   const raised=y>40 || overlay;
+   if(header.classList.contains('afdc-nav-raised')!==raised)header.classList.toggle('afdc-nav-raised',raised);
+   lastY=y;
+   const visibleCandidates=candidates.filter(actionableVisible),visible=visibleCandidates.length>0;
+   ctaWasVisible=visible;
+   const ids=visibleCandidates.map(el=>el.id||el.tagName).join(',');
+   if(bar.dataset.afdcVisibleCtas!==ids)bar.dataset.afdcVisibleCtas=ids;
+   updateBar(overlay || visible);
+  }
+  window.addEventListener('scroll',schedule,{passive:true,capture:true});
+  const reset=()=>{headerHeight=header.offsetHeight;lastY=Math.max(0,scrollY);travel=0;direction=0;navShow(true);schedule();};
+  window.addEventListener('resize',reset,{passive:true});window.addEventListener('orientationchange',reset,{passive:true});
+  window.visualViewport?.addEventListener('resize',reset,{passive:true});
+  mobile.addEventListener('change',()=>{dirty=true;reset();});window.addEventListener('pageshow',reset);
+  document.addEventListener('focusin',()=>{if(header.contains(document.activeElement)&&!bar.contains(document.activeElement))navShow(true);schedule();});
+  document.addEventListener('focusout',schedule);document.addEventListener('click',schedule);document.addEventListener('transitionend',schedule);document.addEventListener('animationend',schedule);
+  new MutationObserver(records=>{
+   let meaningful=false;
+   for(const r of records) {
+    if(bar.contains(r.target) || (r.target===header && ['class','style'].includes(r.attributeName)))continue;
+    if(r.type==='childList' || r.attributeName==='href')dirty=true;
+    meaningful=true;
+   }
+   if(meaningful)schedule();
+  }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['class','style','hidden','open','aria-hidden','aria-expanded','aria-disabled','inert','href','disabled']});
+  if('ResizeObserver' in window)new ResizeObserver(()=>{headerHeight=header.offsetHeight;schedule();}).observe(header);
+  reset();
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+        const currentHost = window.location.hostname
+            .replace(/^www\./, '');
+
+        document.querySelectorAll('a[href]').forEach(function (link) {
+
+            const href = link.getAttribute('href');
+
+            // Skip empty links
+            if (!href) {
+                return;
+            }
+
+            // Skip anchors
+            if (href.charAt(0) === '#') {
+                return;
+            }
+
+            // Skip mailto, tel, javascript and data links
+            if (
+                href.startsWith('mailto:') ||
+                href.startsWith('tel:') ||
+                href.startsWith('javascript:') ||
+                href.startsWith('data:')
+            ) {
+                return;
+            }
+
+            let url;
+
+            try {
+                url = new URL(href, window.location.origin);
+            } catch (e) {
+                return;
+            }
+
+            const linkHost = url.hostname.replace(/^www\./, '');
+
+            // Skip internal links
+            if (linkHost === currentHost) {
+                return;
+            }
+
+            // External link
+            link.setAttribute('target', '_blank');
+
+            // Preserve any existing rel values
+            const existingRel = link.getAttribute('rel') || '';
+
+            const relValues = new Set(
+                existingRel
+                    .split(/\s+/)
+                    .filter(Boolean)
+            );
+
+            relValues.add('noopener');
+            relValues.add('noreferrer');
+
+            link.setAttribute(
+                'rel',
+                Array.from(relValues).join(' ')
+            );
+
+        });
+
+    });
+    </script>
+    <script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {if(typeof Placeholders != 'undefined'){
+                        Placeholders.enable();
+                    }} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "1", abort: function() { this.preventDefault(); } }]);        if (event && event.defaultPrevented) {                return;        }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;        function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+<!-- /WP_FOOTER --> 
+</body>
+</html>
+
+
+
