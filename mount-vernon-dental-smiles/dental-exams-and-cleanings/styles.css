@@ -86,9 +86,21 @@ p{font-size:1rem}
 .doctor-copy .text-link{margin-top:6px}
 .reviews-section{background:var(--soft)}
 .review{margin:0;padding:28px;background:#fff;border-top:3px solid var(--navy)}
+.review-stars{color:var(--navy);font-size:1.15rem;letter-spacing:.12em;margin-bottom:12px}
 .review blockquote{margin:0 0 18px;font-family:Montserrat,Arial,sans-serif;font-size:1.12rem;line-height:1.5}
+.review blockquote p{margin:0;font-size:inherit}
 .review figcaption{font-weight:700;color:var(--navy)}
+.review figcaption span{font-weight:400;color:#4d5d70}
+.review-source{display:inline-block;margin-top:12px;color:var(--navy);font-size:.85rem;font-weight:700;text-underline-offset:3px}
 .reviews-source{margin-top:28px}
+.payment-section{background:#fff}
+.payment-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:clamp(28px,6vw,80px);align-items:center}
+.payment-grid>div>p:not(.eyebrow){max-width:680px}
+.payment-grid .text-link{margin-top:10px}
+.payment-note{background:var(--soft);border-top:3px solid var(--orange);padding:30px}
+.payment-note h3{margin-bottom:12px}
+.payment-note p{margin:0;font-size:.94rem}
+.payment-icon{display:block;width:52px;height:52px;margin-bottom:18px;color:var(--navy)}
 .map-wrap{min-height:350px;background:#dce5ed;border:1px solid #c4d1dd;position:relative}
 .map-wrap iframe{display:block;width:100%;height:350px;border:0}
 .map-fallback{position:absolute;left:16px;bottom:16px;max-width:min(340px,calc(100% - 32px));padding:16px 18px;background:#fff;border-top:3px solid var(--orange);box-shadow:0 4px 16px rgba(0,0,0,.1);font-size:.85rem;line-height:1.45}
@@ -103,7 +115,7 @@ p{font-size:1rem}
 @media(max-width:767px){.shell{width:min(calc(100% - 32px),var(--shell))}.header-inner{min-height:76px}.menu-button{display:inline-flex}.header-navigation{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 18px 26px rgba(7,35,68,.13);padding:12px 16px 20px;flex-direction:column;align-items:stretch;gap:0}.header-navigation.is-open{display:flex}.header-navigation a{min-height:48px;display:flex;align-items:center;border-bottom:1px solid #e5ebf0;padding:8px 4px}.header-navigation .header-book{margin-top:12px;justify-content:center;border:0}.hero{min-height:0}.hero-inner{padding-block:64px 50px}.hero:after{width:300px;height:300px;right:-170px;bottom:0}.split-layout,.planning-grid,.office-grid{grid-template-columns:1fr;gap:20px}.steps{grid-template-columns:1fr;gap:29px}.step{padding-top:18px}.section-intro{margin-bottom:32px}.map-wrap,.map-wrap iframe{height:290px;min-height:290px}.related-inner,.footer-inner{display:block}.related-inner .text-link{margin-top:25px}.footer-inner nav{margin-top:28px}}
 @media(max-width:480px){.brand-name{font-size:.75rem;max-width:120px}.brand-name strong{font-size:.89rem}.menu-button{padding-inline:10px}.hero h1{font-size:clamp(2.35rem,11vw,3.1rem)}.hero-lede{font-size:1rem}.hero-path{gap:9px;font-size:.72rem;flex-wrap:wrap}.button{width:100%}.office-links .text-link{margin-bottom:10px}.office-links .button{width:100%}}
 @media(max-width:767px){.header-inner{min-height:88px}.brand img{width:132px}.header-book{font-size:.72rem;padding:11px 12px}.header-navigation{left:auto;right:16px;top:100%;width:min(340px,calc(100vw - 32px));background:var(--navy);border:1px solid rgba(255,255,255,.25);padding:10px 16px}.header-navigation a{color:#fff;border-color:rgba(255,255,255,.2)}.hero-inner{padding-block:28px}.hero h1{font-size:clamp(1.9rem,7.5vw,2.625rem)}.hero-lede{font-size:.92rem}.hero-path{margin-top:20px}.doctor-grid,.review-grid{grid-template-columns:1fr}.doctor-profile img{max-height:340px}}
-@media(max-width:767px){.planning-copy{order:-1}.section-photo img{max-height:390px}.step-icon{margin-bottom:18px}}
+@media(max-width:767px){.planning-copy{order:-1}.section-photo img{max-height:390px}.step-icon{margin-bottom:18px}.payment-grid{grid-template-columns:1fr}}
 @media(max-width:767px){.hero-inner{grid-template-columns:1fr;gap:24px;text-align:center}.hero-copy h1,.hero-copy .hero-lede{margin-left:auto;margin-right:auto}.hero-copy .hero-path{justify-content:center}.hero-photo{display:none}}
 @media(max-width:560px){.doctor-profile{grid-template-columns:1fr}.doctor-profile img{height:310px;min-height:0}.doctor-copy{padding:22px}.office-hours dl>div{font-size:.9rem}.menu-button span:first-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
