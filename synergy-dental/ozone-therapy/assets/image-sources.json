@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-03",
+  "page": "Synergy Dental Ozone Therapy",
+  "assets": [
+    {
+      "name": "periodontal-care",
+      "file": "procedures/periodontal-care.webp",
+      "kind": "Existing image from client's website",
+      "sourcePage": "https://mysynergydental.com/dental-implants/",
+      "sourceImage": "https://mysynergydental.com/wp-content/uploads/2026/09/a-dental-professional-doing-a-dental-treatment.webp",
+      "note": "Generic dental care photo; not identified as Dr. Porter or an ozone procedure.",
+      "width": 800,
+      "height": 450,
+      "bytes": 21916,
+      "sha256": "2ab98735de4f8944f2d6dc27c83a28f34a8091956bbfe1cc56f849d7891835fc"
+    },
+    {
+      "name": "eboo-therapy",
+      "file": "procedures/eboo-therapy.webp",
+      "kind": "Existing image from client's website",
+      "sourcePage": "https://mysynergydental.com/recovery-and-wellness/eboo-ozone-therapy/",
+      "sourceImage": "https://mysynergydental.com/wp-content/uploads/2025/10/Rectangle-29.webp",
+      "width": 1200,
+      "height": 871,
+      "bytes": 75986,
+      "sha256": "5ab4bfc7e8b3b0e2d2ebefe9b1e7e5164813e250e275eaedcad997a7e7200b4a"
+    },
+    {
+      "name": "ozone-sauna",
+      "file": "procedures/ozone-sauna.webp",
+      "kind": "Existing image from client's website",
+      "sourcePage": "https://mysynergydental.com/recovery-and-wellness/",
+      "sourceImage": "https://mysynergydental.com/wp-content/uploads/2026/01/saunaopen__50476.jpg",
+      "note": "Equipment image already used by the client; not represented as an office photograph.",
+      "width": 900,
+      "height": 900,
+      "bytes": 25816,
+      "sha256": "67497da69bc75e7f10d6e0754bc625d93ba1ec95e87cae7f93c4b498a0fd700f"
+    },
+    {
+      "name": "biologic-extraction",
+      "file": "procedures/biologic-extraction.webp",
+      "kind": "AI-generated educational illustration",
+      "generationTool": "Built-in image_gen",
+      "prompt": "Use case: scientific-educational. Asset type: landscape 3:2 illustration for the Biologic Extractions card on a dental practice website. Create a polished, restrained 3D dental teaching-model illustration: a small segment of a lower jaw with soft pink gingiva and ivory bone, an intact two-root molar suspended a short distance directly above its empty extraction socket. Neighboring teeth remain in place. Clearly a crafted educational model, not a real operation. Three-quarter view, centered entire model with generous margins. Soft white studio lighting, pale sage green background, realistic ceramic-like matte materials. Subtle anatomical detail, approachable, non-graphic. No blood, no injury, no instruments, no hands, no gases or vapor, no particles depicting healing, no labels, arrows, text, logos, watermarks, or efficacy claims.",
+      "note": "Illustrative; not an actual patient, treatment outcome, or client equipment photo.",
+      "width": 960,
+      "height": 640,
+      "bytes": 24540,
+      "sha256": "94c9c41362837c264bf8bd5a03ab02156e0ea2b37545931de97a389d96c1a8d6"
+    },
+    {
+      "name": "bone-grafting",
+      "file": "procedures/bone-grafting.webp",
+      "kind": "AI-generated educational illustration",
+      "generationTool": "Built-in image_gen",
+      "prompt": "Use case: scientific-educational. Asset type: landscape 3:2 illustration for the Bone Grafting & Surgical Procedures card on a dental practice website. Create a polished, restrained 3D dental teaching-model illustration of a small lower-jaw segment seen in three-quarter view: two healthy neighboring molars with soft pink gingiva and a cutaway central extraction socket filled with small ivory bone-graft granules. The granules remain inside the empty socket, with natural bone visible in cross section. Clearly a crafted educational model, not real surgery. Center the whole model with generous margins. Soft white studio lighting, pale sage green background, realistic ceramic-like matte materials. No implant, no removed tooth hovering, no blood, wounds, tools, hands, gas, vapor, healing sparkles, labels, arrows, text, logos, watermarks, or efficacy claims. Match a calm biologic dentistry website.",
+      "note": "Illustrative; not an actual patient, treatment outcome, or client equipment photo.",
+      "width": 960,
+      "height": 640,
+      "bytes": 32600,
+      "sha256": "910bea1515cd91c05c939f49216aad73aba9bf8ebc85e8fb0533d5329af93772"
+    },
+    {
+      "name": "ceramic-implant",
+      "file": "procedures/ceramic-implant.webp",
+      "kind": "AI-generated educational illustration",
+      "generationTool": "Built-in image_gen",
+      "prompt": "Use case: scientific-educational. Asset type: landscape 3:2 illustration for the Ceramic Dental Implants card on a dental practice website. Create a polished, restrained 3D dental teaching-model illustration: one WHITE zirconia ceramic threaded dental implant with white ceramic abutment and ivory ceramic molar crown, positioned in a cutaway small jawbone model with soft pink gingiva and porous ivory bone. Three-quarter view with entire crown, root-shaped implant and jaw model clearly visible, centered with generous margins. All implant components are white ceramic; no silver or metallic components. Clearly an educational model, not real surgery. Pale sage green studio background, soft white lighting, realistic matte ceramic surfaces. No blood, wounds, tools, hands, gases, vapor, healing sparkles, labels, arrows, text, logos, watermarks, or efficacy claims.",
+      "note": "Illustrative; not an actual patient, treatment outcome, or client equipment photo.",
+      "width": 960,
+      "height": 640,
+      "bytes": 26516,
+      "sha256": "09ce1765cde54a2df72eb3753d29caab9563e856d76cbf97dbe4df2220f23362"
+    },
+    {
+      "name": "minor-autohemotherapy",
+      "file": "procedures/minor-autohemotherapy.webp",
+      "kind": "AI-generated educational illustration",
+      "generationTool": "Built-in image_gen",
+      "prompt": "Use case: scientific-educational. Asset type: landscape 4:3 editorial medical still-life illustration for a Minor Autohemotherapy section on a dental practice website. A single small sealed clear glass blood-sample vial containing a modest dark red sample, standing upright on a clean light gray clinical tray, beside a neatly folded white sterile gauze pad. Tightly edited composition with only these objects, centered with ample margins. A refined realistic 3D illustration, soft studio daylight, pale sage green background and white/gray materials, subtle shadows and glass reflections. This represents a blood sample only, not a complete procedure or actual patient photograph. No people, hands, needles, syringe, blood bags, infusion tubes, machines, gas bubbles, vapor, clinical steps, labels, text, logos, watermarks, or healing/efficacy symbols. Calm, non-graphic, credible visual.",
+      "note": "Illustrative; not an actual patient, treatment outcome, or client equipment photo.",
+      "width": 1200,
+      "height": 900,
+      "bytes": 38542,
+      "sha256": "0acd475c442410c417bf55588f4d342d773f9d87d771cc2615b18774aa5bdc20"
+    }
+  ]
+}
