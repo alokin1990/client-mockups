@@ -1,0 +1,65 @@
+.goals-layout .section-heading h2 { margin-bottom: 20px; }
+
+.goal-explorer article .goal-icon {
+  display: block;
+  width: 30px;
+  height: 30px;
+  margin-bottom: 18px;
+  fill: none;
+  stroke: #003e51;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cosmetic-patient-review {
+  background: #edf3f5;
+  color: #002f3c;
+}
+.patient-review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 6vw, 84px);
+  align-items: center;
+}
+.patient-review-grid h2 { margin: 0 0 20px; }
+.patient-review-grid p { max-width: 48ch; }
+.patient-review-quote {
+  margin: 0;
+  padding: clamp(28px, 4vw, 54px);
+  border-top: 4px solid #d4a039;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(0, 47, 60, .08);
+}
+.patient-review-quote .review-icon {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 24px;
+  fill: none;
+  stroke: #003e51;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.patient-review-quote blockquote {
+  margin: 0 0 24px;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.4vw, 2.35rem);
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+.patient-review-quote figcaption { margin-bottom: 14px; font-weight: 700; }
+.patient-review-quote a { color: #003e51; text-underline-offset: 4px; }
+.patient-review-quote a:focus-visible { outline: 3px solid #d4a039; outline-offset: 4px; }
+
+#before-after-cases { scroll-margin-top: 16px; }
+
+@media (max-width: 780px) {
+  .patient-review-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 360px) {
+  .wd-hero-actions { grid-template-columns: 1fr; }
+  .wd-hero-actions a { width: 100%; }
+}

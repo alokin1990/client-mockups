@@ -162,7 +162,7 @@ h1{font-weight:800}h2,h3{font-weight:600}
 /* Keep semantic body and interface text inside the locked Inter roles. */
 .primary-nav>a,.primary-nav>details>summary{font-weight:700}
 .hero-lead{font-weight:700}
-.start-path span,.goal-explorer span,.route-card>span,.process-list span,.case-rail figcaption span,.resource-date,.footer-title{font-weight:700, text-color:var(--gold-light);}
+.start-path span,.goal-explorer span,.route-card>span,.process-list span,.case-rail figcaption span,.resource-date,.footer-title{font-weight:700}
 .start-path strong,.route-card strong,.factor-list span,.faq-list summary,.arrow-link{font-family:var(--sans);font-weight:700}
 .before-after-grid figcaption span{font-weight:400}
 .factor-list p,.factor-list span{font-family:var(--sans)}
