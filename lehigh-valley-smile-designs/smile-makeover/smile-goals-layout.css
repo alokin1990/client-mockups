@@ -1,0 +1,7 @@
+#smile-goals .goals-intro{margin-bottom:32px}
+#smile-goals .goals-intro h2{margin-bottom:0}
+#smile-goals .goals-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:88px;align-items:start}
+#smile-goals .goals-columns>*{min-width:0}
+#smile-goals .goals-image{margin:0;max-width:none}
+@media(max-width:1100px){#smile-goals .goals-columns{gap:48px}}
+@media(max-width:780px){#smile-goals .goals-intro{margin-bottom:24px}#smile-goals .goals-columns{grid-template-columns:minmax(0,1fr);gap:24px}}
