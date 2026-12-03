@@ -5862,4 +5862,25 @@ background-color: #484848;
     for(var i=0;i<v.length;i++){ (function(el){ try{ el.muted=true; el.setAttribute('playsinline',''); var p=el.play(); if(p&&p.catch)p.catch(function(){}); }catch(e){} })(v[i]); } }
   if(document.readyState!=='loading')play(); else document.addEventListener('DOMContentLoaded',play);
   window.addEventListener('load',play); // retry once the source has finished loading
-})();</script><script id="lvsd-slider-dot-control">(function(){function upgrade(){document.querySelectorAll(".unslider-nav li[data-slide]").forEach(function(el){var n=Number(el.getAttribute("data-slide"))+1;if(el.textContent.trim()!=="●")el.textContent="●";if(el.getAttribute("role")!=="button")el.setAttribute("role","button");if(el.getAttribute("tabindex")!=="0")el.setAttribute("tabindex","0");if(el.getAttribute("aria-label")!=="Show slide "+n)el.setAttribute("aria-label","Show slide "+n);var active=String(el.classList.contains("unslider-active"));if(el.getAttribute("aria-pressed")!==active)el.setAttribute("aria-pressed",active)})}document.addEventListener("keydown",function(e){if(e.target.matches&&e.target.matches(".unslider-nav li[data-slide]")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.target.click()}});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",upgrade);else upgrade();document.querySelectorAll(".unslider").forEach(function(root){new MutationObserver(upgrade).observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]})})})();</script><script id="review-mockup-form-guard">document.addEventListener("submit",function(event){event.preventDefault();event.stopImmediatePropagation();window.alert("This is a review mockup. Please use the live practice website to contact the office.");},true);</script></body></html>
+})();</script><script id="lvsd-slider-dot-control">(function(){function upgrade(){document.querySelectorAll(".unslider-nav li[data-slide]").forEach(function(el){var n=Number(el.getAttribute("data-slide"))+1;if(el.textContent.trim()!=="●")el.textContent="●";if(el.getAttribute("role")!=="button")el.setAttribute("role","button");if(el.getAttribute("tabindex")!=="0")el.setAttribute("tabindex","0");if(el.getAttribute("aria-label")!=="Show slide "+n)el.setAttribute("aria-label","Show slide "+n);var active=String(el.classList.contains("unslider-active"));if(el.getAttribute("aria-pressed")!==active)el.setAttribute("aria-pressed",active)})}document.addEventListener("keydown",function(e){if(e.target.matches&&e.target.matches(".unslider-nav li[data-slide]")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.target.click()}});if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",upgrade);else upgrade();document.querySelectorAll(".unslider").forEach(function(root){new MutationObserver(upgrade).observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]})})})();</script><script id="review-mockup-carousel-runtime">(function(){
+  function init(){
+    document.querySelectorAll('.unslider').forEach(function(root){
+      var track=root.querySelector('.unslider-wrap');
+      if(!track)return;
+      var originals=[].slice.call(track.children).filter(function(slide){return !slide.classList.contains('unslider-clone')});
+      if(originals.length<2)return;
+      var dots=[].slice.call(root.querySelectorAll('.unslider-nav [data-slide]'));
+      var index=Math.max(0,originals.findIndex(function(slide){return slide.classList.contains('unslider-active')}));
+      function show(next){
+        index=(next+originals.length)%originals.length;
+        track.style.transition='left 350ms ease';
+        track.style.left=(-100*index)+'%';
+        originals.forEach(function(slide,n){slide.classList.toggle('unslider-active',n===index)});
+        dots.forEach(function(dot,n){var active=n===index;dot.classList.toggle('unslider-active',active);dot.setAttribute('aria-pressed',String(active))});
+      }
+      dots.forEach(function(dot){dot.addEventListener('click',function(event){event.preventDefault();show(Number(dot.getAttribute('data-slide'))||0)})});
+      root.querySelectorAll('.unslider-arrow').forEach(function(arrow){arrow.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();show(index+(arrow.classList.contains('next')?1:-1))})});
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();</script><script id="review-mockup-form-guard">document.addEventListener("submit",function(event){event.preventDefault();event.stopImmediatePropagation();window.alert("This is a review mockup. Please use the live practice website to contact the office.");},true);</script></body></html>
