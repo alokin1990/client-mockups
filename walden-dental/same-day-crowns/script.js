@@ -1,6 +1,10 @@
 (() => {
   const menuButton = document.querySelector('.menu-toggle');
   const menu = document.querySelector('#main-menu');
+  const closeMenu = () => {
+    menuButton?.setAttribute('aria-expanded', 'false');
+    menu?.classList.remove('is-open');
+  };
 
   if (menuButton && menu) {
     menuButton.addEventListener('click', () => {
@@ -11,8 +15,7 @@
 
     window.addEventListener('resize', () => {
       if (window.innerWidth > 860) {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menu.classList.remove('is-open');
+        closeMenu();
       }
     });
   }
@@ -38,9 +41,15 @@
     });
   });
 
-  document.addEventListener('click', () => closeDropdowns());
+  document.addEventListener('click', (event) => {
+    closeDropdowns();
+    if (!event.target.closest('.header-inner')) closeMenu();
+  });
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeDropdowns();
+    if (event.key === 'Escape') {
+      closeDropdowns();
+      closeMenu();
+    }
   });
 
   document.querySelectorAll('.video-frame').forEach((frame) => {
