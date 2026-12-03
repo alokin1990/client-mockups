@@ -162,3 +162,24 @@ h2,h3{font-weight:600}
   .final-cta:before{width:4px}
 }
 h1{letter-spacing:normal!important}
+
+/* v007 implant-specific review refinements */
+.option-card .option-icon {
+  display:block;
+  width:43px;
+  height:43px;
+  margin-bottom:22px;
+  fill:none;
+  stroke:#003e51;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.option-featured .option-icon {stroke:#f0c96d}
+.patient-perspectives {background:#edf3f5}
+.perspectives-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,6vw,80px);align-items:center}
+.perspectives-grid h2 {max-width:16ch}
+.perspectives-grid p {max-width:56ch}
+.perspectives-grid .button-row {margin-top:20px}
+.perspectives-grid .arrow-link {color:#003e51}
+@media(max-width:780px){.perspectives-grid{grid-template-columns:1fr}}

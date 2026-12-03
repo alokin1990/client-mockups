@@ -10,6 +10,7 @@
 .wd-article-grid article:not(.resource-feature){padding:24px}
 .wd-article-grid article:not(.resource-feature) h3{margin-bottom:18px}
 .wd-article-grid article{height:100%}
+.case-section[data-component="documented-cecilia-case"] .case-rail{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,560px);justify-content:center;overflow:visible;scroll-snap-type:none}
 @media(max-width:900px){.wd-hero-main{padding-block:32px}.wd-hero-media img{max-height:260px}}
 @media(max-width:780px){.wd-article-grid{grid-template-columns:1fr}.wd-article-grid .resource-feature{grid-row:auto}}
 @media(max-width:640px){.wd-service-hero{--wd-header-height:71px}.wd-hero-main{padding-block:30px}.wd-hero-media img{max-height:170px}}
