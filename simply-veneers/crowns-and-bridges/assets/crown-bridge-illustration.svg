@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="860" viewBox="0 0 760 860">
+  <title>Illustration comparing a dental crown and a dental bridge</title>
+  <desc>A crown covers one existing tooth. A three-unit bridge has two supporting teeth and a replacement tooth between them.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f8f6f2"/><stop offset="1" stop-color="#e9e1d8"/></linearGradient>
+    <linearGradient id="porcelain" x2="1" y2="1"><stop stop-color="#fffefb"/><stop offset=".55" stop-color="#ece7df"/><stop offset="1" stop-color="#d6ccc0"/></linearGradient>
+    <linearGradient id="root" x2="1" y2="1"><stop stop-color="#e7d4bd"/><stop offset="1" stop-color="#c8ad90"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#534638" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="760" height="860" fill="url(#paper)"/>
+  <rect x="34" y="34" width="692" height="369" rx="12" fill="#fffdfa" stroke="#d8cec4"/>
+  <rect x="34" y="425" width="692" height="401" rx="12" fill="#fffdfa" stroke="#d8cec4"/>
+  <text x="68" y="95" fill="#6d5543" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="2">DENTAL CROWN</text>
+  <text x="68" y="130" fill="#4f4b47" font-family="Arial,sans-serif" font-size="22">A cap over one existing tooth</text>
+  <path d="M69 322 Q190 288 310 322 T691 322" fill="none" stroke="#d6bba0" stroke-width="13" stroke-linecap="round" opacity=".65"/>
+  <g filter="url(#shadow)">
+    <path d="M331 298 Q328 331 344 364 Q353 384 367 375 L380 333 L392 375 Q406 384 415 364 Q431 331 428 298Z" fill="url(#root)" stroke="#af9274" stroke-width="3"/>
+    <path d="M290 224 Q290 170 331 158 Q355 150 380 162 Q405 150 429 158 Q470 170 470 224 Q470 268 448 301 Q432 315 409 306 Q380 292 351 306 Q328 315 312 301 Q290 268 290 224Z" fill="url(#porcelain)" stroke="#a99783" stroke-width="4"/>
+    <path d="M314 210 Q321 184 343 181 M427 182 Q451 190 447 225" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".82"/>
+    <path d="M313 288 Q380 306 447 288" fill="none" stroke="#b8a997" stroke-width="3"/>
+  </g>
+  <text x="68" y="484" fill="#6d5543" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="2">DENTAL BRIDGE</text>
+  <text x="68" y="519" fill="#4f4b47" font-family="Arial,sans-serif" font-size="21">A replacement tooth held by neighboring teeth</text>
+  <path d="M69 725 Q190 695 310 725 T691 725" fill="none" stroke="#d6bba0" stroke-width="13" stroke-linecap="round" opacity=".65"/>
+  <g fill="url(#root)" stroke="#af9274" stroke-width="3">
+    <path d="M164 706 Q163 738 176 782 Q185 799 197 790 L210 742 L222 790 Q235 799 243 782 Q257 738 256 706Z"/>
+    <path d="M504 706 Q503 738 516 782 Q525 799 537 790 L550 742 L562 790 Q575 799 583 782 Q597 738 596 706Z"/>
+  </g>
+  <g filter="url(#shadow)" fill="url(#porcelain)" stroke="#a99783" stroke-width="4">
+    <path d="M125 611 Q126 567 159 558 Q184 550 211 561 Q237 550 262 558 Q295 567 296 611 Q296 672 273 712 Q252 724 210 702 Q169 724 148 712 Q125 672 125 611Z"/>
+    <path d="M295 611 Q296 567 329 558 Q354 550 381 561 Q407 550 432 558 Q465 567 466 611 Q466 672 443 712 Q422 724 380 702 Q339 724 318 712 Q295 672 295 611Z"/>
+    <path d="M465 611 Q466 567 499 558 Q524 550 551 561 Q577 550 602 558 Q635 567 636 611 Q636 672 613 712 Q592 724 550 702 Q509 724 488 712 Q465 672 465 611Z"/>
+  </g>
+  <path d="M296 603 H295 M466 603 H465" stroke="#8f7e6c" stroke-width="8"/>
+  <path d="M331 586 Q350 574 363 585 M501 586 Q520 574 533 585 M161 586 Q180 574 193 585" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+  <path d="M375 741 v37" stroke="#a89076" stroke-width="2" stroke-dasharray="4 5"/>
+  <text x="380" y="805" text-anchor="middle" fill="#6d5543" font-family="Arial,sans-serif" font-size="20">replacement tooth</text>
+</svg>
