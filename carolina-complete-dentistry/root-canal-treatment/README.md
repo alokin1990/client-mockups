@@ -1,7 +1,7 @@
-# Carolina Complete Dentistry root canal mockup
+# Carolina Complete Dentistry — Root Canal Treatment
 
-Source: v008-review, 2026-10-29.
+Static public review mockup based on v012-review. Production/CMS deployment is separate.
 
-Independent review and all ten final QA checks passed. This is a hosted review mockup, not a production/CMS deployment.
+Source bundle verified against the completed local review. No patient form submissions or external tracking are added.
 
-Entry HTML SHA256: `201e5488e30f3ec7448fc32f89cb82f5ba78117f90a5dd0ef9a2ee812800ec1a`.
+HTML SHA256: `e5c5830f9e0655bdce3c01f3961bab58947bf4bdcbe6ff0091e211d6681db0b8`.
