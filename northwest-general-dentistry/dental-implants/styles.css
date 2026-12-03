@@ -126,6 +126,8 @@ p{max-width:68ch}
 .final-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem)}
 .final-grid>div{min-width:0}
 .final-grid .action-row{margin:1rem 0}
+.final-grid .contact-map{grid-column:1/-1;border:4px solid rgba(255,255,255,.75);box-shadow:0 18px 40px rgba(9,15,55,.24)}
+.contact-map iframe{display:block;width:100%;height:clamp(280px,36vw,420px);border:0}
 .light-link{color:var(--white)}
 .site-footer{background:#15194f;color:#e7ebfa;padding:3.7rem 0 1.2rem}
 .site-footer a{color:var(--white)}
