@@ -5,6 +5,7 @@
 #location-service-map .office-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;max-width:1120px}
 #location-service-map .office-intro{grid-column:1/-1;text-align:center;margin:0 0 8px}
 #location-service-map .office-intro h2{font:400 clamp(32px,3.4vw,44px)/1.2 Amandine,serif;margin:0;color:#7f2c57}
+#location-service-map .office-intro-copy{max-width:65ch;margin:16px auto 0;font:400 16px/1.6 "Open Sans",sans-serif;color:#484048}
 #location-service-map .office-card{display:flex;flex-direction:column;align-self:stretch;gap:28px;min-width:0;max-width:none;width:100%;padding:32px;background:#fff;border:1px solid rgba(127,44,87,.1);border-radius:24px;box-sizing:border-box}
 #location-service-map .office-address{font-style:normal;margin:0}
 #location-service-map .office-address-link{display:block;text-decoration:none;margin:0;color:#7f2c57}
