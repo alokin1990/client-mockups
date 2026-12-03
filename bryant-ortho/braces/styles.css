@@ -1,11 +1,3 @@
-@font-face {
-  font-family: "AmericanaStd";
-  src: url("https://bryantortho.net/wp-content/uploads/fonts/AmericanaStd-Bold.woff2")
-    format("woff2");
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-}
 :root {
   --ink: #1c2629;
   --deep: #161f22;
@@ -15,7 +7,7 @@
   --muted: #56666b;
   --white: #fff;
   --font: Montserrat, Arial, sans-serif;
-  --font-display: "AmericanaStd", Georgia, serif;
+  --font-display: Montserrat, Arial, sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -1485,4 +1477,164 @@ details p {
   .office-actions .text-link {
     font-size: 12px;
   }
+}
+
+/* Local review candidate: payment sources and an attributable patient review. */
+.cost-panel p a {
+  font-size: inherit;
+  font-weight: 700;
+  border-bottom-width: 1px;
+  padding-bottom: 1px;
+}
+.review-section {
+  background: #eef5f7;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(36px, 7vw, 100px);
+  align-items: center;
+}
+.review-intro p:last-child {
+  max-width: 350px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.review-card {
+  margin: 0;
+  padding: clamp(30px, 4vw, 54px);
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 15px 40px #1b4a5a0c;
+}
+.review-stars {
+  display: flex;
+  gap: 5px;
+  color: var(--blue);
+  margin-bottom: 18px;
+}
+.review-stars .icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  stroke: currentColor;
+}
+.review-card blockquote {
+  margin: 0 0 22px;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+}
+.review-card figcaption {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+.review-card > a {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.faq-section {
+  background: #fff;
+}
+@media (max-width: 800px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+@media (max-width: 560px) {
+  .review-card {
+    padding: 26px 22px;
+  }
+}
+
+/* Public review package: first-party person photos and licensed display font
+   are held for renewed reuse, so use original illustrations and OFL Montserrat. */
+.hero-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #387288;
+}
+.hero-art:before {
+  background: radial-gradient(circle at 80% 15%, #ffffff24, transparent 48%),
+    linear-gradient(145deg, transparent 40%, #153e4b70);
+}
+.safe-braces-art {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  color: white;
+}
+.safe-braces-art svg {
+  width: min(62%, 270px);
+  height: 150px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.1;
+}
+.safe-braces-art strong {
+  font-family: var(--font-display);
+  font-size: clamp(46px, 5vw, 76px);
+  letter-spacing: -.06em;
+}
+.safe-detail-art {
+  display: grid;
+  place-items: center;
+  min-height: 380px;
+  background: linear-gradient(140deg, #387288, #204d5c);
+  color: #fff;
+}
+.safe-detail-art svg {
+  width: 58%;
+  height: 150px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.2;
+}
+.safe-doctor-art {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  height: 100%;
+  background: #dcebf0;
+  color: #387288;
+}
+.safe-doctor-art span {
+  font-family: var(--font-display);
+  font-size: clamp(86px, 11vw, 150px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.09em;
+}
+.safe-doctor-art small {
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  letter-spacing: .12em;
+}
+.safe-review-card p {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+@media (max-width: 800px) {
+  .safe-detail-art { min-height: 300px; }
+}
+@media (max-width: 560px) {
+  .safe-detail-art { min-height: 225px; }
 }
