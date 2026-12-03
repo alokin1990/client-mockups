@@ -7,6 +7,17 @@
 .afd-form-preview__button:hover { background: #d4b879; }
 .afd-form-preview__button:focus-visible { outline: 3px solid #24394a; outline-offset: 3px; }
 
+#section-49-103 { height: auto !important; }
+#section-49-103 .ct-section-inner-wrap { height: auto !important; }
+#section-49-103 #code_block-48-103 { height: 300px !important; }
+#section-49-103 #code_block-48-103 iframe { display: block; width: 100%; height: 100%; }
+#section-49-103 .afd-map-intro { width: min(1180px, calc(100% - 48px)); margin: 0 auto 28px; color: #24394a; font-family: Montserrat, Arial, sans-serif; }
+#section-49-103 .afd-map-intro h2 { margin: 0 0 12px; font-family: 'Playfair Display', Georgia, serif; font-size: clamp(32px, 3vw, 46px); line-height: 1.16; }
+#section-49-103 .afd-map-intro p { max-width: 680px; margin: 0 0 18px; font-size: 16px; line-height: 1.7; }
+#section-49-103 .afd-map-intro a { display: inline-block; color: #9b7234; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+#section-49-103 .afd-map-intro a:focus-visible { outline: 3px solid #d1ab64; outline-offset: 4px; }
+@media (max-width: 640px) { #section-49-103 .afd-map-intro { width: calc(100% - 36px); margin-bottom: 20px; } #section-49-103 #code_block-48-103 { height: 220px !important; } }
+
 .afd-addition { font-family: Montserrat, Arial, sans-serif; }
 .afd-wrap { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
 .afd-kicker { margin: 0 0 12px; color: #b48d46; font-size: 13px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
@@ -53,7 +64,7 @@
 .afd-finance-section .afd-finance-icon { display: block; width: 40px; height: 40px; margin-bottom: 16px; fill: none; stroke: #a47b39; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .afd-finance-section .afd-finance-card h3 { margin: 0 0 12px; color: #263b4d; font-family: 'Playfair Display', Georgia, serif; font-size: 24px; line-height: 1.2; }
 .afd-finance-section .afd-finance-card p { margin: 0; color: #465665; font-family: Montserrat, Arial, sans-serif; font-size: 15px; line-height: 1.75; }
-.afd-finance-section .afd-insurance-logos { width: 100%; margin: 26px 0 20px; padding: clamp(22px, 3vw, 34px); background: #f8f6f1; color: #263b4d; }
+.afd-finance-section .afd-insurance-logos { box-sizing: border-box; width: 100%; margin: 26px 0 20px; padding: clamp(22px, 3vw, 34px); background: #f8f6f1; color: #263b4d; }
 .afd-finance-section .afd-insurance-logos h3 { margin: 0 0 8px; color: #263b4d; font-family: 'Playfair Display', Georgia, serif; font-size: 27px; line-height: 1.2; }
 .afd-finance-section .afd-insurance-logos > p { margin: 0 0 24px; color: #465665; font-family: Montserrat, Arial, sans-serif; font-size: 14px; line-height: 1.65; }
 .afd-finance-section .afd-logo-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; width: 100%; }
