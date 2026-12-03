@@ -18,7 +18,7 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=public-safe-1" />
+    <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -128,15 +128,12 @@
             </div>
           </div>
           <div class="hero-image">
-            <div class="safe-aligner-art" role="img" aria-label="Illustration of a clear orthodontic aligner">
-              <svg viewBox="0 0 300 200" aria-hidden="true" focusable="false">
-                <path d="M35 52c30-31 70-47 115-47s85 16 115 47l-22 86c-32 34-62 52-93 52s-61-18-93-52L35 52Z" />
-                <path d="M59 73c27-25 57-37 91-37s64 12 91 37l-18 55c-25 22-49 33-73 33s-48-11-73-33L59 73Z" />
-                <path d="M93 54l-5 84m35-98-3 116m30-120v125m30-121 3 116m28-102 5 84" />
-              </svg>
-              <strong>Clear aligners</strong>
-            </div>
-            <span>ALIGNER CARE · WINDSOR MILL</span>
+            <img
+              src="assets/bryant-ortho-b-align.webp"
+              alt="Person holding a clear orthodontic aligner"
+              width="1980"
+              height="1080"
+            /><span>ALIGNER CARE · WINDSOR MILL</span>
           </div>
         </div>
       </section>
@@ -349,9 +346,12 @@
       <section class="section doctor-section" id="doctor">
         <div class="shell doctor-grid">
           <figure class="doctor-photo">
-            <div class="safe-doctor-art" role="img" aria-label="Michael Bryant Orthodontics monogram">
-              <span>MB</span><small>MICHAEL BRYANT<br />ORTHODONTICS</small>
-            </div>
+            <img
+              src="assets/dr-bryant-and-patient.webp"
+              alt="Dr. Michael Bryant at his orthodontic practice"
+              width="1024"
+              height="768"
+            />
           </figure>
           <div>
             <p class="kicker">YOUR ORTHODONTIST</p>
@@ -468,21 +468,41 @@
         <div class="shell review-grid">
           <div>
             <p class="kicker">PATIENT EXPERIENCE</p>
-            <h2 id="review-heading">Read patient experiences</h2>
+            <h2 id="review-heading">A patient on choosing aligners</h2>
             <p>
-              See what patients have shared about visits to our Windsor Mill office.
+              Hear how one patient chose aligners after talking through options
+              with Dr. Bryant.
             </p>
           </div>
-          <div class="review-card safe-review-card">
-            <p>Read a first-hand account of aligner care on Google.</p>
+          <figure class="review-card">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-star"></use></svg
+              ><svg class="icon" aria-hidden="true">
+                <use href="#icon-star"></use></svg
+              ><svg class="icon" aria-hidden="true">
+                <use href="#icon-star"></use></svg
+              ><svg class="icon" aria-hidden="true">
+                <use href="#icon-star"></use></svg
+              ><svg class="icon" aria-hidden="true">
+                <use href="#icon-star"></use>
+              </svg>
+            </div>
+            <blockquote>
+              “...after discussing my options with Dr. Bryant I moved forward
+              with aligners.”
+            </blockquote>
+            <figcaption>
+              S H · Google review · August 9, 2025 · excerpt
+            </figcaption>
             <a
               href="https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCNGVrTm9aVXg1TldSbGRtRlVjVFpSVlRRNVkxRRAB!2m1!1s0x0:0x394cb3f85c458d7a!3m1!1s2@1:CAIQACodChtycF9oOlB4ekNoZUx5NWRldmFUcTZRVTQ5Y1E%7C%7C?hl=en"
               target="_blank"
               rel="noopener noreferrer"
-              >Read the review on Google
+              >Read the full review on Google
               <span aria-hidden="true">↗</span></a
             >
-          </div>
+          </figure>
         </div>
       </section>
 
