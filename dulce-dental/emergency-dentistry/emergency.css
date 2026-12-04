@@ -10,3 +10,5 @@
 @media(max-width:900px){.emergency-hero-grid,.visit-office{grid-template-columns:1fr}.urgent-panel{max-width:670px}.emergency-grid,.step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.review-callout{align-items:flex-start;flex-direction:column}}
 @media(max-width:600px){.emergency-grid,.step-grid{grid-template-columns:1fr}.emergency-grid article,.step-grid article,.urgent-panel{padding:24px}.review-callout{gap:25px}.visit-office{gap:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.review-callout .review-stars{display:block;margin-bottom:10px;color:#ffd36a;font-size:1.35rem;letter-spacing:.08em;line-height:1}
