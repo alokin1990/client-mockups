@@ -14,3 +14,6 @@
 .smile-review-card>a{display:inline-block;margin-top:22px;color:var(--plum);font-weight:700;text-decoration:underline;text-underline-offset:5px}
 .smile-review-card>a:hover,.smile-review-card>a:focus-visible{color:var(--teal)}
 @media(max-width:650px){.start-path .smile-visit-path{gap:8px}.start-path .smile-visit-path li{display:block;font-size:10px;line-height:1.4}.start-path .smile-visit-path svg{display:block;width:25px;height:25px;margin-bottom:7px}.smile-review-layout{grid-template-columns:1fr;gap:24px}.smile-review-card{padding:24px}.smile-review-card blockquote p{font-size:25px}}
+
+.smile-review-card .individual-review-rating{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:-12px 0 18px;color:var(--plum);font-size:14px;font-weight:700}
+.smile-review-card .individual-review-stars{color:var(--teal);font-size:23px;letter-spacing:.1em;line-height:1}
