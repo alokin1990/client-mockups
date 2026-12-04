@@ -134,3 +134,7 @@ main>section{scroll-margin-top:24px}
 /* Meaningful treatment stages; native SVGs replace decorative number circles. */
 .process-list>li summary .process-stage-icon{display:block;width:48px;height:48px;color:var(--teal);flex-shrink:0}
 @media(max-width:600px){.process-list>li summary .process-stage-icon{width:40px;height:40px}}
+
+/* Individual review score from the matching preserved review record. */
+.feedback-quote .review-rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14px;line-height:1.5;color:var(--navy)}
+.feedback-quote .review-stars{display:block;flex:0 0 auto;width:110px;height:22px;color:#8a621c}
