@@ -1,15 +1,13 @@
 # MJB Law Group homepage review mockup
 
-Source: local v012-review, prepared 2026-11-20 for the user's requested GitHub upload.
+Source: v015-review, updated 4 December 2026 following the user’s requested Git push.
 
 - Orange County employee-side employment and wrongful-termination focus, based in Tustin.
-- Nine expandable employment-topic explanations and original lawyer headshots.
-- Obsolete topic-button lists removed.
-- Original 1920x1080, 1800-frame hero animation preserved exactly (76 MB). Its size exceeds the local project's default asset budget.
-- Captured GTM, WhatConverts, Gravity Forms conversion tracking and WordPress prefetch rules removed from this public review export; search indexing disabled.
-- Accessibility and existing navigation runtimes retained.
-- This repository copy is a static review mockup; the client's production website was not changed.
+- Centered employment-guide introduction. Related pay/fraud questions now form an initially closed outer dropdown; all nine original topic disclosures and their text remain.
+- Four exact attributed Google review excerpts in the existing desktop/tablet/phone 3/2/1 slider, with original source links; no current aggregate rating claimed.
+- Original firm branding, actual lawyer portraits, media, contact routes and original 76 MB hero preserved. Empty captured footer frame removed and long attorney/overview copy left-aligned.
+- Captured GTM/WhatConverts/conversion tracking and WordPress prefetch rules removed; noindex,nofollow retained for this public review export.
+- Targeted desktop/tablet/phone interaction and alignment checks pass. This is a static review mockup: full release QA still has the original hero budget hold and a hidden nested-summary font-measurement limitation. These are not production-readiness claims.
+- The client’s production website was not changed.
 
 Preview: https://alokin1990.github.io/client-mockups/mjb-law-group/homepage/
-
-Revision v012 presents the four exact employment-related Google review excerpts in a slider: three cards initially on desktop, two on tablet and one on phone. Previous/next buttons, keyboard navigation, native touch scrolling and reduced-motion behavior are included; there is no autoplay. Each includes its original individual rating, review date and direct source link. The imported reviews were last pulled on August 22, 2026; no current aggregate rating is claimed.

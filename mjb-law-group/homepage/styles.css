@@ -8798,7 +8798,8 @@ body:not(.ng-scope) .oxel_logo_slider__image_carrier--delay {
 #employment-rights-guide h3 { font-size: clamp(1.25rem, 1.65vw, 1.55rem); line-height: 1.35; margin: 0 0 16px; }
 #employment-rights-guide h4 { font-size: 1.12rem; line-height: 1.4; margin: 24px 0 10px; }
 #employment-rights-guide p { color: #454545; font: 400 1.08rem/1.65 "Source Sans 3", Arial, sans-serif; margin: 0 0 16px; text-align: left; }
-#employment-rights-guide .mjb-guide-header > p:last-child { text-align: center; margin-bottom: 0; }
+#employment-rights-guide .mjb-guide-header > p { text-align: center; }
+#employment-rights-guide .mjb-guide-header > p:last-child { margin-bottom: 0; }
 #employment-rights-guide .mjb-guide-definitions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin: 0 0 56px; }
 #employment-rights-guide .mjb-guide-definition { border-top: 2px solid #a6854a; padding: 24px 0 0; }
 #employment-rights-guide .mjb-guide-definition p { margin-bottom: 0; }
@@ -8820,13 +8821,15 @@ body:not(.ng-scope) .oxel_logo_slider__image_carrier--delay {
 #employment-rights-guide .mjb-case-sentence { display: block; color: #505050; font: 400 1.04rem/1.55 "Source Sans 3", Arial, sans-serif; }
 #employment-rights-guide .mjb-case-symbol { display: block; color: #71552b; font: 400 1.55rem/1 "Source Sans 3", Arial, sans-serif; text-align: center; padding-top: 2px; }
 #employment-rights-guide .mjb-case-symbol::before { content: "+"; }
-#employment-rights-guide details[open] .mjb-case-symbol::before { content: "−"; }
+#employment-rights-guide details[open] > summary > .mjb-case-symbol::before { content: "−"; }
 #employment-rights-guide details[open] { background: #fbfaf7; }
 #employment-rights-guide .mjb-case-content { padding: 0 38px 26px 4px; }
 #employment-rights-guide .mjb-case-content p { font-size: 1.04rem; }
 #employment-rights-guide .mjb-case-content > a { display: inline-flex; align-items: center; min-height: 44px; font: 600 1rem/1.45 "Source Sans 3", Arial, sans-serif; }
 #employment-rights-guide .mjb-guide-related { margin-top: 36px; }
-#employment-rights-guide .mjb-guide-related > p { font-size: 1rem; }
+#employment-rights-guide .mjb-guide-related { border-top: 1px solid #d8c5a3; border-bottom: 1px solid #d8c5a3; }
+#employment-rights-guide .mjb-guide-related > summary > h3 { margin: 0; min-width: 0; }
+#employment-rights-guide .mjb-guide-related-content > p { font-size: 1rem; }
 #employment-rights-guide .mjb-guide-contact { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 48px; border-top: 1px solid #d8c5a3; padding-top: 30px; }
 #employment-rights-guide .mjb-guide-contact p { max-width: 750px; margin: 0; }
 #employment-rights-guide a.mjb-guide-button { flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 13px 22px; background: #71552b; color: #fff; text-decoration: none; font: 600 1.02rem/1.4 "Source Sans 3", Arial, sans-serif; }
@@ -8915,3 +8918,8 @@ body:not(.ng-scope) .oxel_logo_slider__image_carrier--delay {
 @media (max-width: 650px) {
   #employment-client-reviews .mjb-reviews-grid { grid-auto-columns: 100%; gap: 20px; }
 }
+
+/* v013: preserve all copy while avoiding justified gaps in long paragraphs. */
+#attorneys #text_block-249-1642,
+#attorneys #text_block-259-1642,
+#firm-overview #text_block-211-1642 { text-align: left; }
