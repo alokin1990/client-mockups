@@ -147,3 +147,7 @@ main>section{scroll-margin-top:24px}
 .restoration-figure img{display:block;width:100%;height:auto;object-fit:contain}
 .restoration-figure figcaption{padding:16px 20px;font-size:.9375rem;line-height:1.6;color:var(--text)}
 @media(max-width:600px){.restoration-figure{margin:24px auto;border-radius:18px}.restoration-figure figcaption{padding:14px 16px}}
+
+/* Individual review score from the matching preserved review record. */
+.feedback-quote .review-rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14px;line-height:1.5;color:var(--navy)}
+.feedback-quote .review-stars{display:block;flex:0 0 auto;width:110px;height:22px;color:#8a621c}
