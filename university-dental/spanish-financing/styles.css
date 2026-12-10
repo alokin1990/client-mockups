@@ -36,3 +36,10 @@
 @media(max-width:640px){.visit-plan-layout{grid-template-columns:minmax(0,1fr);gap:28px}.visit-team-photo{margin-top:24px}.visit-plan-layout .community-grid article{padding:24px}}
 
 .estimate-visual{list-style:none;padding:0;margin:26px 0}.estimate-visual li{display:flex;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding:16px 0}.estimate-visual .section-icon{width:26px;height:26px;flex-basis:26px}
+
+/* Text-led financing hero: no decorative image. */
+.hero-financing{background:linear-gradient(120deg,#f7f9f8 0%,#e8f1f0 100%);border-bottom:1px solid var(--line)}
+.hero-financing .hero-shell{min-height:470px;display:flex;align-items:center}
+.hero-financing .hero-content{width:min(100%,800px);padding:46px 0 54px}
+.hero-financing .hero-lead{max-width:62ch}
+@media(max-width:640px){.hero-financing .hero-shell{min-height:0}.hero-financing .hero-content{padding:28px 0 38px}}
