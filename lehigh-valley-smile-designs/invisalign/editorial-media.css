@@ -1,7 +1,7 @@
 .editorial-photo { margin: 28px 0 0; min-width: 0; }
 .editorial-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .editorial-photo figcaption { margin-top: 10px; color: #575157; font: 400 12px/1.5 "Open Sans", sans-serif; }
-.aligner-photo { max-width: 650px; }
+.office-photo { max-width: 650px; }
 .planning-photo { max-width: 620px; margin-top: 22px; }
 .planning-photo img { aspect-ratio: 16 / 10; }
 @media (max-width: 700px) {
