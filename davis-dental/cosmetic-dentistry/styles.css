@@ -96,3 +96,16 @@
 .patient-review__stars{color:#8a5b00;font:24px/1 Arial,sans-serif;letter-spacing:1px}
 .patient-review__score{color:var(--charcoal)}
 @media(max-width:680px){.patient-review__rating{font-size:16px}.patient-review__stars{font-size:22px}}
+
+/* Cosmetic Dentistry hero: a service-specific smile image beside the brand copy. */
+.hero{display:grid;grid-template-columns:minmax(0,58%) minmax(0,42%);height:auto;min-height:min(700px,calc(100svh - 102px));background:var(--charcoal)}
+.hero__image{display:block;position:relative;inset:auto;grid-column:2;grid-row:1;align-self:center;min-width:0;min-height:0;overflow:hidden}
+.hero__image img{width:100%;height:auto;object-fit:cover;object-position:23% center;filter:none}
+.hero__inner{grid-column:1;grid-row:1;width:auto;max-width:none;margin:0;padding:52px 42px 52px max(24px,calc((100vw - 1180px)/2))}
+.hero__copy{max-width:680px}
+.hero h1{font-size:clamp(42px,4.4vw,64px)}
+.hero__lead{font-size:clamp(20px,1.8vw,23px)}
+.hero__brand{width:min(330px,70%);margin:20px 0 22px}
+.hero__review-badge{right:18px;bottom:18px}
+@media(max-width:980px){.hero{min-height:min(660px,calc(100svh - 82px))}.hero__inner{padding:42px 30px}.hero h1{font-size:clamp(38px,4.6vw,54px)}.hero__brand{width:min(290px,72%)}}
+@media(max-width:680px){.hero{display:grid;grid-template-columns:1fr;grid-template-rows:250px auto;height:auto;min-height:0}.hero__image{grid-column:1;grid-row:1;align-self:stretch;min-height:0}.hero__image img{height:100%;object-position:35% center}.hero__inner{grid-column:1;grid-row:2;padding:36px 18px 48px}.hero h1{font-size:clamp(36px,9vw,46px)}.hero__brand{width:min(250px,78%);margin:18px 0 20px}.hero__review-badge{top:112px;right:14px;bottom:auto;width:126px}}
