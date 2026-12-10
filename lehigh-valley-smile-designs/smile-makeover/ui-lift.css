@@ -8,7 +8,7 @@
 .brand img{width:132px;height:auto}
 .site-header nav>a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
 .site-header .menu-toggle{min-width:96px;justify-content:center}
-#hero .hero-actions{display:grid!important;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px;align-items:center}
+#hero .hero-actions{display:grid!important;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px;align-items:center;margin-top:20px}
 #hero .hero-actions>*{min-width:0}
 #hero .hero-actions .phone{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px;font-size:16px}
 #hero .hero-actions .hero-hours{grid-column:1/-1;width:100%;max-width:410px;margin:0}
