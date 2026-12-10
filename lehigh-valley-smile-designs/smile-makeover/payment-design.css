@@ -1,0 +1,21 @@
+/* Cost and payment section: service-specific image and clear option cards. */
+#cost-payment { background:#f7f7f7; }
+#cost-payment .payment-layout { display:grid; gap:28px; }
+#cost-payment .payment-intro { display:grid; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); gap:clamp(32px,5vw,72px); align-items:center; padding-bottom:0; }
+#cost-payment .payment-visual,#cost-payment .payment-intro-copy { min-width:0; }
+#cost-payment .payment-eyebrow { color:var(--teal); font:700 12px/1.4 'Open Sans',sans-serif; letter-spacing:.16em; text-transform:uppercase; margin-bottom:16px; }
+#cost-payment .payment-visual h2 { margin-bottom:26px; }
+#cost-payment .payment-photo img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; background:#e9e1e0; }
+#cost-payment .payment-photo figcaption { padding-top:10px; color:#60535a; font-size:12px; line-height:1.45; }
+#cost-payment .payment-intro-copy { background:#fff; border:1px solid var(--rule); border-left:4px solid var(--teal); padding:clamp(24px,3vw,36px); }
+#cost-payment .payment-intro-copy .lead { color:var(--plum); font-family:Amandine,serif; font-size:23px; line-height:1.35; }
+#cost-payment .payment-intro-copy p { font-size:15px; line-height:1.7; }
+#cost-payment .payment-intro-copy li { font-size:15px; }
+#cost-payment .financial-rows { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+#cost-payment .financial-row { display:block; min-width:0; background:#fff; border:1px solid var(--rule); border-top:3px solid var(--plum); padding:24px; }
+#cost-payment .financial-row:first-child { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr); gap:32px; border-top-color:var(--teal); }
+#cost-payment .financial-row h3 { margin:0 0 14px; }
+#cost-payment .financial-row p { font-size:15px; line-height:1.65; }
+#cost-payment .financial-row .text-action { font-size:16px; }
+@media(max-width:900px) { #cost-payment .payment-intro { gap:28px; } #cost-payment .financial-rows { grid-template-columns:repeat(2,minmax(0,1fr)); } #cost-payment .financial-row:first-child { grid-column:1/-1; } }
+@media(max-width:650px) { #cost-payment .payment-intro,#cost-payment .financial-rows,#cost-payment .financial-row:first-child { grid-template-columns:1fr; } #cost-payment .payment-intro-copy { padding:22px; } #cost-payment .payment-intro-copy .lead { font-size:20px; } #cost-payment .financial-row { padding:22px; } #cost-payment .financial-row:first-child { gap:0; } }
