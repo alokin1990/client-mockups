@@ -25,3 +25,10 @@
 #contact .map{display:block;width:100%;min-height:420px;flex:1;border:0}
 #contact .map-link{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 16px;font-size:14px;font-weight:800;text-align:center}
 @media(max-width:640px){#contact .contact-grid{grid-template-columns:minmax(0,1fr);gap:28px}#contact .map{min-height:320px;height:320px;flex:none}#contact .office-card{padding:22px}}
+
+/* First-party implant illustration in the hero, matching the Spanish review page. */
+.hero-implant .hero-photo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin:0;padding:24px 20px 18px;background:#fff}
+.hero-implant .hero-photo::after{display:none}
+.hero-implant .hero-photo img{width:min(100%,500px);height:auto;max-height:calc(100% - 38px);object-fit:contain;object-position:center}
+.hero-implant .hero-photo figcaption{font-size:12px;line-height:1.35;color:var(--text);opacity:.75;text-align:center}
+@media(max-width:640px){.hero-implant{display:flex;flex-direction:column}.hero-implant .hero-shell{order:1}.hero-implant .hero-photo{position:relative;inset:auto;order:2;opacity:1;min-height:0;padding:10px 18px 24px}.hero-implant .hero-photo img{width:min(100%,420px);max-height:none}}
