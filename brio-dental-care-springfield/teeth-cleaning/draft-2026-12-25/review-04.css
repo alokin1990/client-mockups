@@ -1,0 +1,26 @@
+.hero h1 { max-width: 15ch; }
+
+.hero .cleaning-types-panel {
+  border-radius: 16px;
+  padding: clamp(18px, 3vw, 30px);
+}
+
+main .cleaning-types-panel h2 {
+  margin: 0 0 .55rem;
+  font-size: clamp(1.42rem, 2.45vw, 2rem);
+}
+
+.cleaning-types-panel .section-copy { margin: 0 0 .6rem; }
+.cleaning-types-panel details + details { border-top: 1px solid var(--brio-line); }
+
+.cleaning-types-panel summary {
+  min-height: 44px;
+  padding: .65rem 0;
+  cursor: pointer;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.cleaning-types-panel summary::marker { color: var(--brio-action); }
+.cleaning-types-panel summary:focus-visible { outline: 2px solid var(--brio-action); outline-offset: 2px; }
+.cleaning-types-panel details p { margin: 0 0 .7rem; }

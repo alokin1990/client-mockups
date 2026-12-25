@@ -1,0 +1,6 @@
+.brio-review-layout .brio-review-stars {
+  align-self: flex-start;
+  color: #855818;
+  font: 700 1.06rem/1 system-ui, sans-serif;
+  letter-spacing: .12em;
+}

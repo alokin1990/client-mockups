@@ -1,0 +1,178 @@
+/* Shared cost and call preparation presentation. */
+.brio-section .brio-care-costs {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  padding: clamp(1rem, 3.4vw, 2.25rem);
+  border: 1px solid var(--brio-line);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.brio-section .brio-care-costs h3 {
+  max-width: 22ch;
+  margin: 0;
+  font: 400 clamp(1.65rem, 2.7vw, 2.45rem)/1.1 Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+.brio-section .brio-care-costs__summary p {
+  max-width: 52ch;
+  margin: .9rem 0 0;
+  line-height: 1.55;
+}
+
+.brio-section .brio-care-costs__summary p strong { color: var(--brio-ink); }
+
+.brio-section .brio-care-costs__summary .brio-primary {
+  min-height: 48px;
+  margin-top: 1.2rem;
+  text-align: center;
+}
+
+.brio-section .brio-care-costs__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: .35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brio-section .brio-care-costs__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+  text-underline-offset: .19em;
+}
+
+.brio-section .brio-care-costs__checklist {
+  padding: clamp(1rem, 2.6vw, 1.75rem);
+  border-radius: 12px;
+  background: var(--brio-sage);
+}
+
+.brio-section .brio-care-costs__checklist h4 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
+.brio-section .brio-care-costs__checklist p { margin: .55rem 0 0; }
+.brio-section .brio-care-costs__checklist h4:not(:first-child) {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ccdcd1;
+}
+.brio-section .brio-care-costs__checklist ul { margin: .6rem 0 0; padding-inline-start: 1.2rem; }
+.brio-section .brio-care-costs__checklist li + li { margin-top: .35rem; }
+.brio-section .brio-care-costs__checklist li::marker { color: var(--brio-action); }
+
+.brio-section :is(.emergency-costs, .brio-estimate-cards) {
+  gap: .75rem;
+  margin: 1.15rem 0 0;
+}
+
+.brio-section :is(.emergency-costs, .brio-estimate-cards) > div {
+  padding: .95rem 1rem;
+  border: 1px solid var(--brio-line);
+  border-radius: 12px;
+  background: var(--brio-warm-neutral, #fbfaf6);
+}
+
+.brio-section :is(.emergency-costs, .brio-estimate-cards) dd { margin-top: .3rem; line-height: 1.45; }
+
+@media (max-width: 740px) {
+  .brio-section .brio-care-costs { grid-template-columns: minmax(0, 1fr); }
+}
+
+.brio-estimate-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.brio-estimate-cards dt { font-weight: 700; }
+.brio-estimate-cards dd { margin-inline-start: 0; }
+@media (max-width: 640px) {
+  .brio-estimate-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Scanning cues for the service estimate. */
+.brio-section--cost .brio-estimate-label {
+  margin: 0 0 .55rem;
+  color: var(--brio-action);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.brio-section .brio-estimate-term {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  line-height: 1.35;
+}
+
+.brio-estimate-icon {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 1.85rem;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: .4rem;
+  background: var(--brio-sage);
+  color: var(--brio-action);
+}
+
+.brio-estimate-icon::before,
+.brio-estimate-icon--next::after { content: ""; }
+
+.brio-estimate-icon--exam::before {
+  width: .62rem;
+  height: .78rem;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+  background:
+    linear-gradient(currentColor, currentColor) center 40% / .35rem 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center 68% / .35rem 1px no-repeat;
+}
+
+.brio-estimate-icon--treatment::before {
+  width: .86rem;
+  height: .86rem;
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+}
+
+.brio-estimate-icon--next::before {
+  width: .96rem;
+  height: .96rem;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+.brio-estimate-icon--next::after {
+  position: absolute;
+  width: .44rem;
+  height: .23rem;
+  margin-top: -.07rem;
+  border: solid currentColor;
+  border-width: 0 0 1.5px 1.5px;
+  transform: rotate(-45deg);
+}
+
+.brio-section .brio-care-costs__summary .brio-care-costs__question {
+  margin: 1.1rem 0 0;
+  color: var(--brio-ink);
+  font-size: 1.075rem;
+  line-height: 1.4;
+}
+
+.brio-section .brio-care-costs__summary .brio-care-costs__question + p {
+  margin-top: .35rem;
+}
+
+.brio-section .brio-care-costs__checklist .brio-care-costs__links {
+  margin: .85rem 0 0;
+  padding: .3rem 0 0;
+  border-top: 1px solid #ccdcd1;
+}
+
+.brio-section .brio-care-costs__checklist .brio-care-costs__links li { margin: 0; }

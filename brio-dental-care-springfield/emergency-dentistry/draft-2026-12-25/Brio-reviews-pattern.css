@@ -1,0 +1,77 @@
+.brio-section--reviews .brio-review-layout { color: #163b35; }
+.brio-review-layout * { box-sizing: border-box; }
+.brio-review-layout .brio-review-eyebrow {
+  margin: 0 0 .45rem;
+  color: #145749;
+  font: 750 .8rem/1.3 system-ui, sans-serif;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.brio-review-layout .brio-review-title {
+  margin: 0 0 1.3rem;
+  color: #163b35;
+  font: 400 clamp(1.85rem, 3.4vw, 2.9rem)/1.08 Georgia, serif;
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+.brio-review-layout .brio-review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: .85rem;
+}
+.brio-review-layout .brio-review-quote {
+  display: flex;
+  flex-direction: column;
+  gap: .7rem;
+  min-width: 0;
+  padding: clamp(17px, 2.25vw, 28px);
+  border: 1px solid #ceded3;
+  border-radius: 16px;
+  background: #fffef9;
+}
+.brio-review-layout .brio-review-quote--lead {
+  grid-row: span 2;
+  padding: clamp(20px, 3.25vw, 40px);
+  background: #f3f8ef;
+}
+.brio-review-layout .brio-review-quote blockquote {
+  margin: 0;
+  color: #163b35;
+  font: 400 clamp(1.08rem, 1.65vw, 1.35rem)/1.4 Georgia, serif;
+  overflow-wrap: anywhere;
+}
+.brio-review-layout .brio-review-quote--lead blockquote {
+  max-width: 36ch;
+  font-size: clamp(1.18rem, 2.05vw, 1.73rem);
+}
+.brio-review-layout .brio-review-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 .75rem;
+  margin: auto 0 0;
+  padding-top: .6rem;
+  border-top: 1px solid #dce7df;
+  color: #465d54;
+  font: 500 .88rem/1.4 system-ui, sans-serif;
+}
+.brio-review-layout .brio-review-meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  color: #145749;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.brio-review-layout .brio-review-meta a:focus-visible {
+  outline: 2px solid #286151;
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .brio-review-layout .brio-review-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+  .brio-review-layout .brio-review-quote--lead { grid-row: auto; }
+}

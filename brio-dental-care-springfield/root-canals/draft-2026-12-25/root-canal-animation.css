@@ -1,0 +1,55 @@
+#visit .root-canal-demo { margin: 0; }
+.root-canal-demo {
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid #cbded3;
+  border-radius: 14px;
+  background: #fffef9;
+}
+.root-canal-demo canvas { display: block; width: 100%; height: auto; }
+.root-canal-demo__caption { padding: .9rem clamp(.7rem, 2vw, 1.2rem); }
+.root-canal-demo__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem .65rem; }
+.root-canal-demo__top h3 { margin: 0; color: #163b35; font-size: clamp(1.26rem, 2.25vw, 1.6rem); }
+.root-canal-demo button {
+  min-height: 44px;
+  border: 1px solid #b4ccc0;
+  border-radius: 7px;
+  padding: .45rem .65rem;
+  color: #135749;
+  background: #fffef9;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.root-canal-demo button:hover, .root-canal-demo button[aria-pressed="true"] { background: #e3f0e7; border-color: #508571; }
+.root-canal-demo button:focus-visible { outline: 2px solid #135749; outline-offset: 2px; }
+#visit .root-canal-demo .root-canal-demo__stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: #ecf4ee;
+}
+#visit .root-canal-demo .root-canal-demo__stage:focus-visible { outline-offset: -4px; }
+.root-canal-demo__stage[data-playing]::after {
+  position: absolute;
+  inset: .65rem .65rem auto auto;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #b4ccc0;
+  border-radius: 50%;
+  background:
+    linear-gradient(#135749,#135749) calc(50% - 2.5px) center / 2px 9px no-repeat,
+    linear-gradient(#135749,#135749) calc(50% + 2.5px) center / 2px 9px no-repeat,
+    #fffef9;
+  content: "";
+}
+.root-canal-demo__steps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .35rem; margin-top: .7rem; }
+.root-canal-demo__description { margin: .65rem 0 0; color: #354f46; line-height: 1.45; min-height: 2.9em; }
+.root-canal-demo [hidden] { display: none; }
+@media (max-width: 520px) {
+  .root-canal-demo__steps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

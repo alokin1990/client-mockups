@@ -1,0 +1,29 @@
+/* Illustrated implant option pairs. */
+.implant-option-pair { margin-top: clamp(1.15rem, 2.5vw, 1.8rem); }
+.implant-option-pair h3 { margin: 0 0 .6rem; color: var(--brio-ink); font-size: clamp(1rem, 1.7vw, 1.22rem); }
+.implant-option-pair__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.6rem, 1.6vw, 1rem); }
+.implant-option-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-content: start;
+  align-items: start;
+  overflow: clip;
+  border: 1px solid var(--brio-line);
+  border-radius: 14px;
+  background: var(--brio-paper);
+}
+.implant-option-card > img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--brio-sage); }
+.implant-option-card__copy { padding: clamp(.75rem, 1.8vw, 1.15rem); }
+.implant-option-card h4 { margin: 0; color: var(--brio-ink); font-size: 1.04rem; line-height: 1.3; }
+.implant-option-card h4 a { color: var(--brio-action); text-underline-offset: .16em; }
+.implant-option-card p { margin: .35rem 0 0; font-size: .94rem; line-height: 1.45; }
+
+.hero + #options { border-top: 0; }
+#options .section-intro { max-width: 74ch; }
+#existing-implant-visit { scroll-margin-top: 1.25rem; }
+@media (max-width: 740px) {
+  .implant-option-card { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 540px) {
+  .implant-option-card__copy { padding: .6rem; }
+}

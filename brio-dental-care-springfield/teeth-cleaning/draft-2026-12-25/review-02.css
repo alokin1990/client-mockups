@@ -1,0 +1,86 @@
+/* Review 02 layout refinements. */
+.brio-section--office .brio-grid { grid-auto-rows: auto; }
+.brio-section--office .brio-grid > * { min-height: 0; }
+.office-map, .brio-section--office .brio-figure {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e0ebe3;
+}
+.office-map__canvas {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 1 0 245px;
+  width: 100%;
+}
+.office-map__placeholder { padding: 1rem; text-align: center; font-weight: 650; }
+.office-map .brio-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  visibility: hidden;
+}
+.office-map[data-loaded] .brio-map { visibility: visible; }
+.brio-section--office .office-map__help {
+  margin: 0;
+  padding: .6rem .8rem;
+  color: var(--soft-text);
+  font-size: .875rem;
+}
+.brio-section--office .brio-figure { gap: 0; }
+.brio-section--office .brio-figure img {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-height: 330px;
+  flex: 1 1 auto;
+  min-height: 0;
+  border-radius: 0;
+  object-fit: contain;
+  object-position: center;
+}
+.brio-section--office .brio-figure figcaption {
+  position: static;
+  padding: .6rem .8rem;
+  background: #173a32;
+}
+.brio-section .brio-actions > a:not(.brio-primary),
+.brio-section .brio-pay-details {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+}
+.brio-section .brio-pay-details { margin-top: .25rem; }
+.brio-review-layout .brio-review-meta { margin-top: .25rem; }
+.brio-review-layout .brio-review-quote--lead { justify-content: center; }
+#faq summary {
+  display: grid;
+  grid-template-columns: .85rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: .45rem;
+  list-style: none;
+}
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary::before {
+  content: "";
+  width: .42rem;
+  height: .42rem;
+  border-top: .13rem solid currentColor;
+  border-right: .13rem solid currentColor;
+  transform: rotate(45deg);
+  margin: .18rem 0 0 .04rem;
+}
+#faq details[open] > summary::before { transform: rotate(135deg); }
+@media (max-width: 800px) {
+  .brio-section--office .brio-figure img { max-height: none; }
+  .brio-section--cost .brio-payments { gap: .8rem; margin-top: 1rem; }
+  .brio-section--cost .brio-pay-panel { gap: .95rem; }
+  .brio-section--cost .brio-pay-card { padding: .85rem; }
+  .brio-section--cost .brio-pay-call { margin-top: .8rem; }
+  .brio-section--cost .brio-pay-list li { padding-block: .45rem; }
+}

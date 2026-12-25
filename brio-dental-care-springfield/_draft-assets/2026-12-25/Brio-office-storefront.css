@@ -1,0 +1,25 @@
+/* Match the Root Canal storefront panel across the current service reviews. */
+.brio-section.brio-office-reference .brio-figure {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #e0ebe3;
+}
+
+.brio-section.brio-office-reference .brio-figure img {
+  display: block;
+  width: 100%;
+  max-height: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.brio-section.brio-office-reference .brio-figure figcaption {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: .6rem .8rem;
+  background: #173a32;
+  color: #fff;
+  font: 400 .86rem/1.35 "Segoe UI", system-ui, sans-serif;
+}

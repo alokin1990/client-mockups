@@ -1,0 +1,121 @@
+.site-header .header-booking-mobile { display: none; }
+.standalone-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+}
+.site-nav a, .button, .brio-primary, .standalone-link { scroll-margin-block: 12px; }
+
+/* Keep Google attribution with the quote, including in the taller lead card. */
+.brio-section--reviews .brio-review-quote .brio-review-meta { margin-top: .35rem; }
+@media (min-width: 741px) {
+  .brio-section--reviews .brio-review-quote--lead { justify-content: center; }
+}
+
+/* Office media share full tile width. The portrait-oriented entrance stays uncropped. */
+.brio-section--office .brio-grid > * { min-height: 0; }
+.brio-section--office .brio-figure {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.brio-section--office .brio-figure img {
+  position: static;
+  width: 100%;
+  height: clamp(245px, 24vw, 300px);
+  object-fit: contain;
+  object-position: center;
+}
+.brio-section--office .brio-figure figcaption {
+  position: static;
+  padding: .65rem .9rem;
+}
+.brio-section--office .office-map-panel {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: .5rem;
+  align-content: start;
+}
+.brio-section--office .office-map-toggle,
+.brio-section--office .office-map-toggle:first-of-type {
+  width: 100%;
+  border: 0;
+}
+.brio-section--office .office-map-frame {
+  display: grid;
+  width: 100%;
+  min-height: 190px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--brio-sage);
+}
+.brio-section--office .office-map-frame > * { grid-area: 1 / 1; }
+.brio-section--office .office-map-frame .brio-map {
+  height: 190px;
+  border-radius: 0;
+  background: transparent;
+}
+.brio-section--office .office-map-frame .office-map-placeholder {
+  align-self: center;
+  margin: .75rem;
+  text-align: center;
+}
+.brio-section--office .office-map-panel > p { font-size: .92rem; }
+
+/* Keep native details behavior, with a separate marker column for wrapped text. */
+.brio-section--faq details summary,
+.brio-section--office .office-map-toggle summary {
+  display: grid;
+  grid-template-columns: .8rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: .45rem;
+  list-style: none;
+}
+.brio-section--faq summary::-webkit-details-marker,
+.brio-section--office .office-map-toggle summary::-webkit-details-marker { display: none; }
+.brio-section--faq summary::before,
+.brio-section--office .office-map-toggle summary::before {
+  content: "";
+  display: block;
+  width: .42rem;
+  height: .42rem;
+  align-self: start;
+  margin-top: .58em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+.brio-section--faq details[open] summary::before,
+.brio-section--office .office-map-toggle[open] summary::before { transform: rotate(45deg); }
+
+/* Keep the estimate first and separate navigation from coverage and financing actions. */
+.brio-section--cost .brio-lead { margin-bottom: .35rem; }
+.cost-jumps { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+.brio-section--cost .brio-payments { margin-top: 1rem; }
+.brio-section .brio-pay-details { display: flex; align-items: center; min-height: 44px; margin-top: .25rem; }
+#implant-insurance, #implant-financing { scroll-margin-top: 1rem; }
+.clinician-intro .clinician-training { margin-top: .45rem; }
+.brio-section--cta h2 { max-width: 25ch; }
+.brio-section--cta .brio-primary { gap: .55rem; }
+
+@media (max-width: 800px) {
+  .site-header .header-booking-mobile { display: inline-flex; }
+  .site-header .header-booking-desktop { display: none; }
+  .brio-section--office .brio-grid { grid-auto-rows: auto; }
+  .brio-section .brio-pay-panel { gap: 1rem; }
+  .brio-section .brio-pay-call { margin-top: .85rem; }
+  .brio-section .brio-pay-list li { padding-block: .4rem; }
+}
+@media (max-width: 380px) {
+  .site-header .brand img { width: 90px; }
+  .hero { padding-block: 25px; }
+  .hero-grid { gap: 18px; }
+  .hero h1 { font-size: clamp(2.25rem, 12vw, 2.6rem); }
+  .hero .lead { margin: .8rem 0 .9rem; font-size: 1.04rem; }
+  .hero a.button:not(.outline) { padding-inline: .75rem; }
+}
+.hero-actions { display: grid; grid-template-columns: minmax(0, max-content) auto; justify-content: start; }
+@media (max-width: 420px) {
+  .hero .lead { font-size: 1rem; line-height: 1.42; }
+  body .hero .hero-actions > a.button { padding: .55rem .75rem; }
+}
