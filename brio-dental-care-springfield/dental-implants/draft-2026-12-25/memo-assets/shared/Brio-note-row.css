@@ -1,0 +1,12 @@
+main #cost .note-row {
+ display:flex; align-items:center; justify-content:space-between;
+ flex-wrap:wrap; gap:0 .5rem; margin-top:-.35rem;
+}
+main #cost .note-row h4 {margin:0}
+main #cost .note-row .note-call {margin-left:auto; white-space:nowrap}
+main #cost .brio-care-costs__checklist .note-row + ul {margin-top:0}
+@media(max-width:374px) {
+ main #cost .brio-care-costs__checklist .note-row h4 {font-size:1.16rem}
+ main #cost .brio-care-costs__checklist .note-row .note-call {font-size:.94rem}
+ main #cost .note-row .note-call svg {display:none}
+}

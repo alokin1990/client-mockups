@@ -1,0 +1,12 @@
+main #cost .brio-care-costs__checklist .note-row .note-call {
+ font:400 clamp(1rem,5.8cqi,1.3rem)/1.35 'Brio Kalam','Segoe Print',sans-serif;
+ color:#15594f; min-height:46px; padding:0; text-decoration:none;
+}
+main #cost .note-row .note-call svg {display:none}
+main #cost .note-row .note-call span {position:relative;text-decoration:none}
+main #cost .note-row .note-call span::after {
+ content:''; position:absolute; inset:auto 0 -2px; height:5px;
+ background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 6' preserveAspectRatio='none'%3E%3Cpath d='M2 4Q73 .5 158 3' stroke='%23277b68' stroke-width='1.7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+main #cost .note-row .note-call:is(:hover,:focus-visible) {color:#0b4035; text-decoration:none}
+main #cost .note-row .note-call:is(:hover,:focus-visible) span {background:linear-gradient(transparent 48%,#e0efda 48%)}

@@ -1,0 +1,8 @@
+#cost .brio-care-costs__checklist ul.cost-questions {
+  list-style:disc outside;
+  padding-inline-start:1.2rem;
+  margin:.45rem 0 0;
+}
+#cost .cost-questions li {display:list-item;line-height:1.45}
+#cost .cost-questions li + li {margin-top:.45rem}
+#cost .cost-questions li::marker {color:#115849}

@@ -1,0 +1,22 @@
+main #cost .brio-care-costs__checklist {
+  box-sizing:border-box; width:100%; max-width:31rem; margin-inline:auto;
+  justify-self:center; align-self:center; box-shadow:0 3px 8px #00000008;
+  padding:1.75rem clamp(1rem,2.2vw,1.75rem) .8rem;
+}
+main #cost .brio-care-costs__checklist::before {
+  inset:-6px 8% auto; background-size:36px 18px; height:18px; opacity:.75;
+}
+main #cost .brio-care-costs__checklist label { border:0; align-items:flex-start; gap:.65rem; padding:.5rem 0 }
+main #cost .brio-care-costs__checklist input[type=checkbox] { transform:none; margin-top:.2rem }
+main #cost .brio-care-costs__checklist h4 {margin-bottom:0; font-size:1.36rem}
+main #cost .brio-care-costs__checklist .note-call {
+  display:inline-flex; align-items:center; min-height:44px; gap:.5rem;
+  color:#105748; font-size:1.05rem; font-weight:600; text-decoration:none;
+}
+main #cost .note-call span {text-decoration:underline;text-underline-offset:4px}
+main #cost .note-call svg {width:16px;height:16px;margin:0}
+main #cost .brio-care-costs__checklist .note-call + ul {margin-top:0}
+main #cost .brio-care-costs__checklist .brio-care-costs__links {margin-top:.6rem}
+@media(max-width:899px) {
+ main #cost .brio-care-costs__checklist {margin-block:1rem 0}
+}

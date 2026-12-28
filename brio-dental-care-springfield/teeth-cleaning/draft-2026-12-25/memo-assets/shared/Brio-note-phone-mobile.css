@@ -1,0 +1,13 @@
+@media (max-width: 767px) {
+ main #cost .brio-care-costs__checklist .note-row .note-call {
+   font-size:clamp(.875rem,4cqi + .15rem,.95rem);
+   gap:.32rem; line-height:1.25; min-height:44px;
+   padding-bottom:.2rem; box-sizing:border-box;
+ }
+ main #cost .note-row .note-call svg {width:14px;height:14px}
+ main #cost .note-row .note-call span {text-underline-offset:3px;text-decoration-color:#83a69b}
+ @container (max-width: 18rem) {
+   main #cost .note-row .note-call svg {display:none}
+   main #cost .brio-care-costs__checklist .note-row h4 {font-size:1.16rem}
+ }
+}

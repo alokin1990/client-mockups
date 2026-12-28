@@ -1,0 +1,47 @@
+main #cost .brio-care-costs__checklist {
+ background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='145' height='145'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.76' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.105' d='M0 0h145v145H0z'/%3E%3C/svg%3E"),linear-gradient(117deg,#fff9e6,#fff5d6);
+ border:1px solid #ebdfbe; border-bottom-right-radius:36px;
+ box-shadow:0 3px 6px #0000000d,0 9px 18px #00000008;
+ padding-top:clamp(2.45rem,4vw,3.2rem);
+ padding-bottom:1.35rem; color:#173e40;
+}
+main #cost .brio-care-costs__checklist::before {
+ content:"";position:absolute;inset:-12px auto auto 7%;width:28px;height:56px;
+ transform:rotate(-13deg);opacity:1;pointer-events:none;
+ filter:drop-shadow(1px 2px 1px #63320d33);
+ background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 56'%3E%3Cpath id='clip' d='M3 11C3 -2 24 -2 24 11V43C24 55 8 55 8 43V17C8 10 18 10 18 17V41' fill='none' stroke='%23945024' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M3 11C3 -2 24 -2 24 11V43C24 55 8 55 8 43V17C8 10 18 10 18 17V41' transform='translate(-.4 -.35)' fill='none' stroke='%23ffd094' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+main #cost .brio-care-costs__checklist::after {
+ content:"";position:absolute;right:0;bottom:0;width:34px;height:34px;
+ background:linear-gradient(135deg,#e8cc87 12%,#fff8dc 46%,#f1dea8 58%,#faf0ce);
+ border-radius:95% 0 100% 0;box-shadow:-1px -1px 3px #59380024;pointer-events:none
+}
+main #cost .note-row .note-call span::after {
+ inset:-.5em -.52em -.38em;height:auto;transform:rotate(-2deg);
+ background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 50' preserveAspectRatio='none'%3E%3Cpath d='M137 6C90 -3 3 4 2 26C1 52 165 58 168 25C169 13 148 6 126 4' stroke='%23143e40' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E")
+}
+main #cost .brio-care-costs__checklist .note-row .note-call {margin-right:.48em;color:#143e40}
+main #cost .brio-care-costs__checklist ul.cost-questions {list-style:decimal;padding-left:1.6rem}
+main #cost .brio-care-costs__checklist .cost-questions li {padding-left:.25rem}
+main #cost .brio-care-costs__checklist .cost-questions li::marker {color:#247666;font-weight:700}
+main #cost .brio-care-costs__checklist .brio-care-costs__links a svg {display:none}
+main #cost .brio-care-costs__checklist .brio-care-costs__links a {gap:.3rem}
+main #cost .brio-care-costs__links a::before {
+ content:"";width:1em;height:1em;flex:none;
+ background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M2 10Q11 9 20 10M13 4L20 10L13 16' fill='none' stroke='%23143e40' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E")
+}
+@container(max-width:17rem){
+ main #cost .brio-care-costs__checklist .note-row h4 {font-size:1rem}
+ main #cost .brio-care-costs__checklist .note-row .note-call {font-size:.9rem}
+}
+@media(forced-colors:active){main #cost .note-row .note-call span{text-decoration:underline}}
+
+@media (forced-colors:none){
+ main #cost .brio-care-costs__checklist input[type=checkbox] {
+   appearance:none; background:transparent; width:1.12rem; height:1.12rem;
+   border:1.7px solid #214b48; border-radius:13% 9% 16% 10%;
+ }
+ main #cost .brio-care-costs__checklist input[type=checkbox]:checked {
+   background:#12584b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m3 9 4 4 8-9' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+ }
+}

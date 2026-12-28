@@ -1,0 +1,26 @@
+main #cost .brio-care-costs__checklist label {
+  margin-inline:-.5rem; padding-inline:.5rem; border-radius:.4rem;
+  background:transparent; color:#213f40;
+}
+main #cost .brio-care-costs__checklist label:has(input:checked) {
+  background:#e9f2e5; color:#124b40;
+}
+main #cost .brio-care-costs__checklist input[type=checkbox] {
+  cursor:pointer; accent-color:#115849;
+}
+main #cost .brio-care-costs__checklist :is(a:focus-visible,label:has(input:focus-visible)) {
+  outline:2px solid #15594f; outline-offset:2px; border-radius:.35rem;
+}
+main #cost .brio-care-costs__checklist input:focus-visible {outline:none}
+main #cost .brio-care-costs__checklist a span {background:none}
+@media (hover:hover) and (pointer:fine) {
+  main #cost .brio-care-costs__checklist label:hover {background:#f3f2df}
+  main #cost .brio-care-costs__checklist label:has(input:checked):hover {background:#d8ead9}
+  main #cost .brio-care-costs__checklist a:hover {background:none; color:#073e33; text-decoration:none}
+  main #cost .brio-care-costs__checklist a:hover span {
+    background:linear-gradient(177deg,transparent 42%,#d8ead9 43% 89%,transparent 90%);
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  main #cost .brio-care-costs__checklist label {transition:background-color .15s ease}
+}

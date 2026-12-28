@@ -1,0 +1,129 @@
+@media (max-width:767px) {
+  main .brio-section.brio-office-reference.office-phone .brio-grid--three {
+    grid-template-columns:minmax(0,1fr);
+    gap:0;
+    border:1px solid #cbdcd4;
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    margin-top:1.25rem;
+  }
+  main .office-phone.brio-office-reference .brio-grid--three > .brio-tile {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) clamp(76px,23%,92px);
+    align-items:center;
+    gap:0;min-height:112px;
+    grid-template-rows:auto;
+    background:none;
+    padding:0;
+    border:0;
+    box-shadow:none;
+  }
+  main .office-phone.brio-office-reference .brio-office-address {
+    font-size:.9375rem;
+    line-height:1.5;
+    font-weight:600;
+    margin:0;
+    text-wrap:pretty;
+  }
+  main .office-phone .brio-office-address__pin {display:none}
+  main .brio-section.office-phone.brio-office-reference .brio-grid--three .brio-figure,
+  main .brio-section.office-phone.brio-office-reference .brio-grid--three .brio-figure img {
+    height:100%;
+    object-position:50% 30%;
+    border-radius:0;
+  }
+  main .office-phone .office-hours {margin:1.5rem 0 0}
+  main .office-phone .office-hours h3 {font-size:1.25rem;margin:0 0 .75rem}
+  main .brio-section.office-phone.brio-office-reference .office-hours dl > div {padding:.45rem 0}
+  main .office-phone .brio-inner > p:not(.brio-section-label) {margin:1rem 0 0}
+}
+
+main .brio-office-reference .brio-office-address a {
+  display:inline-flex;align-items:baseline;gap:.6rem;min-height:44px;
+  font:inherit;color:#115849;text-decoration:none;
+}
+main .brio-office-reference .brio-office-address a span:last-child {
+  text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#79a196;
+}
+main .brio-office-reference .brio-office-address a:hover span:last-child {text-decoration-color:currentColor}
+main .brio-office-reference .brio-office-address a:focus-visible {outline:2px solid #115849;outline-offset:4px}
+@media (max-width:767px) {
+  main .brio-section.brio-office-reference.office-phone .brio-tile .brio-office-address {
+    grid-area:1/1;padding:12px clamp(10px,4vw,22px);align-self:center;
+  }
+  main .brio-section.brio-office-reference.office-phone .brio-tile .brio-figure {
+    grid-area:1/2;align-self:center;position:relative;width:calc(100% - 12px);height:auto;aspect-ratio:4/5;border-radius:8px;
+  }
+}
+
+
+.brio-section.brio-office-reference .brio-map:focus-visible {
+  outline:3px solid #145848;
+  outline-offset:-3px;
+}
+
+main .brio-section.brio-office-reference .brio-grid--three .brio-office-map-tile--embedded {
+  display:flex; flex-direction:column; align-items:stretch; gap:0; padding:0;
+  height:auto; border:1px solid #cbdcd4; border-radius:16px; overflow:hidden;
+  background:white;
+}
+main .brio-section.brio-office-reference .brio-office-map-tile--embedded iframe.brio-map {
+  position:static; flex:1 0 270px; height:270px; min-height:270px; width:100%;
+}
+main .brio-section.brio-office-reference .brio-office-map-tile .brio-nearby-routes {
+
+  margin:0; padding:5px 14px; background:white; border:0; border-top:1px solid #d5e1da;
+  width:100%; flex:none; display:flex; align-items:baseline; flex-wrap:wrap; gap:0 .8rem;
+  color:#445f56; font:400 .875rem/1.4 "Segoe UI",system-ui,sans-serif;
+}
+.brio-office-reference .brio-office-map-tile .brio-nearby-routes ul,
+.brio-office-reference .brio-office-map-tile .brio-nearby-routes li {display:contents}
+.brio-office-reference .brio-office-map-tile .brio-nearby-routes a {
+  flex:none; min-height:40px; padding:0; font:inherit; font-weight:500; border:0;
+  background:none; text-decoration:underline; text-decoration-color:#92aca3; text-underline-offset:3px;
+}
+.brio-office-reference .brio-office-map-tile .brio-nearby-routes a:hover {text-decoration-color:currentColor}
+.brio-office-reference .brio-office-map-tile .brio-nearby-routes a::after {content:none}
+@media(min-width:768px) {
+  main .brio-section.brio-office-reference .brio-grid--three {
+    display:grid; grid-template-columns:minmax(320px, 2fr) minmax(0,3fr); align-items:stretch;
+  }
+  main .brio-section.brio-office-reference .brio-grid--three > .brio-tile {
+    display:grid; grid-template-columns:minmax(0,1fr) clamp(88px,32%,128px); align-content:start;
+    align-items:center; gap:0 14px;
+  }
+  main .brio-section.brio-office-reference .brio-grid--three > .brio-tile {grid-column:1;grid-row:1}
+  main .brio-section.brio-office-reference .brio-grid--three > .brio-office-map-tile {grid-column:2;grid-row:1}
+  main .brio-office-reference .brio-tile > * {grid-column:1/-1}
+  main .brio-office-reference .brio-tile .brio-office-address {grid-column:1;margin:0}
+  main .brio-office-reference .brio-tile .brio-office-address {align-self:center}
+  main .brio-office-reference .brio-tile .brio-figure {grid-area:1/2; min-height:0; max-height:160px; height:auto; width:100%; aspect-ratio:4/5; border-radius:12px; align-self:center}
+  main .brio-office-reference .brio-tile .brio-figure img {width:100%;height:100%;object-fit:cover}
+  main .brio-office-reference .brio-tile .office-hours {margin:1rem 0 0}
+  main .brio-office-reference .brio-tile > p {margin:.8rem 0 0}
+}
+@media(max-width:767px){
+  main .brio-section.brio-office-reference.office-phone .brio-grid--three .brio-office-map-tile--embedded {
+    border:0; border-radius:0;
+  }
+  main .brio-section.brio-office-reference.office-phone .brio-office-map-tile--embedded iframe.brio-map {
+    flex:none; min-height:0; height:clamp(315px,92.5vw,422.5px);
+  }
+}
+@media(max-width:767px){
+  main .brio-section.brio-office-reference .brio-office-map-tile .brio-nearby-routes {
+    font:400 clamp(.6875rem,2.87vw,.875rem)/1.35 "Arial Narrow",Arial,sans-serif;
+    gap:0 6px;letter-spacing:-.02em; padding:0 5px; white-space:nowrap; flex-wrap:nowrap;
+    overflow-x:auto; justify-content:safe space-between; align-items:center;
+  }
+  .brio-office-reference .brio-office-map-tile .brio-nearby-routes a {min-height:44px;letter-spacing:-.02em;font-weight:400;text-decoration:none}
+  .brio-office-reference .brio-office-map-tile .brio-nearby-routes a:is(:hover,:active) {color:#103d34;background:#e7f2eb}
+  #office-route-heading .route-long {display:none}
+}
+@media(min-width:768px){
+  #office-route-heading .route-short {display:none}
+}
+@media(max-width:374px){
+  #office-route-heading {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+}

@@ -1,0 +1,11 @@
+/* Small text labels that help readers scan the service sections. */
+main .brio-section-label {
+  margin: 0 0 .55rem;
+  color: var(--brio-action);
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+main .hero .brio-section-label { margin-bottom: .7rem; }
+main .brio-reading .brio-section-label { color: var(--reading-accent); }

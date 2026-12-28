@@ -1,0 +1,13 @@
+@import url("Brio-cost-call.css");
+
+main #cost .brio-care-costs {
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  padding:0;
+  align-items:start;
+  margin-top:clamp(1.5rem, 2.5vw, 2rem);
+  row-gap:1.5rem;
+}
+main #cost .brio-care-costs__checklist { margin-inline:0; }

@@ -1,0 +1,13 @@
+main #cost .brio-care-costs__checklist .note-row .note-call {
+ font-size:clamp(.96rem,5.3cqi,1.12rem);
+}
+main #cost .brio-care-costs__checklist label small {
+ margin-top:.1rem; color:#566c65;
+}
+main #cost .brio-care-costs__checklist .brio-care-costs__links {margin-top:.6rem}
+@media(max-width:899px){
+ main #cost .brio-care-costs__checklist .brio-care-costs__links {margin-top:.9rem}
+}
+@container(max-width:16rem) {
+ main #cost .brio-care-costs__checklist .note-row h4 {font-size:1.04rem}
+}

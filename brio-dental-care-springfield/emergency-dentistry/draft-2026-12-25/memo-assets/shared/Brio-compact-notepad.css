@@ -1,0 +1,12 @@
+#cost .brio-care-costs__checklist { --rule:#e6e9de; padding-bottom:.65rem }
+#cost .brio-care-costs__checklist small { display:block; text-wrap:balance; font-size:.9rem; line-height:1.4; color:#485d54; margin-top:.15rem }
+#cost .brio-care-costs__checklist label strong { font-weight:600 }
+#cost .brio-care-costs__checklist li:last-child label { border:0 }
+main #cost .brio-care-costs__checklist h4:not(:first-child) { margin-top:.85rem }
+#cost .brio-care-costs__checklist p { margin:.45rem 0 0; line-height:1.45 }
+main #cost .brio-care-costs__links { display:flex; flex-wrap:wrap; align-items:center; gap:0 1rem; margin-top:.5rem; font-size:.925rem }
+#cost .brio-care-costs__links li { margin:0 }
+#cost .brio-care-costs__links a { font-size:inherit; min-height:44px }
+@media(max-width:360px){
+  main #cost .brio-care-costs__links {font-size:.875rem; column-gap:.65rem}
+}

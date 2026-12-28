@@ -1,0 +1,26 @@
+/* Main section surfaces shared by the Brio service mockups. */
+:root { --brio-warm-neutral: #fbfaf6; }
+
+main > .hero,
+main > .brio-section--office,
+main > .brio-section--cta,
+body > footer {
+  background: var(--brio-sage);
+}
+
+main > .hero { border-bottom: 1px solid var(--brio-line); }
+
+main > .hero + section,
+main > .brio-section--cost,
+main > .brio-section--faq {
+  background: var(--brio-paper);
+}
+
+main > .hero + section { padding-block: clamp(26px, 4.5vw, 54px); }
+
+main > .brio-section--reviews,
+main > .brio-reading {
+  background: var(--brio-warm-neutral);
+}
+
+body > footer { border-top: 1px solid var(--brio-line); }

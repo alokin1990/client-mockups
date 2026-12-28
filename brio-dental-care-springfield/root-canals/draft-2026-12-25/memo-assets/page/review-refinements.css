@@ -1,0 +1,80 @@
+html { scroll-padding-top: 1rem; }
+#office .first-visit-forms a,
+.brio-section .brio-pay-details,
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.brio-section--cta .brio-primary { gap: .55rem; }
+.brio-section--faq details summary {
+  display: grid;
+  grid-template-columns: .8rem minmax(0, 1fr);
+  align-items: start;
+  gap: .45rem;
+  list-style: none;
+}
+.brio-section--faq summary::-webkit-details-marker { display: none; }
+.brio-section--faq summary::before {
+  content: "";
+  justify-self: start;
+  width: .4rem;
+  height: .4rem;
+  margin: .56em 0 0 .08rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+.brio-section--faq details[open] summary::before { transform: rotate(45deg); }
+
+.brio-office-map-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--brio-line);
+  border-radius: 16px;
+  background: var(--brio-paper);
+}
+#office .brio-map-preview {
+  margin-top: .5rem;
+  border-bottom: 0;
+}
+#office .brio-map-preview summary { min-height: 44px; color: var(--brio-action); }
+#office .brio-map-preview .brio-map-status { font-size: .9rem; }
+#office .brio-map-preview .brio-map { height: 220px; margin: 0; }
+#reviews .brio-review-quote--lead { justify-content: center; }
+
+@media (max-width: 740px) {
+  #cost .brio-payments { gap: 12px; margin-top: 1rem; }
+  #cost .brio-pay-panel { gap: 14px; padding: 16px; }
+  #cost .brio-pay-panel h3 { font-size: clamp(1.5rem, 5.7vw, 1.85rem); }
+  #cost .brio-pay-card { padding: 13px; }
+  #cost .brio-pay-list li { padding: .42rem 0; }
+  #cost .brio-pay-details { margin-top: .2rem; }
+  #cost .brio-pay-call { margin-top: .8rem; }
+  #reviews .brio-review-quote--lead { justify-content: flex-start; }
+}
+
+/* Keep the verified hours scannable and use one panel for financial access. */
+#office .office-hours { width:100%; }
+#office .office-hours p { margin:.15rem 0 .45rem; font-size:.88rem; color:var(--body); }
+.office-hours dl { margin:0; }
+.office-hours dl > div {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline;
+  column-gap:.65rem; padding:.28rem 0; border-top:1px solid var(--brio-line);
+}
+.office-hours dt { font-weight:650; }
+.office-hours dd { margin:0; font-variant-numeric:tabular-nums; }
+#office .brio-office-map-tile { justify-content:flex-start; }
+#office .brio-map-preview .brio-map { height:clamp(208px,25vw,280px); }
+#cost .brio-pay-panel--combined {
+  align-items:start;
+  padding:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+#cost .brio-pay-panel--combined h3 { max-width:26ch; font-size:clamp(1.6rem,3.1vw,2.35rem); }
+#cost .brio-pay-panel--combined .brio-pay-call { justify-content:center; }

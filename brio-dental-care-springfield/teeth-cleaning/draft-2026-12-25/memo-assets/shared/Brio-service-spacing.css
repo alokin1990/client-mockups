@@ -1,0 +1,69 @@
+/* Spacing for the four service drafts. Preserve the existing hero and content widths. */
+main {
+  --service-space: clamp(2.75rem, 6vw, 4.75rem);
+  --group-space: clamp(1.5rem, 2.5vw, 2rem);
+  --card-space: clamp(1rem, 1.6vw, 1.375rem);
+}
+main > section:not(.hero):not(#restoration),
+main > #restoration > .section {
+  padding-block: var(--service-space);
+}
+main > section.brio-section--cta { padding-block: clamp(2.5rem, 5vw, 4rem); }
+main > section:not(.hero) .brio-section-label { margin-bottom: .75rem; }
+main > section:not(.hero) h2:has(+ p) { margin-bottom: 1rem; }
+main > section:not(.hero) h2 + p { margin-top: 0; }
+main .brio-section--faq details:first-of-type { margin-top: var(--group-space); }
+main .brio-section--faq details summary { padding-block: 1rem; }
+main .brio-section--faq details[open] p:last-child { margin-bottom: 1.375rem; }
+main .brio-section--reviews .brio-review-layout,
+main .brio-office-reference .brio-grid--three { margin-top: var(--group-space); }
+main .brio-office-reference .brio-grid--three { gap: 1.25rem; }
+main .brio-section.brio-office-reference .brio-tile { gap: 1rem; }
+main .brio-section.brio-office-reference .brio-route-tiles { margin-top: var(--group-space); padding-top: 1.5rem; }
+main .brio-section.brio-office-reference .brio-route-tiles h3 + p { margin-top: .625rem; }
+
+main #cost :is(.brio-estimate-cards,.emergency-costs) { margin-top: var(--group-space); gap: 1rem; }
+main #cost :is(.brio-estimate-cards,.emergency-costs) > div { padding: var(--card-space); }
+main #cost :is(.brio-estimate-cards,.emergency-costs) dd { margin-top: .55rem; }
+main #cost .brio-care-costs { margin-top: clamp(1.875rem, 3vw, 2.75rem); row-gap: 2rem; }
+main #cost .brio-care-costs__question { margin-top: 1.5rem; }
+main #cost .brio-care-costs__question + p { margin-top: .625rem; }
+main #cost .brio-care-costs__summary .brio-primary { margin-top: 1.5rem; }
+main #cost .brio-care-costs__checklist { padding-bottom: 1rem; }
+main #cost .brio-care-costs__checklist h4:not(:first-child) { margin-top: 1.5rem; }
+main #cost .brio-care-costs__links { margin-top: .75rem; }
+
+main #visit ol + p { margin-top: 1.25rem; }
+main #visit.root-walkthrough { gap: var(--group-space); }
+main #visit .root-walkthrough__aftercare strong { margin-bottom: .375rem; }
+main #options .implant-option-card__copy p { margin-top: .625rem; }
+main #options .implant-option-pair + .implant-option-pair { margin-top: 2rem; }
+main #first-cleaning + p { margin-top: .75rem; }
+main .gum-decision p + a { display: inline-block; margin-top: 1rem; }
+@media (max-width:767px) {
+  main .brio-section.brio-office-reference .brio-grid--three { gap: 1rem .75rem; }
+  main .brio-section.brio-office-reference .route-toggle { margin-top: 1.25rem; }
+  main .brio-section.brio-office-reference .route-toggle .brio-route-tiles { margin: 0; padding: 0; }
+  main .brio-section.brio-office-reference .route-toggle:not([open]) summary { padding-bottom: .25rem; }
+  main .brio-section.brio-office-reference .route-toggle summary { min-height: 44px; }
+  main .brio-section--cta .brio-inner { gap: 1.375rem; }
+  main .brio-section--reviews .brio-review-layout { gap: 1rem; }
+  main > section.split, main > section > .split, main .gum-decision { row-gap: 1.75rem; }
+  main #cost .brio-care-costs { padding: clamp(1rem,5vw,1.5rem); }
+  main #cost .brio-care-costs__checklist { margin-inline: -.5rem; }
+}
+/* Distribute spare room on taller phones without shrinking the first screen. */
+@media (max-width:767px) and (min-height:701px) {
+  main .hero[data-mobile-opening] .brio-first-screen {
+    grid-template-rows: auto auto;
+    align-content: space-around;
+    row-gap: 1.75rem;
+    padding-bottom: 1.5rem;
+  }
+  main .hero[data-mobile-opening] .brio-first-screen-copy h1 { margin-bottom: 1.375rem; }
+  main .hero[data-mobile-opening] .brio-first-screen-copy > :is(.lead,.lede,.deck):not(.brio-hero-community) { margin-bottom: 0; }
+  main .hero[data-mobile-opening] .brio-first-screen-copy > :is(.hero-actions,.hero-call) { margin-top: 1.5rem; }
+}
+@media (max-width:767px) and (min-height:701px) {
+  main .hero[data-mobile-opening] .brio-first-screen-copy > a.button.hero-call:not(.outline) { margin-block-start: 1.5rem; }
+}

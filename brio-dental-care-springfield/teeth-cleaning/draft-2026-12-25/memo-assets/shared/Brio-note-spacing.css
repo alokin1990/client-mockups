@@ -1,0 +1,13 @@
+@media (max-width:899px) {
+ main #cost .brio-care-costs__checklist {
+   padding:2.125rem clamp(1.25rem,6vw,1.75rem) 1.25rem;
+   line-height:1.5;
+ }
+ main #cost .brio-care-costs__checklist .note-row + ul {margin-top:.55rem}
+ main #cost .brio-care-costs__checklist label {padding-block:.75rem;gap:.8rem}
+ main #cost .brio-care-costs__checklist label small {margin-top:.35rem;line-height:1.5}
+ main #cost .brio-care-costs__checklist > h4:not(:first-child) {margin:1.5rem 0 1rem}
+ main #cost .brio-care-costs__checklist ul.cost-questions {padding-inline-start:1.85rem}
+ main #cost .brio-care-costs__checklist .cost-questions li + li {margin-top:1rem}
+ main #cost .brio-care-costs__checklist .brio-care-costs__links {margin-top:1.45rem;padding:0}
+}

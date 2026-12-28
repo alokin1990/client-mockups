@@ -1,0 +1,109 @@
+.brio-section.brio-office-reference .brio-grid { grid-auto-rows: 1fr; }
+.brio-section.brio-office-reference .brio-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.brio-section.brio-office-reference .brio-figure img {
+  position: static;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 1 / 1.065;
+  object-fit: cover;
+  object-position: center 36%;
+}
+.brio-section.brio-office-reference .brio-figure figcaption { position: static; }
+.brio-office-reference .brio-office-map-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--brio-line);
+  border-radius: 16px;
+  background: var(--brio-paper);
+}
+.brio-section.brio-office-reference .brio-map-preview {
+  margin-top: .5rem;
+  border-bottom: 0;
+}
+.brio-section.brio-office-reference .brio-map-preview summary { min-height: 44px; color: var(--brio-action); }
+.brio-section.brio-office-reference .brio-map-preview .brio-map-status { font-size: .9rem; }
+.brio-section.brio-office-reference .brio-map-preview .brio-map { height: 220px; margin: 0; }
+@media (max-width: 800px) {
+  .brio-section.brio-office-reference .brio-grid { grid-auto-rows: auto; }
+  .brio-section.brio-office-reference .brio-office-map-tile { min-height: 0; }
+  .brio-section.brio-office-reference .brio-figure img { flex: 0 0 auto; }
+}
+.brio-section.brio-office-reference .office-hours { width:100%; }
+.brio-section.brio-office-reference .office-hours p { margin:.15rem 0 .45rem; font-size:.88rem; color:#465d54; }
+.brio-office-reference .office-hours dl { margin:0; }
+.brio-office-reference .office-hours dl > div {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline;
+  column-gap:.65rem; padding:.28rem 0; border-top:1px solid var(--brio-line);
+}
+.brio-office-reference .office-hours dt { font-weight:650; }
+.brio-office-reference .office-hours dd { margin:0; font-variant-numeric:tabular-nums; }
+.brio-section.brio-office-reference .brio-office-map-tile { justify-content:flex-start; }
+.brio-section.brio-office-reference .brio-map-preview .brio-map { height:clamp(208px,25vw,280px); }
+
+.brio-office-reference .first-visit-forms a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.brio-section.brio-office-reference h3 {
+  font: 700 1.1rem/1.35 "Segoe UI", system-ui, sans-serif;
+}
+
+/* The embedded map fills the entire middle tile with no disclosure control. */
+.brio-section.brio-office-reference .brio-office-map-tile--embedded {
+  position: relative;
+  min-height: 260px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.brio-section.brio-office-reference .brio-office-map-tile--embedded .brio-map {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.brio-office-reference .brio-office-address {
+  display: flex;
+  align-items: flex-start;
+  gap: .6rem;
+}
+.brio-office-address__pin {
+  position: relative;
+  flex: 0 0 1.15rem;
+  height: 1.25rem;
+  color: var(--brio-action, #135749);
+}
+.brio-office-address__pin::before {
+  position: absolute;
+  inset: .14rem auto auto .13rem;
+  box-sizing: border-box;
+  width: .85rem;
+  height: .85rem;
+  border: 1.7px solid currentColor;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  content: "";
+}
+.brio-office-address__pin::after {
+  position: absolute;
+  inset: .414rem auto auto .404rem;
+  width: .3rem;
+  height: .3rem;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}

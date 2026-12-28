@@ -1,0 +1,63 @@
+.implant-planning {
+  padding-block: var(--brio-space);
+  border-block: 1px solid var(--brio-line);
+  background: var(--brio-paper);
+  scroll-margin-top: 1rem;
+}
+.implant-planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0,.69fr) minmax(0,1.31fr);
+  align-items: center;
+  gap: clamp(22px,3.6vw,50px);
+}
+.implant-planning-guidance h2 { max-width: 14ch; }
+.implant-dentist {
+  display:grid;
+  grid-template-columns:minmax(0,.79fr) minmax(0,1.21fr);
+  column-gap:clamp(18px,2.5vw,32px);
+  row-gap:clamp(16px,2vw,24px);
+  align-items:start;
+  min-width:0;
+  padding:clamp(18px,3.3vw,29px);
+  border:1px solid var(--brio-line);
+  border-radius:16px;
+  background:var(--brio-sage);
+}
+.implant-dentist h2 {
+  grid-column:1 / -1;
+  margin:0;
+  max-width:26ch;
+  font:400 clamp(1.72rem,2.48vw,2.4rem)/1.11 Georgia,serif;
+  letter-spacing:-.03em;
+  text-wrap:balance;
+}
+.implant-dentist-portrait { width:min(100%,232px); }
+.implant-dentist-portrait img { display:block; width:100%; height:auto; border-radius:12px; }
+.implant-dentist-copy { min-width:0; }
+.implant-dentist-identity { margin-bottom:12px; }
+.implant-dentist-name { margin:0; color:var(--brio-ink); font:700 1.08rem/1.3 "Segoe UI",system-ui,sans-serif; }
+.implant-dentist-role { margin:3px 0 0; color:var(--muted); font-size:.94rem; font-weight:600; }
+.implant-dentist-copy > p { margin:.6rem 0 0; }
+.implant-dentist-link {
+  display:inline-flex; align-items:center; gap:.65rem; min-height:44px;
+  max-width:100%;
+  margin-top:16px; padding:.5rem .95rem;
+  border:1px solid var(--brio-action); border-radius:999px;
+  background:var(--brio-paper); color:var(--brio-action);
+  font-weight:700; text-decoration:none;
+}
+.implant-dentist-link span {
+  width:.45em; height:.45em; flex:none;
+  margin-right:.12em;
+  border-top:1.5px solid currentColor; border-right:1.5px solid currentColor;
+  transform:rotate(45deg);
+}
+.implant-dentist-link:hover { background:var(--brio-action); color:white; }
+@media (max-width: 900px) {
+  .implant-planning-layout { grid-template-columns: minmax(0,1fr); }
+  .implant-planning-guidance h2 { max-width: none; }
+}
+@media (max-width: 560px) {
+  .implant-dentist { grid-template-columns: minmax(0,1fr); row-gap: 16px; }
+  .implant-dentist-portrait { width: min(100%,205px); }
+}
