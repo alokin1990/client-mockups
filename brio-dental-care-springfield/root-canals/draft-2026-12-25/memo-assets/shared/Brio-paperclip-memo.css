@@ -79,3 +79,19 @@ main #cost .brio-care-costs__checklist > h4:not(:first-child) {
 main #cost .brio-care-costs__checklist .brio-care-costs__links {
   margin-top: 1.15rem;
 }
+
+main #cost .brio-care-costs__checklist ul.insurance-card-details {
+  list-style: disc outside;
+  margin: -.1rem 0 .6rem 1.82rem;
+  padding-inline-start: 1.1rem;
+  font: 400 1rem/1.4 'Brio Kalam', 'Segoe Print', sans-serif;
+  color: #48615b;
+}
+
+main #cost .brio-care-costs__checklist .insurance-card-details li + li {
+  margin-top: .16rem;
+}
+
+main #cost .brio-care-costs__checklist .insurance-card-details li::marker {
+  color: #247666;
+}
