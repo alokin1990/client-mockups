@@ -5,9 +5,6 @@ main #cost .brio-care-costs__checklist {
  padding-top:1.35rem;
  padding-bottom:1.35rem; color:#173e40;
 }
-main #cost .brio-care-costs__checklist::before {
- content:none;
-}
 main #cost .brio-care-costs__checklist::after {
  content:"";position:absolute;right:0;bottom:0;width:34px;height:34px;
  background:linear-gradient(135deg,#e8cc87 12%,#fff8dc 46%,#f1dea8 58%,#faf0ce);
@@ -41,4 +38,44 @@ main #cost .brio-care-costs__links a::before {
  main #cost .brio-care-costs__checklist input[type=checkbox]:checked {
    background:#12584b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m3 9 4 4 8-9' fill='none' stroke='white' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
  }
+}
+
+/* Keep the call link in the upper right at every note width. */
+main #cost .brio-care-costs__checklist {
+  padding-block: 1.5rem 1.65rem;
+}
+
+main #cost .brio-care-costs__checklist::before {
+  content: none;
+}
+
+main #cost .brio-care-costs__checklist .note-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: .75rem;
+  margin: 0;
+}
+
+main #cost .brio-care-costs__checklist .note-row h4 {
+  margin: .44rem 0 0;
+}
+
+main #cost .brio-care-costs__checklist .note-row .note-call {
+  justify-self: end;
+  min-height: 44px;
+  margin: 0 .3rem 0 0;
+  padding-block: 0;
+}
+
+main #cost .brio-care-costs__checklist .note-row + ul {
+  margin-top: .55rem;
+}
+
+main #cost .brio-care-costs__checklist > h4:not(:first-child) {
+  margin-block: 1.3rem .7rem;
+}
+
+main #cost .brio-care-costs__checklist .brio-care-costs__links {
+  margin-top: 1.15rem;
 }
