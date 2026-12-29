@@ -114,3 +114,32 @@ main #cost .brio-care-costs__checklist .brio-care-costs__links li a {
 main #cost .brio-care-costs__checklist .brio-care-costs__links a::before {
   content: none;
 }
+
+main #cost .brio-care-costs__checklist .note-row {
+  padding-bottom: .45rem;
+}
+
+main #cost .brio-care-costs__checklist .note-row h4 {
+  margin-top: .9rem;
+}
+
+main #cost .brio-care-costs__checklist .note-row .note-call {
+  font-size: .875rem;
+  gap: .35rem;
+  margin-inline-end: -.4rem;
+  translate: 0 -.5rem;
+}
+
+main #cost .brio-care-costs__checklist .note-row .note-call svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+main #cost .brio-care-costs__checklist .note-row .note-call span::after {
+  inset-inline-start: -1.85em;
+}
+
+main #cost .brio-care-costs__checklist > h4:not(:first-child) {
+  margin-block-start: 1.9rem;
+}
