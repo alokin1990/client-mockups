@@ -124,3 +124,61 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
   main #cost .brio-care-costs__summary { grid-row:5 }
   main #cost .brio-care-costs__checklist { grid-row:1/-1 }
 }
+
+
+/* One scan from first effect to typical duration. The labels carry the meaning without graphics. */
+#how .result-timing {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;
+  padding:0;margin:clamp(24px,2.5vw,34px) 0 clamp(30px,4vw,54px);
+}
+#how .result-timing li {position:relative;padding:22px 0 0;margin:0;display:grid;gap:.32rem}
+#how .result-timing li::before {
+  content:"";position:absolute;left:0;top:0;width:12px;height:12px;border-radius:50%;z-index:1;
+  background:var(--brio-paper);border:2px solid var(--brio-action);box-sizing:border-box;
+}
+#how .result-timing li:nth-child(2)::before{background:linear-gradient(90deg,#145749 50%,var(--brio-paper) 50%)}
+#how .result-timing li:last-child::before{background:var(--brio-action)}
+#how .result-timing li::after {content:"";position:absolute;left:0;right:0;top:5.5px;height:1px;background:#aecac0}
+#how .result-timing span {font-weight:600;font-size:clamp(.88rem,1.32vw,1.03rem);color:#3f5c54;line-height:1.35}
+#how .result-timing strong {font:400 clamp(1.6rem,2.6vw,2.36rem)/1.15 Georgia,serif;color:var(--ink);letter-spacing:-.025em}
+#how .lines h3 {font:400 clamp(1.56rem,2.55vw,2.3rem)/1.14 Georgia,serif;letter-spacing:-.03em;margin:0 0 1rem;text-wrap:balance}
+#dentist .service-planning-guidance h2 {max-width:20ch}
+#dentist .service-planning-guidance h3, #visit h3 {margin:1.4rem 0 .5rem;line-height:1.35;color:var(--ink);font-size:1.1rem}
+#dentist .service-planning-guidance h3+p, #visit h3+p {margin:0}
+@media (min-width:980px) {
+  #dentist .service-planning-layout {grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr)}
+}
+@media (max-width:767px) {
+  #how .result-timing strong {font-size:clamp(1.16rem,5vw,1.6rem)}
+  #how .result-timing span {font-size:clamp(.8rem,3.45vw,.925rem)}
+  #how .lines h3 {text-wrap:pretty}
+}
+@media (max-width:367px) {
+  #how .result-timing{grid-template-columns:1fr;margin:20px 0 26px}
+  #how .result-timing li{padding:8px 0 8px 24px;grid-template-columns:1fr 1fr;align-items:center}
+  #how .result-timing li::before{top:calc(50% - 6px)}
+  #how .result-timing li::after{left:5.5px;right:auto;top:0;bottom:0;width:1px;height:auto}
+  #how .result-timing li:first-child::after{top:50%}
+  #how .result-timing li:last-child::after{bottom:50%}
+  #how .result-timing span{font-size:.9rem}
+}
+
+#visit .time-link {white-space:nowrap}
+@media (min-width:768px) {
+  main .hero #concerns { margin-top:clamp(20px, 3vw, 42px) }
+}
+@media(min-width:768px) and (max-width:950px) and (max-height:480px) and (pointer:coarse){
+  main .hero #concerns {margin-top:0}
+}
+
+/* Keep the clinician’s name and credentials with the portrait at phone widths. */
+@media (max-width:560px){
+  #dentist .service-dentist {grid-template-columns:clamp(82px,26vw,128px) minmax(0,1fr);gap:10px clamp(12px,3.8vw,18px)}
+  #dentist .service-dentist-copy {display:contents}
+  #dentist .service-dentist-portrait {grid-column:1;grid-row:1/3;align-self:center}
+  #dentist .service-dentist h2 {grid-column:2;grid-row:1;align-self:end;font-size:clamp(1.28rem,5.75vw,1.72rem);text-wrap:balance}
+  #dentist .service-dentist-identity {grid-column:2;grid-row:2;margin:0;align-self:start}
+  #dentist .service-dentist-identity p {font-size:.97rem}
+  #dentist .service-dentist-identity .service-dentist-role {margin-top:2px;font-size:.9rem}
+  #dentist .service-dentist-copy>p, #dentist .service-dentist-link {grid-column:1/-1;margin:6px 0 0;justify-self:start}
+}
