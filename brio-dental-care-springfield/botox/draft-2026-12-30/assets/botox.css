@@ -6,9 +6,17 @@ main .hero .hero-actions svg {flex-shrink:0}
 main .hero .brio-first-screen-copy p {text-wrap:pretty}
 main #concerns {padding:clamp(24px,2.5vw,34px);padding-bottom:12px}
 main #concerns h2{ margin-bottom:.75rem }
-#concerns a {display:flex;gap:1.1rem;align-items:center;justify-content:space-between;color:#145749;min-height:62px;padding:14px 2px;border-top:1px solid var(--brio-line);text-decoration:none;line-height:1.35}
-#concerns a::after {content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:0 1.75px 1.75px 0;transform:rotate(45deg);margin:0 4px 5px}
-#concerns a:hover {text-decoration:underline;color:#103e35}
+main .hero .brio-first-screen-copy p.hero-decision{margin-block:12px 22px}
+main .hero .brio-first-screen-copy p.lead:first-of-type{margin-bottom:0}
+main .hero .brio-first-screen-copy h1+.lead{margin-bottom:0}
+#concerns details {border-top:1px solid var(--brio-line); margin:0}
+#concerns summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;min-height:62px;padding:14px 2px;line-height:1.35;cursor:pointer;font-weight:650;color:var(--brio-ink)}
+#concerns summary::-webkit-details-marker {display:none}
+#concerns summary::after {content:"";flex:none;width:8px;height:8px;border:solid #226155;border-width:0 1.75px 1.75px 0;transform:rotate(45deg);margin:0 4px 5px}
+#concerns details[open] summary::after {transform:rotate(225deg);margin-block:5px 0}
+#concerns details[open] summary, #concerns summary:hover {color:#0e6556}
+#concerns summary:focus-visible {outline:2px solid #145749;outline-offset:2px;border-radius:3px}
+#concerns p {margin:-3px 2px 18px;font-size:1rem;line-height:1.5;color:#324f4b;text-wrap:pretty}
 .brio-hero-next .brio-hero-cue {appearance:none}
 main .hero [hidden]{display:none!important}
 .feature,.jaw-columns,.aftercare-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,5vw,72px)}
@@ -40,7 +48,7 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
 @media (min-width:768px){
   main .hero .brio-first-screen-copy .hero-actions .hero-routes{flex-basis:auto}
   .hero .hero-actions .hero-routes a.button.outline {text-decoration:none}
-  main .hero #concerns{justify-self:end;max-width:425px}
+  main .hero #concerns{justify-self:end;max-width:425px;align-self:start;margin-block-start:20px}
 }
 @media (max-width:899px){
  .feature,.jaw-columns,.aftercare-copy{gap:1.75rem}
@@ -57,11 +65,16 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
   main .hero .brio-first-screen-copy .hero-actions a.button.outline{width:auto;display:inline-flex}
   .hero .brio-first-screen-copy .lead{max-width:42ch}
   main .hero[data-mobile-opening] .brio-first-screen {align-content:center;grid-template-rows:auto auto;row-gap:clamp(18px,4svh,42px);padding-block:20px 26px}
-  #concerns{margin-bottom:1.5rem}
+  #concerns{width:100%;max-width:440px;margin:4px auto 12px;text-align:left}
+  main .hero .brio-first-screen-copy .hero-decision{display:none}
+  main .hero .brio-hero-next{min-width:0; width:100%}
+  main .hero .brio-hero-next #concerns{grid-column:1/-1;justify-self:stretch;align-self:start;flex:1 1 100%;margin-inline:auto}
+  main .hero .brio-hero-next #concerns p{margin-bottom:14px;color:#324f4b}
+  main .hero .brio-hero-next:has(#concerns:not([hidden])){grid-template-columns:minmax(0,1fr)}
   #concerns h2{display:none}
-  #concerns a:first-of-type{border-top:0}
-  main #concerns{padding:4px 20px}
-  #concerns a{min-height:54px}
+  #concerns details:first-of-type{border-top:0}
+  main #concerns{padding:2px 18px}
+  #concerns summary{min-height:50px;padding-block:12px}
   .feature .consultation{display:none}
   main .feature h2,main .jaw-columns h2{max-width:22ch;text-wrap:pretty}
   #aftercare .aftercare-copy{margin-top:1.3rem;gap:1.25rem}
@@ -97,6 +110,17 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
 }
 @media (prefers-reduced-motion:no-preference) {
   html:focus-within {scroll-behavior:smooth}
-  #concerns a::after{transition:transform .18s}
-  #concerns a:hover::after{transform:translateY(3px) rotate(45deg)}
+  #concerns summary::after{transition:transform .16s ease}
+  #concerns details[open] p{animation:brio-answer .16s ease-out}
+  @keyframes brio-answer {from{opacity:.45;transform:translateY(-3px)}to{opacity:1;transform:none}}
+}
+
+/* Keep the estimate and questions together when the handwritten note is taller. */
+@media (min-width:900px) {
+  main #cost .brio-inner { grid-template-rows:1fr repeat(4,max-content) 1fr }
+  main #cost .brio-inner > .brio-section-label { grid-row:2 }
+  main #cost #service-cost-heading { grid-row:3 }
+  main #cost .brio-inner > .brio-lead { grid-row:4 }
+  main #cost .brio-care-costs__summary { grid-row:5 }
+  main #cost .brio-care-costs__checklist { grid-row:1/-1 }
 }
