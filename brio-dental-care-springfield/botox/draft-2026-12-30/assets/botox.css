@@ -1,0 +1,102 @@
+/* Botox consultation · page-specific content within the shared Brio service layout */
+html { scroll-padding-top: 1rem }
+main { overflow-wrap: break-word }
+main .hero h1 span {display:block}
+main .hero .hero-actions svg {flex-shrink:0}
+main .hero .brio-first-screen-copy p {text-wrap:pretty}
+main #concerns {padding:clamp(24px,2.5vw,34px);padding-bottom:12px}
+main #concerns h2{ margin-bottom:.75rem }
+#concerns a {display:flex;gap:1.1rem;align-items:center;justify-content:space-between;color:#145749;min-height:62px;padding:14px 2px;border-top:1px solid var(--brio-line);text-decoration:none;line-height:1.35}
+#concerns a::after {content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:0 1.75px 1.75px 0;transform:rotate(45deg);margin:0 4px 5px}
+#concerns a:hover {text-decoration:underline;color:#103e35}
+.brio-hero-next .brio-hero-cue {appearance:none}
+main .hero [hidden]{display:none!important}
+.feature,.jaw-columns,.aftercare-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,5vw,72px)}
+.feature figure img{display:block;width:100%;height:auto;border-radius:16px}
+main .feature h2,main .jaw-columns h2{max-width:19ch;text-wrap:balance}
+main .feature p,main .jaw-columns p,main .aftercare-copy p,main .service-planning p {text-wrap:pretty}
+main .feature p+p,main .jaw-columns p+p,main .service-planning p+p{margin-top:1rem}
+main .feature h2+p,main .jaw-columns h2+p{margin-top:0}
+main .feature p:last-child,main .jaw-columns p:last-child,main .aftercare-copy p:last-child{margin-bottom:0}
+.areas,.steps{padding-inline-start:1.25rem;margin:1.15rem 0}
+.areas li,.steps li {padding-left:.24rem;color:var(--muted)}
+.areas li+li{margin-top:.38rem}
+.areas li::marker,.steps li::marker{color:var(--brio-action);font-weight:700}
+.areas strong,.steps strong{color:var(--ink)}
+.steps{margin:1.3rem 0 0}
+.steps li+li{margin-top:1.05rem}
+#options,#aftercare {background:var(--brio-warm-neutral)}
+#jawline h3:not(:first-child){margin-top:1.5rem}
+#dentist{border-bottom:0}
+#dentist .service-dentist h2{max-width:none}
+main .text-link{display:inline-block;margin-top:.55rem}
+#aftercare .aftercare-copy{align-items:start;margin:1.75rem 0 0}
+#aftercare .safety{padding-top:1.35rem;border-top:1px solid var(--brio-line);margin:1.6rem 0 .5rem;max-width:90ch}
+#aftercare .safety strong{color:var(--ink)}
+#next h2{font-size:clamp(1.8rem,3.2vw,2.9rem)}
+#next h2+p{margin:.66rem 0 0}
+#reviews .brio-review-layout{margin-top:0}
+main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cover}
+@media (min-width:768px){
+  main .hero .brio-first-screen-copy .hero-actions .hero-routes{flex-basis:auto}
+  .hero .hero-actions .hero-routes a.button.outline {text-decoration:none}
+  main .hero #concerns{justify-self:end;max-width:425px}
+}
+@media (max-width:899px){
+ .feature,.jaw-columns,.aftercare-copy{gap:1.75rem}
+ main #jawline h3:not(:first-child){margin-top:1.25rem}
+}
+@media (max-width:767px), (max-width:950px) and (max-height:480px) and (pointer:coarse){
+  .feature,.jaw-columns,.aftercare-copy{grid-template-columns:minmax(0,1fr)}
+  .hero .hero-grid{width:100%}
+  .hero .brio-first-screen-copy h1{font-size:clamp(2.125rem,9.95vw,3.05rem);letter-spacing:-.043em;line-height:1.06}
+  main .hero .hero-routes{display:contents}
+  main .hero .hero-routes .office-shortcut{display:none}
+  main .hero .brio-first-screen-copy .hero-actions {grid-template-columns:minmax(0,1fr);display:grid;justify-items:center;gap:4px;width:100%}
+  main .hero .brio-first-screen-copy .hero-actions>a.button{min-width:100%;max-width:100%}
+  main .hero .brio-first-screen-copy .hero-actions a.button.outline{width:auto;display:inline-flex}
+  .hero .brio-first-screen-copy .lead{max-width:42ch}
+  main .hero[data-mobile-opening] .brio-first-screen {align-content:center;grid-template-rows:auto auto;row-gap:clamp(18px,4svh,42px);padding-block:20px 26px}
+  #concerns{margin-bottom:1.5rem}
+  #concerns h2{display:none}
+  #concerns a:first-of-type{border-top:0}
+  main #concerns{padding:4px 20px}
+  #concerns a{min-height:54px}
+  .feature .consultation{display:none}
+  main .feature h2,main .jaw-columns h2{max-width:22ch;text-wrap:pretty}
+  #aftercare .aftercare-copy{margin-top:1.3rem;gap:1.25rem}
+}
+@media (max-width:767px) and (max-height:690px){
+  main>.hero[data-mobile-hero-image]{--brio-hero-photo-size:clamp(122px,25svh,182px)}
+  main .hero[data-mobile-opening] .brio-first-screen{padding-block:12px 16px;gap:14px}
+  main .hero .brio-first-screen-copy>h1{margin-bottom:12px}
+  main .hero .brio-first-screen-copy .hero-actions{margin-top:16px}
+  main .hero[data-mobile-opening] .brio-first-screen-copy p.lead{margin-bottom:0}
+}
+@media (min-width:550px) and (max-height:480px) and (orientation:landscape) and (max-width:767px),
+       (min-width:768px) and (max-width:950px) and (max-height:480px) and (pointer:coarse) {
+  main>.hero[data-mobile-hero-image]::before{
+    inset:0 0 auto auto; width:49%; block-size:100%; max-block-size:max(100svh,375px);
+    --brio-photo-fade:linear-gradient(to right,transparent 0%,#000 42%);
+    --brio-hero-photo-position:58% 35%;
+  }
+  main .hero[data-mobile-opening] .brio-first-screen{
+    max-width:max(54%,310px);padding-block:16px;gap:8px;
+  }
+  main .hero[data-mobile-opening] .brio-first-screen-copy{margin-block-start:0}
+  main .hero[data-mobile-opening] .brio-first-screen-copy h1{font-size:clamp(2rem,4.8vw,2.6rem);margin-block:0 10px}
+  main .hero .brio-first-screen .brio-first-screen-copy > p.brio-section-label{margin-bottom:6px}
+  main .hero .phone-copy{display:inline!important}
+  main .hero .wide-copy{display:none}
+  main .hero[data-mobile-opening] .brio-first-screen-copy > .hero-actions{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:14px;align-items:center;justify-content:flex-start}
+  body main .hero[data-mobile-opening] .brio-first-screen-copy .hero-actions>a.button:not(.outline){width:fit-content;min-width:0;min-height:48px;padding:10px 14px}
+  body main .hero[data-mobile-opening] .brio-first-screen .hero-actions a.button.outline {padding-inline:5px}
+  main .hero[data-mobile-opening] .brio-hero-next{display:flex;flex-wrap:wrap;justify-content:start;gap:0 18px}
+  main .hero[data-mobile-opening] .brio-hero-next :is(.brio-hero-cue,.brio-hero-directions){padding-inline:0;width:fit-content}
+  main .hero #concerns{position:relative;max-width:440px;margin:0 0 16px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  html:focus-within {scroll-behavior:smooth}
+  #concerns a::after{transition:transform .18s}
+  #concerns a:hover::after{transform:translateY(3px) rotate(45deg)}
+}
