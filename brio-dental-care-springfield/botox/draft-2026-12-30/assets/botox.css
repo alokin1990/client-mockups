@@ -19,12 +19,12 @@ main .hero .brio-first-screen-copy h1+.lead{margin-bottom:0}
 #concerns p {margin:-3px 2px 18px;font-size:1rem;line-height:1.5;color:#324f4b;text-wrap:pretty}
 .brio-hero-next .brio-hero-cue {appearance:none}
 main .hero [hidden]{display:none!important}
-.feature,.jaw-columns,.aftercare-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,5vw,72px)}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,5vw,72px)}
 .feature figure img{display:block;width:100%;height:auto;border-radius:16px}
-main .feature h2,main .jaw-columns h2{max-width:19ch;text-wrap:balance}
+main .feature h2{max-width:19ch;text-wrap:balance}
 main .feature p,main .jaw-columns p,main .aftercare-copy p,main .service-planning p {text-wrap:pretty}
-main .feature p+p,main .jaw-columns p+p,main .service-planning p+p{margin-top:1rem}
-main .feature h2+p,main .jaw-columns h2+p{margin-top:0}
+main .feature p+p,main .service-planning p+p{margin-top:1rem}
+main .feature h2+p{margin-top:0}
 main .feature p:last-child,main .jaw-columns p:last-child,main .aftercare-copy p:last-child{margin-bottom:0}
 .areas,.steps{padding-inline-start:1.25rem;margin:1.15rem 0}
 .areas li,.steps li {padding-left:.24rem;color:var(--muted)}
@@ -34,12 +34,8 @@ main .feature p:last-child,main .jaw-columns p:last-child,main .aftercare-copy p
 .steps{margin:1.3rem 0 0}
 .steps li+li{margin-top:1.05rem}
 #options,#aftercare {background:var(--brio-warm-neutral)}
-#jawline h3:not(:first-child){margin-top:1.5rem}
 #dentist{border-bottom:0}
 #dentist .service-dentist h2{max-width:none}
-main .text-link{display:inline-block;margin-top:.55rem}
-#aftercare .aftercare-copy{align-items:start;margin:1.75rem 0 0}
-#aftercare .safety{padding-top:1.35rem;border-top:1px solid var(--brio-line);margin:1.6rem 0 .5rem;max-width:90ch}
 #aftercare .safety strong{color:var(--ink)}
 #next h2{font-size:clamp(1.8rem,3.2vw,2.9rem)}
 #next h2+p{margin:.66rem 0 0}
@@ -51,11 +47,10 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
   main .hero #concerns{justify-self:end;max-width:425px;align-self:start;margin-block-start:20px}
 }
 @media (max-width:899px){
- .feature,.jaw-columns,.aftercare-copy{gap:1.75rem}
- main #jawline h3:not(:first-child){margin-top:1.25rem}
+ .feature{gap:1.75rem}
 }
 @media (max-width:767px), (max-width:950px) and (max-height:480px) and (pointer:coarse){
-  .feature,.jaw-columns,.aftercare-copy{grid-template-columns:minmax(0,1fr)}
+  .feature{grid-template-columns:minmax(0,1fr)}
   .hero .hero-grid{width:100%}
   .hero .brio-first-screen-copy h1{font-size:clamp(2.125rem,9.95vw,3.05rem);letter-spacing:-.043em;line-height:1.06}
   main .hero .hero-routes{display:contents}
@@ -76,8 +71,7 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
   main #concerns{padding:2px 18px}
   #concerns summary{min-height:50px;padding-block:12px}
   .feature .consultation{display:none}
-  main .feature h2,main .jaw-columns h2{max-width:22ch;text-wrap:pretty}
-  #aftercare .aftercare-copy{margin-top:1.3rem;gap:1.25rem}
+  main .feature h2{max-width:22ch;text-wrap:pretty}
 }
 @media (max-width:767px) and (max-height:690px){
   main>.hero[data-mobile-hero-image]{--brio-hero-photo-size:clamp(122px,25svh,182px)}
@@ -129,19 +123,18 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
 /* One scan from first effect to typical duration. The labels carry the meaning without graphics. */
 #how .result-timing {
   display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;
-  padding:0;margin:clamp(24px,2.5vw,34px) 0 clamp(30px,4vw,54px);
+  padding:0;margin:clamp(24px,2.5vw,34px) 0 0;
 }
 #how .result-timing li {position:relative;padding:22px 0 0;margin:0;display:grid;gap:.32rem}
 #how .result-timing li::before {
   content:"";position:absolute;left:0;top:0;width:12px;height:12px;border-radius:50%;z-index:1;
-  background:var(--brio-paper);border:2px solid var(--brio-action);box-sizing:border-box;
+  background:var(--brio-sage);border:2px solid var(--brio-action);box-sizing:border-box;
 }
-#how .result-timing li:nth-child(2)::before{background:linear-gradient(90deg,#145749 50%,var(--brio-paper) 50%)}
+#how .result-timing li:nth-child(2)::before{background:linear-gradient(90deg,#145749 50%,var(--brio-sage) 50%)}
 #how .result-timing li:last-child::before{background:var(--brio-action)}
 #how .result-timing li::after {content:"";position:absolute;left:0;right:0;top:5.5px;height:1px;background:#aecac0}
 #how .result-timing span {font-weight:600;font-size:clamp(.88rem,1.32vw,1.03rem);color:#3f5c54;line-height:1.35}
 #how .result-timing strong {font:400 clamp(1.6rem,2.6vw,2.36rem)/1.15 Georgia,serif;color:var(--ink);letter-spacing:-.025em}
-#how .lines h3 {font:400 clamp(1.56rem,2.55vw,2.3rem)/1.14 Georgia,serif;letter-spacing:-.03em;margin:0 0 1rem;text-wrap:balance}
 #dentist .service-planning-guidance h2 {max-width:20ch}
 #dentist .service-planning-guidance h3, #visit h3 {margin:1.4rem 0 .5rem;line-height:1.35;color:var(--ink);font-size:1.1rem}
 #dentist .service-planning-guidance h3+p, #visit h3+p {margin:0}
@@ -151,10 +144,9 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
 @media (max-width:767px) {
   #how .result-timing strong {font-size:clamp(1.16rem,5vw,1.6rem)}
   #how .result-timing span {font-size:clamp(.8rem,3.45vw,.925rem)}
-  #how .lines h3 {text-wrap:pretty}
 }
 @media (max-width:367px) {
-  #how .result-timing{grid-template-columns:1fr;margin:20px 0 26px}
+  #how .result-timing{grid-template-columns:1fr;margin:20px 0 0}
   #how .result-timing li{padding:8px 0 8px 24px;grid-template-columns:1fr 1fr;align-items:center}
   #how .result-timing li::before{top:calc(50% - 6px)}
   #how .result-timing li::after{left:5.5px;right:auto;top:0;bottom:0;width:1px;height:auto}
@@ -181,4 +173,94 @@ main #related .brio-reading__image{height:auto;aspect-ratio:16/9;object-fit:cove
   #dentist .service-dentist-identity p {font-size:.97rem}
   #dentist .service-dentist-identity .service-dentist-role {margin-top:2px;font-size:.9rem}
   #dentist .service-dentist-copy>p, #dentist .service-dentist-link {grid-column:1/-1;margin:6px 0 0;justify-self:start}
+}
+
+/* Patient concerns should be easy to read even in the narrow side column. */
+main #concerns h2 { font-size:clamp(1.62rem,2.22vw,1.95rem); text-wrap:balance }
+main #concerns summary { text-wrap:pretty }
+main #concerns summary:hover {color:var(--brio-action)}
+
+/* An independent results band. The dates are always legible, even without scripts. */
+main #how {
+  background:var(--brio-sage);
+  padding-block:clamp(38px,4.4vw,58px);
+}
+main #lines .feature h2 { max-width:23ch }
+main #how h2, main #options h2, main #aftercare h2 { text-wrap:balance }
+#how .result-timing li { --phase:0ms }
+#how .result-timing li:nth-child(2) { --phase:260ms }
+#how .result-timing li:nth-child(3) { --phase:520ms }
+@media (prefers-reduced-motion:no-preference) {
+  #how .result-timing.is-running li::after {
+    transform-origin:left center;
+    animation:timing-line 280ms linear var(--phase) backwards;
+  }
+  #how .result-timing.is-running li::before {
+    animation:timing-point 460ms ease-out var(--phase) backwards;
+  }
+  #how .result-timing.is-running strong {
+    animation:timing-value 450ms cubic-bezier(.2,.72,.22,1) var(--phase) backwards;
+  }
+  @keyframes timing-line {
+    from {transform:scaleX(0);background:#428a79}
+    to {transform:scaleX(1)}
+  }
+  @keyframes timing-point {
+    from {transform:scale(.7)}
+    48% {transform:scale(1.24)}
+    to {transform:scale(1)}
+  }
+  @keyframes timing-value {
+    from {transform:translateY(6px);opacity:.8}
+    to {transform:none;opacity:1}
+  }
+}
+@media (max-width:367px) and (prefers-reduced-motion:no-preference) {
+  #how .result-timing.is-running li::after {transform-origin:center top;animation-name:timing-down}
+  @keyframes timing-down {
+    from {transform:scaleY(0);background:#428a79}
+    to {transform:scaleY(1)}
+  }
+}
+
+/* One introduction, two aligned answers, then the evidence and its source. */
+#options, #aftercare {
+  --answer-gap:clamp(1.5rem,2.45vw,2.25rem);
+  --across:clamp(2rem,5vw,4.5rem);
+}
+#options .jaw-intro {max-width:84ch; margin:0; text-wrap:pretty}
+.jaw-columns, .aftercare-copy {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:var(--answer-gap) var(--across);
+}
+#options .jaw-columns {margin-block:var(--answer-gap)}
+#options .jaw-note {
+  border-top:1px solid var(--brio-line);
+  padding-top:clamp(1rem,1.6vw,1.5rem);
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:.75rem var(--across);
+  font-size:.96rem;
+  line-height:1.55;
+}
+#options .jaw-note p {margin:0; font:inherit; text-wrap:pretty}
+#options .jaw-note strong {color:var(--ink)}
+#options .jaw-note a {justify-self:start}
+#options .jaw-columns h3, #aftercare h3 {margin:0 0 .6rem;text-wrap:pretty}
+#options .jaw-columns p, #aftercare h3+p {margin:0}
+#aftercare .aftercare-copy {grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr)}
+#aftercare h2 {max-width:18ch; margin-bottom:var(--answer-gap)}
+#aftercare .side-effects {align-self:center}
+#aftercare .safety {margin:1.05rem 0 0}
+#aftercare .text-link {display:inline-block;margin-top:1rem;text-wrap:pretty}
+@media (max-width:899px){
+  #options .jaw-note {grid-template-columns:1fr}
+}
+@media (max-width:767px), (max-width:950px) and (max-height:480px) and (pointer:coarse){
+  #options .jaw-columns, #aftercare .aftercare-copy {grid-template-columns:minmax(0,1fr)}
+  #aftercare h2, main #lines .feature h2 {max-width:none}
+  #options .jaw-note {grid-template-columns:1fr}
 }

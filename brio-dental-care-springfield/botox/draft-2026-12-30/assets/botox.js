@@ -58,3 +58,27 @@
   mobile.addEventListener('change', layout);
   layout();
 })();
+
+// Trace the three milestones once. The values never count up or depend on motion.
+(() => {
+  const timeline = document.querySelector('.result-timing');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!timeline || reduce.matches || !('IntersectionObserver' in window)) return;
+  const threshold = .85;
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= threshold)) return;
+    observer.disconnect();
+    if (!reduce.matches) timeline.classList.add('is-running');
+  }, {threshold});
+  observer.observe(timeline);
+  const settle = () => timeline.classList.remove('is-running');
+  timeline.addEventListener('animationend', e => {
+    if (e.animationName === 'timing-value' && e.target.parentElement === timeline.lastElementChild) settle();
+  });
+  reduce.addEventListener('change', () => {
+    if (reduce.matches) {
+      observer.disconnect();
+      settle();
+    }
+  });
+})();
